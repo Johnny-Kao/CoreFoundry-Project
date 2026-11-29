@@ -633,6 +633,25 @@
         "https://github.com/teksi/wastewater/pull/1257",
         "https://github.com/teksi/wastewater/pull/1257#issuecomment-7192734647"
       ]
+    },
+    "ecmwf/eccodes#737": {
+      "what_it_is": "GRIB concept-rule lookup for parameter metadata",
+      "what_changed": "Proposes an automatic index to narrow concept rule scans using known parameter keys.",
+      "evidence": "Long-running workload, 1 thread: 165.82→81.91 s CPU for 241,152 messages.",
+      "why_it_matters": "Reduces GRIB metadata lookup CPU time while preserving matching behavior.",
+      "source_urls": [
+        "https://github.com/ecmwf/eccodes/pull/737"
+      ]
+    },
+    "rdkit/rdkit#9932": {
+      "what_it_is": "RDKit optimized tautomer canonical scoring prefilter",
+      "what_changed": "Propose replacing five aromaticity-dependent patterns with atomic numbers.",
+      "evidence": "NCI first_5K native C++: 2,274→0 scores/28,299 tautomers; 3→0 canonical/4,991 molecules.",
+      "why_it_matters": "Documents a scoped upstream engineering change.",
+      "source_urls": [
+        "https://github.com/rdkit/rdkit/pull/9932",
+        "https://github.com/rdkit/rdkit/pull/9932#issuecomment-7235400258"
+      ]
     }
   },
   "credited_integrations": [

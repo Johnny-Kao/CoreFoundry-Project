@@ -240,7 +240,7 @@
         "created_at": "2026-11-07T11:56:58Z",
         "draft": false,
         "html_url": "https://github.com/OpenCPN/OpenCPN/pull/5522",
-        "merge_commit_sha": "2cb77103ed0e3b14bef67a0ce9972ccdfe61e07f",
+        "merge_commit_sha": "9a8624d9b57cccd7103c059b6796d50ec156b691",
         "merged_at": null,
         "number": 5522,
         "state": "open",
@@ -676,6 +676,31 @@
       },
       "repo": "dateutil/dateutil"
     },
+    "ecmwf/eccodes#737": {
+      "enrichment": {
+        "initial": "curated"
+      },
+      "pr": {
+        "base": {
+          "repo": {
+            "owner": {
+              "login": "ecmwf"
+            }
+          }
+        },
+        "closed_at": null,
+        "created_at": "2026-11-28T12:54:47Z",
+        "draft": false,
+        "html_url": "https://github.com/ecmwf/eccodes/pull/737",
+        "merge_commit_sha": "3436f4488317c44f9ba74415dc88841a9a2d756a",
+        "merged_at": null,
+        "number": 737,
+        "state": "open",
+        "title": "Improve GRIB parameter concept lookup performance",
+        "updated_at": "2026-11-28T12:57:22Z"
+      },
+      "repo": "ecmwf/eccodes"
+    },
     "finos/FDC3#2341": {
       "enrichment": {
         "initial": "completed"
@@ -1019,7 +1044,7 @@
         "created_at": "2026-09-25T06:41:05Z",
         "draft": false,
         "html_url": "https://github.com/numpy/numpy/pull/32787",
-        "merge_commit_sha": "b4d0e0b5c369576d150e2850520d688e3b43b19a",
+        "merge_commit_sha": "296f9a17c5477fdf7b3074253115c8a88d97e9ea",
         "merged_at": null,
         "number": 32787,
         "state": "open",
@@ -1094,7 +1119,7 @@
         "created_at": "2026-10-06T00:05:56Z",
         "draft": false,
         "html_url": "https://github.com/numpy/numpy/pull/32895",
-        "merge_commit_sha": "8de0aa6a273dc4eef0b3997a91d19ca355378bac",
+        "merge_commit_sha": "067c5b7b165f3e0447b19a7527ac1baa86fb59dc",
         "merged_at": null,
         "number": 32895,
         "state": "open",
@@ -1119,7 +1144,7 @@
         "created_at": "2026-10-07T16:29:38Z",
         "draft": false,
         "html_url": "https://github.com/opencv/opencv/pull/30177",
-        "merge_commit_sha": "84a90af55516daf4b6528b8d83853b2ed307109f",
+        "merge_commit_sha": "6c7d1c60ae8e775c442bd20949d7c25074a9cc6e",
         "merged_at": null,
         "number": 30177,
         "state": "open",
@@ -1407,7 +1432,9 @@
       "repo": "rack/rack"
     },
     "rdkit/rdkit#9932": {
-      "enrichment": {},
+      "enrichment": {
+        "initial": "curated"
+      },
       "pr": {
         "base": {
           "repo": {
@@ -1445,7 +1472,7 @@
         "created_at": "2026-11-13T17:01:06Z",
         "draft": false,
         "html_url": "https://github.com/root-project/root/pull/24147",
-        "merge_commit_sha": "dff0fbf34559997f10ae8975f9eec970f7a263c6",
+        "merge_commit_sha": "be487813a631bf99455d6184365f7a45910a582e",
         "merged_at": null,
         "number": 24147,
         "state": "open",
@@ -1545,7 +1572,7 @@
         "created_at": "2026-09-21T17:16:56Z",
         "draft": false,
         "html_url": "https://github.com/scipy/scipy/pull/26226",
-        "merge_commit_sha": "17085c1153a7d4cda5cfbd9372ec02ddfd1313ad",
+        "merge_commit_sha": "9d25a0d9962afdfec8c7ef1beaccea45c39ab7f1",
         "merged_at": null,
         "number": 26226,
         "state": "open",
@@ -1697,7 +1724,7 @@
         "number": 1257,
         "state": "open",
         "title": "Fix outdated field references and expressions in the QGIS project",
-        "updated_at": "2026-11-26T15:45:26Z"
+        "updated_at": "2026-11-28T20:29:58Z"
       },
       "repo": "teksi/wastewater"
     },

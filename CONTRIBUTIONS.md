@@ -2,9 +2,9 @@
 
 A live public record of upstream open-source work tracked by CoreFoundry.
 
-**Merged:** 27 · **Integrated separately:** 3 · **Open:** 31 · **Draft:** 0 · **Closed:** 12
+**Merged:** 27 · **Integrated separately:** 3 · **Open:** 32 · **Draft:** 0 · **Closed:** 12
 
-> **Last synchronized:** 2026-11-28 08:00 UTC
+> **Last synchronized:** 2026-11-29 07:41 UTC
 
 ## Record and attribution
 
@@ -50,8 +50,9 @@ CoreFoundry records **original engineering work and verified upstream outcomes**
 | **[scipy/scipy #26225](https://github.com/scipy/scipy/pull/26225)** | ✅ Merged | Initialized bracketing-solver iteration counts on early-return paths | Correct zero-iteration solver statistics |
 | **[bloomberg/bde #317](https://github.com/bloomberg/bde/pull/317)** | ✅ Integrated | Avoided repeated path-length scans in appendRaw and popLeaf. | 14–65% lower appendRaw latency; 38–73% lower popLeaf latency in microbenchmarks. |
 | **[bloomberg/bde #315](https://github.com/bloomberg/bde/pull/315)** | ✅ Integrated | Removed AIX-only semaphore policy macros while retaining other platform policies. | Linux/macOS policy and contention checks reported; separately integrated upstream. |
-| **[rdkit/rdkit #9932](https://github.com/rdkit/rdkit/pull/9932)** | 🟢 Open | Fix aromaticity-dependent prefiltering in tautomer scoring | — |
 | **[teksi/wastewater #1257](https://github.com/teksi/wastewater/pull/1257)** | 🟢 Open | Correct proposed field references and remove 749 obsolete settings. | 69 regression executions passed across 3 database configurations. |
+| **[ecmwf/eccodes #737](https://github.com/ecmwf/eccodes/pull/737)** | 🟢 Open | Proposes an automatic index to narrow concept rule scans using known parameter keys. | Long-running workload, 1 thread: 165.82→81.91 s CPU for 241,152 messages. |
+| **[rdkit/rdkit #9932](https://github.com/rdkit/rdkit/pull/9932)** | 🟢 Open | Propose replacing five aromaticity-dependent patterns with atomic numbers. | NCI first_5K native C++: 2,274→0 scores/28,299 tautomers; 3→0 canonical/4,991 molecules. |
 | **[geodynamics/aspect #7485](https://github.com/geodynamics/aspect/pull/7485)** | 🟢 Open | Proposes correcting bound/free water summation and updating regression test reference outputs. | Existing #6486 test: water 0.0166890→0.0166221; porosity 0.0248263→0.0247276. |
 | **[Geant4/geant4 #144](https://github.com/Geant4/geant4/pull/144)** | 🟢 Open | Propose preserving momentum coordinates through interpolation and sampling. | test27 electron spectrum exposed a mismatch in the sampled distribution. |
 | **[Geant4/geant4 #143](https://github.com/Geant4/geant4/pull/143)** | 🟢 Open | Proposes corrected not-a-knot and fixed-edge spline curvature calculations | Adds polynomial regressions; x=1.25 y=x² changed from 1.867305 toward 1.5625 |

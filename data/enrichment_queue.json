@@ -1,11 +1,5 @@
 {
   "deferred": 0,
-  "events": [
-    {
-      "key": "rdkit/rdkit#9932",
-      "phase": "initial",
-      "url": "https://github.com/rdkit/rdkit/pull/9932"
-    }
-  ],
+  "events": [],
   "schema_version": 1
 }
