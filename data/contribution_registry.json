@@ -224,6 +224,31 @@
       },
       "repo": "MISP/MISP"
     },
+    "MPAS-Dev/MPAS-Model#1550": {
+      "enrichment": {
+        "initial": "curated"
+      },
+      "pr": {
+        "base": {
+          "repo": {
+            "owner": {
+              "login": "MPAS-Dev"
+            }
+          }
+        },
+        "closed_at": null,
+        "created_at": "2026-11-29T10:46:37Z",
+        "draft": false,
+        "html_url": "https://github.com/MPAS-Dev/MPAS-Model/pull/1550",
+        "merge_commit_sha": "735a0ad37ab11796a4eac1ce5bbcc7379baa1fa7",
+        "merged_at": null,
+        "number": 1550,
+        "state": "open",
+        "title": "Speed up integer sorting when all keys are equal",
+        "updated_at": "2026-11-29T11:02:11Z"
+      },
+      "repo": "MPAS-Dev/MPAS-Model"
+    },
     "OpenCPN/OpenCPN#5522": {
       "enrichment": {
         "initial": "curated"
@@ -240,7 +265,7 @@
         "created_at": "2026-11-07T11:56:58Z",
         "draft": false,
         "html_url": "https://github.com/OpenCPN/OpenCPN/pull/5522",
-        "merge_commit_sha": "9a8624d9b57cccd7103c059b6796d50ec156b691",
+        "merge_commit_sha": "d5154f0d2e21669791021fdfeed05ed15048eb6a",
         "merged_at": null,
         "number": 5522,
         "state": "open",
@@ -315,12 +340,12 @@
         "created_at": "2026-11-22T20:25:45Z",
         "draft": false,
         "html_url": "https://github.com/SchweizerischeBundesbahnen/netzgrafik-editor-converter/pull/242",
-        "merge_commit_sha": "98cdf62efc36eb83eef2393db22f2e53fec457f7",
+        "merge_commit_sha": "a2de9c56b16d26238b1e714ffa6ee8b417b348b6",
         "merged_at": null,
         "number": 242,
         "state": "open",
         "title": "fix(converter): preserve disconnected trainrun sections",
-        "updated_at": "2026-11-22T20:37:09Z"
+        "updated_at": "2026-11-30T07:55:50Z"
       },
       "repo": "SchweizerischeBundesbahnen/netzgrafik-editor-converter"
     },
@@ -448,6 +473,31 @@
         "updated_at": "2026-09-21T13:16:37Z"
       },
       "repo": "apple/container"
+    },
+    "archesproject/arches#13161": {
+      "enrichment": {
+        "initial": "curated"
+      },
+      "pr": {
+        "base": {
+          "repo": {
+            "owner": {
+              "login": "archesproject"
+            }
+          }
+        },
+        "closed_at": null,
+        "created_at": "2026-11-29T18:23:13Z",
+        "draft": false,
+        "html_url": "https://github.com/archesproject/arches/pull/13161",
+        "merge_commit_sha": "d264f61538a2c8e3a8ae809f1342e1bf2a4ddd40",
+        "merged_at": null,
+        "number": 13161,
+        "state": "open",
+        "title": "Fix repeated JSON-LD block imports",
+        "updated_at": "2026-11-29T18:36:19Z"
+      },
+      "repo": "archesproject/arches"
     },
     "aws/aws-lc#3700": {
       "enrichment": {
@@ -1044,7 +1094,7 @@
         "created_at": "2026-09-25T06:41:05Z",
         "draft": false,
         "html_url": "https://github.com/numpy/numpy/pull/32787",
-        "merge_commit_sha": "296f9a17c5477fdf7b3074253115c8a88d97e9ea",
+        "merge_commit_sha": "fef371024343667d91f0e3f9c8a2437bb7551004",
         "merged_at": null,
         "number": 32787,
         "state": "open",
@@ -1119,7 +1169,7 @@
         "created_at": "2026-10-06T00:05:56Z",
         "draft": false,
         "html_url": "https://github.com/numpy/numpy/pull/32895",
-        "merge_commit_sha": "067c5b7b165f3e0447b19a7527ac1baa86fb59dc",
+        "merge_commit_sha": "d97fc3b7d6f0ac1b27ad4b35c5ba3eff4f8791cf",
         "merged_at": null,
         "number": 32895,
         "state": "open",
@@ -1144,7 +1194,7 @@
         "created_at": "2026-10-07T16:29:38Z",
         "draft": false,
         "html_url": "https://github.com/opencv/opencv/pull/30177",
-        "merge_commit_sha": "6c7d1c60ae8e775c442bd20949d7c25074a9cc6e",
+        "merge_commit_sha": "2aa7979c1569a85562ced0c889e7a326cb138ecc",
         "merged_at": null,
         "number": 30177,
         "state": "open",
@@ -1447,12 +1497,12 @@
         "created_at": "2026-11-28T06:29:44Z",
         "draft": false,
         "html_url": "https://github.com/rdkit/rdkit/pull/9932",
-        "merge_commit_sha": "72ab1230837f1380c7789a87c376ff0155f99e98",
+        "merge_commit_sha": "b7f6601f14547e02fa4ec975bc38ef352fb061e4",
         "merged_at": null,
         "number": 9932,
         "state": "open",
         "title": "Fix aromaticity-dependent prefiltering in tautomer scoring",
-        "updated_at": "2026-11-28T06:36:07Z"
+        "updated_at": "2026-11-30T07:56:54Z"
       },
       "repo": "rdkit/rdkit"
     },
@@ -1472,7 +1522,7 @@
         "created_at": "2026-11-13T17:01:06Z",
         "draft": false,
         "html_url": "https://github.com/root-project/root/pull/24147",
-        "merge_commit_sha": "be487813a631bf99455d6184365f7a45910a582e",
+        "merge_commit_sha": "896784f61c222512c98651799120960aec3e3157",
         "merged_at": null,
         "number": 24147,
         "state": "open",
@@ -1572,7 +1622,7 @@
         "created_at": "2026-09-21T17:16:56Z",
         "draft": false,
         "html_url": "https://github.com/scipy/scipy/pull/26226",
-        "merge_commit_sha": "9d25a0d9962afdfec8c7ef1beaccea45c39ab7f1",
+        "merge_commit_sha": "5de5fee20166f19dbfd385a4dda02a5d0111449f",
         "merged_at": null,
         "number": 26226,
         "state": "open",

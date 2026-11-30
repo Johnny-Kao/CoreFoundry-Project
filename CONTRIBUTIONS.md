@@ -2,9 +2,9 @@
 
 A live public record of upstream open-source work tracked by CoreFoundry.
 
-**Merged:** 27 · **Integrated separately:** 3 · **Open:** 32 · **Draft:** 0 · **Closed:** 12
+**Merged:** 27 · **Integrated separately:** 3 · **Open:** 34 · **Draft:** 0 · **Closed:** 12
 
-> **Last synchronized:** 2026-11-29 07:41 UTC
+> **Last synchronized:** 2026-11-30 08:43 UTC
 
 ## Record and attribution
 
@@ -50,16 +50,18 @@ CoreFoundry records **original engineering work and verified upstream outcomes**
 | **[scipy/scipy #26225](https://github.com/scipy/scipy/pull/26225)** | ✅ Merged | Initialized bracketing-solver iteration counts on early-return paths | Correct zero-iteration solver statistics |
 | **[bloomberg/bde #317](https://github.com/bloomberg/bde/pull/317)** | ✅ Integrated | Avoided repeated path-length scans in appendRaw and popLeaf. | 14–65% lower appendRaw latency; 38–73% lower popLeaf latency in microbenchmarks. |
 | **[bloomberg/bde #315](https://github.com/bloomberg/bde/pull/315)** | ✅ Integrated | Removed AIX-only semaphore policy macros while retaining other platform policies. | Linux/macOS policy and contention checks reported; separately integrated upstream. |
+| **[rdkit/rdkit #9932](https://github.com/rdkit/rdkit/pull/9932)** | 🟢 Open | Propose replacing five aromaticity-dependent patterns with atomic numbers. | NCI first_5K native C++: 2,274→0 scores/28,299 tautomers; 3→0 canonical/4,991 molecules. |
+| **[SchweizerischeBundesbahnen/netzgrafik-editor-converter #242](https://github.com/SchweizerischeBundesbahnen/netzgrafik-editor-converter/pull/242)** | 🟢 Open | Proposes processing disconnected trainrun sections separately for GTFS and MATSim. | Regression tests for gaps, round trips, and section order pass; Maven build is green. |
+| **[archesproject/arches #13161](https://github.com/archesproject/arches/pull/13161)** | 🟢 Open | Deduplicate each graph/block pair during JSON-LD ZIP imports | Two resources in one block dropped from four to two processing operations. |
+| **[MPAS-Dev/MPAS-Model #1550](https://github.com/MPAS-Dev/MPAS-Model/pull/1550)** | 🟢 Open | Proposes skipping quicksort inner-loop work when sorting equal block-ID keys. | 163,842-cell mesh, 2 ranks: decomposition 1,665.46 ms to 56.69 ms. |
 | **[teksi/wastewater #1257](https://github.com/teksi/wastewater/pull/1257)** | 🟢 Open | Correct proposed field references and remove 749 obsolete settings. | 69 regression executions passed across 3 database configurations. |
 | **[ecmwf/eccodes #737](https://github.com/ecmwf/eccodes/pull/737)** | 🟢 Open | Proposes an automatic index to narrow concept rule scans using known parameter keys. | Long-running workload, 1 thread: 165.82→81.91 s CPU for 241,152 messages. |
-| **[rdkit/rdkit #9932](https://github.com/rdkit/rdkit/pull/9932)** | 🟢 Open | Propose replacing five aromaticity-dependent patterns with atomic numbers. | NCI first_5K native C++: 2,274→0 scores/28,299 tautomers; 3→0 canonical/4,991 molecules. |
 | **[geodynamics/aspect #7485](https://github.com/geodynamics/aspect/pull/7485)** | 🟢 Open | Proposes correcting bound/free water summation and updating regression test reference outputs. | Existing #6486 test: water 0.0166890→0.0166221; porosity 0.0248263→0.0247276. |
 | **[Geant4/geant4 #144](https://github.com/Geant4/geant4/pull/144)** | 🟢 Open | Propose preserving momentum coordinates through interpolation and sampling. | test27 electron spectrum exposed a mismatch in the sampled distribution. |
 | **[Geant4/geant4 #143](https://github.com/Geant4/geant4/pull/143)** | 🟢 Open | Proposes corrected not-a-knot and fixed-edge spline curvature calculations | Adds polynomial regressions; x=1.25 y=x² changed from 1.867305 toward 1.5625 |
 | **[TNO-Quantum/communication.qkd_key_rate #8](https://github.com/TNO-Quantum/communication.qkd_key_rate/pull/8)** | 🟢 Open | Proposed four correctness fixes for detector, BBM92, Winnow, and finite-BB84 calculations. | 45 focused tests passed on each Python 3.11, 3.12, 3.13; zero new failures. |
 | **[netbox-community/netbox-operator #675](https://github.com/netbox-community/netbox-operator/pull/675)** | 🟢 Open | Proposes ownership checks before VlanClaim, L2VPNClaim, and IpRangeClaim deletion. | Regression tests cover owned deletion and unrelated-resource preservation. |
 | **[aws/aws-lc #3700](https://github.com/aws/aws-lc/pull/3700)** | 🟢 Open | Used lock-free atomics for common fork-generation checks, preserving fallback behavior. | 14.5% lower RAND_bytes(32) time; 94.9% lower fork-check time in 4-thread tests. |
-| **[SchweizerischeBundesbahnen/netzgrafik-editor-converter #242](https://github.com/SchweizerischeBundesbahnen/netzgrafik-editor-converter/pull/242)** | 🟢 Open | Proposes processing disconnected trainrun sections separately for GTFS and MATSim. | Regression tests for gaps, round trips, and section order pass; Maven build is green. |
 | **[rack/rack #2549](https://github.com/rack/rack/pull/2549)** | 🟢 Open | Hash lookups now use the normalized request path, with a regression test added. Array mappings and index handling remain unchanged. | — |
 | **[MISP/MISP #11278](https://github.com/MISP/MISP/pull/11278)** | 🟢 Open | Propose handling numeric IDs directly and resetting UUID lookup state for each organization. | Adds 4 regression tests with 15 assertions for numeric, UUID, mixed, and negated filters. |
 | **[teslamotors/fleet-telemetry #590](https://github.com/teslamotors/fleet-telemetry/pull/590)** | 🟢 Open | Proposes rejecting missing or empty vehicle datum fields before MQTT publishing | Seven regression tests cover malformed fields; stated make and race/vet checks pass. |

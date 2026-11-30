@@ -652,6 +652,25 @@
         "https://github.com/rdkit/rdkit/pull/9932",
         "https://github.com/rdkit/rdkit/pull/9932#issuecomment-7235400258"
       ]
+    },
+    "archesproject/arches#13161": {
+      "what_it_is": "JSON-LD ZIP importer block deduplication",
+      "what_changed": "Deduplicate each graph/block pair during JSON-LD ZIP imports",
+      "evidence": "Two resources in one block dropped from four to two processing operations.",
+      "why_it_matters": "Prevents repeated block processing and enables valid resources to import together",
+      "source_urls": [
+        "https://github.com/archesproject/arches/pull/13161"
+      ]
+    },
+    "MPAS-Dev/MPAS-Model#1550": {
+      "what_it_is": "MPAS integer-key sorting for mesh decomposition",
+      "what_changed": "Proposes skipping quicksort inner-loop work when sorting equal block-ID keys.",
+      "evidence": "163,842-cell mesh, 2 ranks: decomposition 1,665.46 ms to 56.69 ms.",
+      "why_it_matters": "Reduces redundant sorting work while preserving bit-for-bit model outputs.",
+      "source_urls": [
+        "https://github.com/MPAS-Dev/MPAS-Model/pull/1550",
+        "https://github.com/MPAS-Dev/MPAS-Model/pull/1550#issuecomment-7254663245"
+      ]
     }
   },
   "credited_integrations": [
