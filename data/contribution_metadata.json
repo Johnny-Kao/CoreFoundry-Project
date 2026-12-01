@@ -671,6 +671,15 @@
         "https://github.com/MPAS-Dev/MPAS-Model/pull/1550",
         "https://github.com/MPAS-Dev/MPAS-Model/pull/1550#issuecomment-7254663245"
       ]
+    },
+    "ec-jrc/lisflood-code#240": {
+      "what_it_is": "Prescribed-irrigation upper-soil water allocation",
+      "what_changed": "Proposes capping the upper soil-layer water deficit at zero before lower-layer allocation.",
+      "evidence": "Six-month ETRS89: excess allocations fell 9,448→0 daily and 38,927→0 at 6-hourly.",
+      "why_it_matters": "Prevents excess water and negative transpiration during prescribed irrigation simulations.",
+      "source_urls": [
+        "https://github.com/ec-jrc/lisflood-code/pull/240"
+      ]
     }
   },
   "credited_integrations": [
