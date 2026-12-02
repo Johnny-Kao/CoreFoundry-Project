@@ -186,9 +186,44 @@ def badge(label, value, color):
     return f"![{label}](https://img.shields.io/badge/{label_q}-{value_q}-{color})"
 
 
+def governance_records(metadata_doc):
+    """Fetch explicitly curated governance PRs, including external authors."""
+    records = {}
+    for entry in metadata_doc.get("governance_contributions", []):
+        key = canonical_key(entry["repo"], entry["number"])
+        if key in records:
+            raise ValueError(f"duplicate governance contribution: {key}")
+        if entry["attribution"] not in {"authored", "co-authored", "credited"}:
+            raise ValueError(f"invalid governance attribution: {key}")
+        pr = api_get(f"/repos/{entry['repo']}/pulls/{entry['number']}")
+        if pr["number"] != entry["number"]:
+            raise ValueError(f"governance PR identity mismatch: {key}")
+        records[key] = (entry, pr)
+    return records
+
+
+def render_governance(records):
+    lines = [
+        "## Governance & Standards Contributions", "",
+        "Specification and control-design contributions; PR status and attribution are separate. "
+        "Merged guidance does not establish downstream implementation or deployment.", "",
+        "| Project / PR | Status | Attribution | Governance contribution | Evidence |",
+        "|---|---|---|---|---|",
+    ]
+    for entry, pr in records.values():
+        status = {"merged": "Merged", "open": "Open", "draft": "Draft", "closed": "Closed"}[status_of(pr)]
+        sources = " · ".join(f"[{s['label']}]({s['url']})" for s in entry["sources"])
+        cells = [pr_link(entry["repo"], pr), status, entry["attribution"].title(),
+                 escape_cell(entry["what_changed"]), escape_cell(entry["evidence"]) + " " + sources]
+        lines.append("| " + " | ".join(cells) + " |")
+    lines.append("")
+    return lines
+
+
 def main():
     metadata_doc = load_metadata()
     metadata = metadata_doc.get("entries", {})
+    governance = governance_records(metadata_doc)
 
     buckets = {"merged": [], "integrated": [], "open": [], "draft": [], "closed": []}
     seen = set()
@@ -273,6 +308,8 @@ def main():
         "",
         "A live public record of upstream open-source work tracked by CoreFoundry.",
         "",
+        "PR totals below track the authored-PR ledger and existing separate integrations; external governance co-authorship and review credit are listed separately.",
+        "",
         f"**Merged:** {counts['merged']} · **Integrated separately:** {counts['integrated']} · **Open:** {counts['open']} · **Draft:** {counts['draft']} · **Closed:** {counts['closed']}",
         "",
         f"> **Last synchronized:** {now.strftime('%Y-%m-%d %H:%M UTC')}",
@@ -292,7 +329,7 @@ def main():
 
     lines.extend(["## Direct upstream PR contributions", ""])
     rows = [row_for(*entry) for key in ("merged", "integrated", "open", "draft", "closed")
-            for entry in buckets[key]]
+            for entry in buckets[key] if canonical_key(entry[0], entry[1]["number"]) not in governance]
     for item in credited:
         rows.append([
             f"**[{item['repo']} #{item['number']}]({item['url']})**",
@@ -302,6 +339,9 @@ def main():
         ])
     lines.append(render_table(rows) if rows else "_No tracked entries._")
     lines.append("")
+
+    if governance:
+        lines.extend(render_governance(governance))
 
     # Curated issue discoveries are distinct from authored PRs and merged counts.
     if findings:
@@ -329,7 +369,8 @@ def main():
             "",
             "1. public upstream PR state from GitHub;",
             "2. curated display metadata in `data/contribution_metadata.json`;",
-            "3. curated independently discovered bugs, validated solutions, credited integrations and review findings.",
+            "3. curated independently discovered bugs, validated solutions, credited integrations and review findings;",
+            "4. curated governance contributions with live upstream PR status and explicit attribution.",
             "",
             "New public upstream PRs authored by the tracked contributor are discovered automatically. "
             "Closed-but-unmerged work remains visible unless explicitly excluded in metadata.",

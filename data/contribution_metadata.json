@@ -747,5 +747,87 @@
         "https://github.com/evcc-io/evcc/commit/0075cdb8c7e6d3ea17cdcf032c96b8b4fa6a25cb"
       ]
     }
+  ],
+  "governance_contributions": [
+    {
+      "repo": "finos/ai-governance-framework",
+      "number": 412,
+      "attribution": "co-authored",
+      "what_changed": "Circuit-breaker reset restores operation, not authority; preserve valid mandates, rolling exposure and unresolved transactions.",
+      "evidence": "Adopted in MI-24; co-author commit retained in main.",
+      "sources": [
+        {
+          "label": "Review",
+          "url": "https://github.com/finos/ai-governance-framework/pull/412#issuecomment-6367411737"
+        },
+        {
+          "label": "Adoption",
+          "url": "https://github.com/finos/ai-governance-framework/pull/412#issuecomment-6379562278"
+        },
+        {
+          "label": "Co-author",
+          "url": "https://github.com/finos/ai-governance-framework/commit/490d0fd73e8f47f459698ee8c6e0843e0f9204cc"
+        },
+        {
+          "label": "Merge",
+          "url": "https://github.com/finos/ai-governance-framework/commit/55234c4c9f438cd1a4f0119670ebefc19a73003f"
+        }
+      ]
+    },
+    {
+      "repo": "finos/ai-governance-framework",
+      "number": 415,
+      "attribution": "authored",
+      "what_changed": "Distinguish a confirmed non-gated action from an indeterminate approval-policy evaluation; fail closed in the latter case.",
+      "evidence": "Contributor-authored MI-24 wording proposal; no executable code.",
+      "sources": [
+        {
+          "label": "Proposal",
+          "url": "https://github.com/finos/ai-governance-framework/pull/415"
+        }
+      ]
+    },
+    {
+      "repo": "finos/ai-governance-framework",
+      "number": 422,
+      "attribution": "credited",
+      "what_changed": "Include resulting obligations and exposures in mandate checks; require atomic registration of a stable action identifier to prevent duplicate commitments.",
+      "evidence": "Exposure wording applied; atomic-registration refinement accepted in review, final integration unverified.",
+      "sources": [
+        {
+          "label": "Applied wording",
+          "url": "https://github.com/finos/ai-governance-framework/pull/422#discussion_r4375506676"
+        },
+        {
+          "label": "Atomicity review",
+          "url": "https://github.com/finos/ai-governance-framework/pull/422#discussion_r4751135146"
+        },
+        {
+          "label": "Author response",
+          "url": "https://github.com/finos/ai-governance-framework/pull/422#discussion_r4755011499"
+        }
+      ]
+    },
+    {
+      "repo": "finos/ai-governance-framework",
+      "number": 425,
+      "attribution": "credited",
+      "what_changed": "Distinguish collective risk from individual-agent noncompliance; keep aggregate risk controls applicable beyond reservable or reversible workflows.",
+      "evidence": "Original issues #420 and #421 cited; MI-22 suggestion applied verbatim. Cross-institutional authorization is a separate original issue.",
+      "sources": [
+        {
+          "label": "Collective risk",
+          "url": "https://github.com/finos/ai-governance-framework/issues/420"
+        },
+        {
+          "label": "Cross-institutional authority",
+          "url": "https://github.com/finos/ai-governance-framework/issues/421"
+        },
+        {
+          "label": "Adopted wording",
+          "url": "https://github.com/finos/ai-governance-framework/pull/425#discussion_r4650265388"
+        }
+      ]
+    }
   ]
 }

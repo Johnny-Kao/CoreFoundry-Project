@@ -21,6 +21,45 @@ def pr(repo="upstream/library", number=1, state="open", merged=False, draft=Fals
 
 
 class LedgerTests(unittest.TestCase):
+    def test_governance_credit_survives_sync_without_double_counting(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            (root / "data").mkdir()
+            authored = pr(number=1)
+            external = pr(number=2, state="closed", merged=True)
+            def entry(number, attribution):
+                return {"repo": "upstream/library", "number": number, "attribution": attribution,
+                        "what_changed": "Control semantics", "evidence": "Review evidence",
+                        "sources": [{"label": "Review", "url": "https://github.com/upstream/library/pull/" + str(number)}]}
+            (root / "data" / "contribution_metadata.json").write_text(json.dumps({
+                "entries": {"upstream/library#1": {"what_changed": "Control", "why_it_matters": "Clarity"}},
+                "governance_contributions": [entry(1, "authored"), entry(2, "co-authored")],
+            }))
+            with mock.patch.multiple(sync, ROOT=root,
+                    METADATA_PATH=root / "data" / "contribution_metadata.json",
+                    OUTPUT_PATH=root / "CONTRIBUTIONS.md",
+                    REGISTRY_PATH=root / "data" / "contribution_registry.json"), \
+                 mock.patch.object(sync, "discover_prs", return_value=[{}]), \
+                 mock.patch.object(sync, "fetch_pr", return_value=("upstream/library", authored)), \
+                 mock.patch.object(sync, "api_get", side_effect=lambda path: authored if path.endswith("/1") else external):
+                sync.main()
+                first = (root / "CONTRIBUTIONS.md").read_bytes()
+                ledger = first.decode()
+                self.assertIn("Governance & Standards Contributions", ledger)
+                self.assertIn("| Merged | Co-Authored |", ledger)
+                self.assertIn("**Merged:** 0", ledger)
+                self.assertIn("**Open:** 1", ledger)
+                self.assertEqual(ledger.count("**[upstream/library #1]"), 1)
+                self.assertEqual(ledger.count("**[upstream/library #2]"), 1)
+                sync.main()
+                self.assertEqual(first, (root / "CONTRIBUTIONS.md").read_bytes())
+
+    def test_duplicate_governance_entries_rejected(self):
+        entry = {"repo": "upstream/library", "number": 1, "attribution": "credited"}
+        with mock.patch.object(sync, "api_get", return_value=pr()):
+            with self.assertRaises(ValueError):
+                sync.governance_records({"governance_contributions": [entry, entry]})
+
     def test_public_ledger_is_compact(self):
         row = sync.row_for("example/lib", pr(), {
             "what_changed": "Removed redundant allocations",

@@ -64,3 +64,7 @@ The automated runner never writes to upstream repositories and never merges PRs 
 - Copilot login works with the built-in Actions token.
 - New PR and terminal transitions are tested; unsupported evidence is dropped without deleting PR entries.
 - Main remains unchanged until the staging workflow and PR are verified and merged.
+
+## Governance and attribution
+
+Governance & Standards is a contribution domain independent of attribution. Curated `governance_contributions` in the metadata file records authored, co-authored and credited work with exact public evidence links. The synchronizer retrieves live upstream PR state by canonical repository and number for these curated records, even when the contributor is not the PR submitter. These entries are rendered once in the governance section; an authored governance PR remains in authored PR totals, while external co-authored and credited PRs do not inflate those totals. Original issues and applied review wording are evidence, not additional merged PRs. Co-authorship is curated only from verified commit attribution; a review acknowledgment is not co-authorship. No automatic attribution inference or deployment-impact claim.

@@ -4,11 +4,11 @@
 
 **Independent research and engineering for open-source infrastructure.**
 
-I investigate performance bottlenecks, correctness bugs, and security issues—and turn validated findings into upstream contributions. The goal is straightforward: improve software that other systems depend on.
+I investigate performance bottlenecks, correctness bugs, security issues, and governance design—and contribute validated findings and control requirements upstream. The goal is to improve the infrastructure other systems depend on, including the rules that govern their operation.
 
 ## 🔬 Research & Upstream Engineering
 
-**⚡ Performance · 🛠️ Correctness · 🔐 Security**
+**⚡ Performance · 🛠️ Correctness · 🔐 Security · Governance & Standards**
 
 | Research Area | Selected Projects | Upstream Evidence |
 |---|---|---|
@@ -18,12 +18,20 @@ I investigate performance bottlenecks, correctness bugs, and security issues—a
 | 🔬 Scientific Computing | [NumPy](https://github.com/numpy/numpy/pull/32802), [SciPy](https://github.com/scipy/scipy/pull/26225), [CERN ROOT](https://github.com/root-project/root/pull/23940)| [**NumPy: Fixed undefined shifts**](https://github.com/numpy/numpy/pull/32802) |
 | 🖥️ HPC & Parallel Computing | [MPICH](https://github.com/pmodels/mpich/pull/8085), [Kokkos](https://github.com/kokkos/kokkos/pull/9725)| [**Kokkos: Fixed tile-size overflow**](https://github.com/kokkos/kokkos/pull/9725); [**MPICH: Resource cleanup**](https://github.com/pmodels/mpich/pull/8085) |
 | 🏢 Enterprise Infrastructure | [Bloomberg BDE](https://github.com/bloomberg/bde/pull/317), [BlazingMQ](https://github.com/bloomberg/blazingmq/pull/1803), [Memray](https://github.com/bloomberg/memray/pull/1035)| [**Memray: Up to 28% faster**](https://github.com/bloomberg/memray/pull/1035); [**Bloomberg BDE: 14–73% lower latency**](https://github.com/bloomberg/bde/pull/317) |
-| 💹 Financial Infrastructure | [QuickFIX/J](https://github.com/quickfix-j/quickfixj/pull/1363), [QuantLib](https://github.com/lballabio/QuantLib/pull/2980), [FINOS](https://github.com/finos/ai-governance-framework/pull/415)| [**QuickFIX/J: Fixed false write success**](https://github.com/quickfix-j/quickfixj/pull/1363) |
+| 💹 Financial Infrastructure | [QuickFIX/J](https://github.com/quickfix-j/quickfixj/pull/1363), [QuantLib](https://github.com/lballabio/QuantLib/pull/2980)| [**QuickFIX/J: Fixed false write success**](https://github.com/quickfix-j/quickfixj/pull/1363) |
 | 🚀 Aerospace & Flight Systems | [NASA F´](https://github.com/nasa/fprime/pull/6292), [PX4](https://github.com/PX4/PX4-Autopilot/pull/29537)| [**PX4: Merged mission-timeout correctness fix**](https://github.com/PX4/PX4-Autopilot/pull/29537) |
 | 🗜️ Compression & Data | [Blosc2](https://github.com/Blosc/c-blosc2/pull/805), [LZ4](https://github.com/lz4/lz4/pull/1927), [pandas](https://github.com/pandas-dev/pandas/pull/69916)| [**Blosc2: 35.86 → 2.02 μs**](https://github.com/Blosc/c-blosc2/pull/805); [**LZ4: Original fix adopted upstream (credited)**](https://github.com/lz4/lz4/pull/1927#issuecomment-6409651206); [**pandas: 17–25% faster conversion**](https://github.com/pandas-dev/pandas/pull/69916) |
 | 🐍 Python Ecosystem | [packaging](https://github.com/pypa/packaging/pull/1429), [attrs](https://github.com/python-attrs/attrs/pull/1636), [dateutil](https://github.com/dateutil/dateutil/pull/1590), [cffi](https://github.com/python-cffi/cffi/pull/282)| [**packaging: Reduced parsing overhead**](https://github.com/pypa/packaging/pull/1429); [**attrs: Faster attribute access**](https://github.com/python-attrs/attrs/pull/1636) |
 | 🎥 Computer Vision & Media | [OpenCV](https://github.com/opencv/opencv/pull/30177)| [**OpenCV: macOS BGRA fast path**](https://github.com/opencv/opencv/pull/30177) |
 | ⚙️ Systems & Runtime | [Apple Container](https://github.com/apple/container/pull/2293), [cffi](https://github.com/python-cffi/cffi/pull/282)| [**Apple Container: Runtime-state safety**](https://github.com/apple/container/pull/2292) |
+
+## Governance & Standards Contributions
+
+I contribute to open governance frameworks and technical standards, focusing on financial controls, agent authority and the interaction of autonomous systems. These are design and specification contributions, not claims of implemented software or measured production impact.
+
+**FINOS AI Governance Framework — runtime recovery and authority continuity.** In [MI-24 #412](https://github.com/finos/ai-governance-framework/pull/412), I proposed that resetting an agent's circuit breaker must not renew its mandate, reset rolling exposure limits or discard unresolved transactions. The requirements were adopted in the merged framework, with [formal co-authorship](https://github.com/finos/ai-governance-framework/commit/490d0fd73e8f47f459698ee8c6e0843e0f9204cc).
+
+Related work covers [fail-closed approval semantics (#415)](https://github.com/finos/ai-governance-framework/pull/415), [commitment-time financial controls (#422)](https://github.com/finos/ai-governance-framework/pull/422), and [collective and cross-institutional agent risk (#420, #421, #425)](https://github.com/finos/ai-governance-framework/pull/425). See the [governance contribution ledger](CONTRIBUTIONS.md#governance--standards-contributions) for current status, evidence and attribution.
 
 ## Engineering Contributions
 
@@ -45,7 +53,7 @@ Performance figures are from targeted benchmarks. See linked upstream records fo
 
 **Better open-source infrastructure benefits everyone building on it.**
 
-CoreFoundry independently investigates performance, correctness, and security issues in widely used software, with findings and improvements contributed upstream.
+CoreFoundry independently investigates performance, correctness, security and governance design in open infrastructure, with findings and improvements contributed upstream.
 
 **Initial funding goal: USD 100/month** — to cover baseline AI-assisted research and engineering tools.
 

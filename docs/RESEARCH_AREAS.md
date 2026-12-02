@@ -64,6 +64,10 @@ This area includes execution routing, CPU/GPU boundaries, workload classificatio
 
 [AlpenCat](https://github.com/Johnny-Kao/AlpenCat) is the main concrete research project in this area.
 
+## 8. Governance & Standards
+
+Focus on control semantics, authorization continuity, collective risk and interoperability in open frameworks and technical standards, including financial-services AI governance. Evaluate the scope of the control, the clarity of its invariant, concrete failure scenarios, consistency with related specifications, and upstream adoption and attribution. Distinguish proposed guidance from merged guidance and actual implementation or deployment. Executable benchmarks and code-change size are not required evidence for specification-only contributions.
+
 ## Research filter
 
 I generally prefer opportunities that satisfy several of the following:
