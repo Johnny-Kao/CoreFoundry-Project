@@ -16,7 +16,7 @@
         "created_at": "2026-11-06T13:48:44Z",
         "draft": false,
         "html_url": "https://github.com/ArduPilot/pymavlink/pull/1329",
-        "merge_commit_sha": "7ffd3cf39c460e6c862350a0647f169ff8c81890",
+        "merge_commit_sha": "9cba0ecf39e944b0fe2aa37cdb2d557527a193c4",
         "merged_at": null,
         "number": 1329,
         "state": "open",
@@ -490,7 +490,7 @@
         "created_at": "2026-11-29T18:23:13Z",
         "draft": false,
         "html_url": "https://github.com/archesproject/arches/pull/13161",
-        "merge_commit_sha": "918bdc823b497a1671f41a4ce6627e88613b46ac",
+        "merge_commit_sha": "b967d6b62c7f2bcbbc7c78c996d62b1dc4701576",
         "merged_at": null,
         "number": 13161,
         "state": "open",
@@ -515,12 +515,12 @@
         "created_at": "2026-10-27T01:29:36Z",
         "draft": false,
         "html_url": "https://github.com/aws/aws-lc/pull/3700",
-        "merge_commit_sha": "d1052d9c2111003dce660fda809f6de6f971edb0",
+        "merge_commit_sha": "4f38f49cc62a752841f29d007164128e71b64931",
         "merged_at": null,
         "number": 3700,
         "state": "open",
         "title": "crypto: Avoid read locks on the Linux fork-generation fast path",
-        "updated_at": "2026-12-01T16:17:31Z"
+        "updated_at": "2026-12-01T16:53:44Z"
       },
       "repo": "aws/aws-lc"
     },
@@ -592,7 +592,7 @@
         "created_at": "2026-10-08T19:48:23Z",
         "draft": false,
         "html_url": "https://github.com/bloomberg/bde/pull/319",
-        "merge_commit_sha": "99ae67aa610b9e3b1664f732c5d361d30e0a09a9",
+        "merge_commit_sha": "709df61485ef0e112be7b0c2389324556b175851",
         "merged_at": null,
         "number": 319,
         "state": "open",
@@ -672,7 +672,7 @@
         "number": 1035,
         "state": "closed",
         "title": "Use an adaptive Tracker mutex on glibc Linux",
-        "updated_at": "2026-10-03T03:46:16Z"
+        "updated_at": "2026-12-01T23:26:57Z"
       },
       "repo": "bloomberg/memray"
     },
@@ -767,7 +767,7 @@
         "created_at": "2026-11-28T12:54:47Z",
         "draft": false,
         "html_url": "https://github.com/ecmwf/eccodes/pull/737",
-        "merge_commit_sha": "4f2c39a6b6956bfff3d0d7747b225d1049a408b7",
+        "merge_commit_sha": "ecf2b0ba4ac1ddf4b5244eaf7708c5e511047a8e",
         "merged_at": null,
         "number": 737,
         "state": "open",
@@ -817,7 +817,7 @@
         "created_at": "2026-10-17T04:36:15Z",
         "draft": false,
         "html_url": "https://github.com/finos/ai-governance-framework/pull/415",
-        "merge_commit_sha": "06598c092894f363bc7ea8a17c711c711a04f842",
+        "merge_commit_sha": "d95213b6aa8e52ab61ee0dad5377b7f82f037afc",
         "merged_at": null,
         "number": 415,
         "state": "open",
@@ -1119,7 +1119,7 @@
         "created_at": "2026-09-25T06:41:05Z",
         "draft": false,
         "html_url": "https://github.com/numpy/numpy/pull/32787",
-        "merge_commit_sha": "30d67efa1e37ebe134bb480c2b492e0bb34e2c89",
+        "merge_commit_sha": "2956a129e2f354587066a648738e531cc8359f08",
         "merged_at": null,
         "number": 32787,
         "state": "open",
@@ -1194,7 +1194,7 @@
         "created_at": "2026-10-06T00:05:56Z",
         "draft": false,
         "html_url": "https://github.com/numpy/numpy/pull/32895",
-        "merge_commit_sha": "f0ca45ba9c043eafaefb9a2432aa909d0ee4f178",
+        "merge_commit_sha": null,
         "merged_at": null,
         "number": 32895,
         "state": "open",
@@ -1219,7 +1219,7 @@
         "created_at": "2026-10-07T16:29:38Z",
         "draft": false,
         "html_url": "https://github.com/opencv/opencv/pull/30177",
-        "merge_commit_sha": "9bea847157dc0d6caa7abefb0a94f766d2b9457c",
+        "merge_commit_sha": "bf43e82f331528bb02c0a1c5bf78e60b650c4adc",
         "merged_at": null,
         "number": 30177,
         "state": "open",
@@ -1421,7 +1421,7 @@
         "created_at": "2026-10-01T00:16:30Z",
         "draft": false,
         "html_url": "https://github.com/python-cffi/cffi/pull/282",
-        "merge_commit_sha": "e5d4e8f710dfc037de89671d9f9c52a5bf9e9c61",
+        "merge_commit_sha": "060408c95f8ee5c8de0d7184bfc41a2168605f75",
         "merged_at": null,
         "number": 282,
         "state": "open",
@@ -1522,12 +1522,12 @@
         "created_at": "2026-11-28T06:29:44Z",
         "draft": false,
         "html_url": "https://github.com/rdkit/rdkit/pull/9932",
-        "merge_commit_sha": "9953f3499390c554a288c313b1aa92d7264a6ad2",
+        "merge_commit_sha": "42f714f0f99172c9d3e58ce5d91a7732f2c5f6fd",
         "merged_at": null,
         "number": 9932,
         "state": "open",
         "title": "Fix aromaticity-dependent prefiltering in tautomer scoring",
-        "updated_at": "2026-11-30T07:56:54Z"
+        "updated_at": "2026-12-01T16:20:21Z"
       },
       "repo": "rdkit/rdkit"
     },
@@ -1547,7 +1547,7 @@
         "created_at": "2026-11-13T17:01:06Z",
         "draft": false,
         "html_url": "https://github.com/root-project/root/pull/24147",
-        "merge_commit_sha": "f0c080d50d26597ba9e2046a3da19fc9b8f3d4ad",
+        "merge_commit_sha": "30c116fad546c34cc7180588ab333cbc7c89c4cf",
         "merged_at": null,
         "number": 24147,
         "state": "open",
@@ -1647,7 +1647,7 @@
         "created_at": "2026-09-21T17:16:56Z",
         "draft": false,
         "html_url": "https://github.com/scipy/scipy/pull/26226",
-        "merge_commit_sha": "f97458de9eeaa6c728a68e398fd8306eb63dfbd8",
+        "merge_commit_sha": "fe081cb7313b39e7f40d22bde739d7ff6d5beb74",
         "merged_at": null,
         "number": 26226,
         "state": "open",
@@ -1823,6 +1823,31 @@
         "state": "closed",
         "title": "Fix direct catchment area totals in aggregated view",
         "updated_at": "2026-12-01T09:25:22Z"
+      },
+      "repo": "teksi/wastewater"
+    },
+    "teksi/wastewater#1278": {
+      "enrichment": {
+        "initial": "curated"
+      },
+      "pr": {
+        "base": {
+          "repo": {
+            "owner": {
+              "login": "teksi"
+            }
+          }
+        },
+        "closed_at": null,
+        "created_at": "2026-12-02T14:03:30Z",
+        "draft": false,
+        "html_url": "https://github.com/teksi/wastewater/pull/1278",
+        "merge_commit_sha": "b8349282e5a669fa511a2eba362f2b686c5723c4",
+        "merged_at": null,
+        "number": 1278,
+        "state": "open",
+        "title": "Fix missing SUBAREAS in SWMM export",
+        "updated_at": "2026-12-02T14:29:45Z"
       },
       "repo": "teksi/wastewater"
     },

@@ -680,6 +680,17 @@
       "source_urls": [
         "https://github.com/ec-jrc/lisflood-code/pull/240"
       ]
+    },
+    "teksi/wastewater#1278": {
+      "what_it_is": "SWMM subcatchment SUBAREAS export",
+      "what_changed": "Propose aligning SUBAREAS state filtering with subcatchment export state handling.",
+      "evidence": "Aletsch export: 0→6 current, 0→8 planned, 0→4 for selected elements.",
+      "why_it_matters": "Preserves roughness and storage parameters needed for rainfall-runoff simulations.",
+      "source_urls": [
+        "https://github.com/teksi/wastewater/pull/1278",
+        "https://github.com/teksi/wastewater/pull/1278#issuecomment-7347923022",
+        "https://github.com/teksi/wastewater/pull/1278#issuecomment-7348639339"
+      ]
     }
   },
   "credited_integrations": [

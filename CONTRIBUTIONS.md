@@ -2,9 +2,11 @@
 
 A live public record of upstream open-source work tracked by CoreFoundry.
 
-**Merged:** 30 · **Integrated separately:** 3 · **Open:** 33 · **Draft:** 0 · **Closed:** 12
+PR totals below track the authored-PR ledger and existing separate integrations; external governance co-authorship and review credit are listed separately.
 
-> **Last synchronized:** 2026-12-01 16:22 UTC
+**Merged:** 30 · **Integrated separately:** 3 · **Open:** 34 · **Draft:** 0 · **Closed:** 12
+
+> **Last synchronized:** 2026-12-02 15:50 UTC
 
 ## Record and attribution
 
@@ -53,10 +55,11 @@ CoreFoundry records **original engineering work and verified upstream outcomes**
 | **[scipy/scipy #26225](https://github.com/scipy/scipy/pull/26225)** | ✅ Merged | Initialized bracketing-solver iteration counts on early-return paths | Correct zero-iteration solver statistics |
 | **[bloomberg/bde #317](https://github.com/bloomberg/bde/pull/317)** | ✅ Integrated | Avoided repeated path-length scans in appendRaw and popLeaf. | 14–65% lower appendRaw latency; 38–73% lower popLeaf latency in microbenchmarks. |
 | **[bloomberg/bde #315](https://github.com/bloomberg/bde/pull/315)** | ✅ Integrated | Removed AIX-only semaphore policy macros while retaining other platform policies. | Linux/macOS policy and contention checks reported; separately integrated upstream. |
+| **[teksi/wastewater #1278](https://github.com/teksi/wastewater/pull/1278)** | 🟢 Open | Propose aligning SUBAREAS state filtering with subcatchment export state handling. | Aletsch export: 0→6 current, 0→8 planned, 0→4 for selected elements. |
 | **[aws/aws-lc #3700](https://github.com/aws/aws-lc/pull/3700)** | 🟢 Open | Used lock-free atomics for common fork-generation checks, preserving fallback behavior. | 14.5% lower RAND_bytes(32) time; 94.9% lower fork-check time in 4-thread tests. |
+| **[rdkit/rdkit #9932](https://github.com/rdkit/rdkit/pull/9932)** | 🟢 Open | Propose replacing five aromaticity-dependent patterns with atomic numbers. | NCI first_5K native C++: 2,274→0 scores/28,299 tautomers; 3→0 canonical/4,991 molecules. |
 | **[rack/rack #2549](https://github.com/rack/rack/pull/2549)** | 🟢 Open | Hash lookups now use the normalized request path, with a regression test added. Array mappings and index handling remain unchanged. | — |
 | **[ec-jrc/lisflood-code #240](https://github.com/ec-jrc/lisflood-code/pull/240)** | 🟢 Open | Proposes capping the upper soil-layer water deficit at zero before lower-layer allocation. | Six-month ETRS89: excess allocations fell 9,448→0 daily and 38,927→0 at 6-hourly. |
-| **[rdkit/rdkit #9932](https://github.com/rdkit/rdkit/pull/9932)** | 🟢 Open | Propose replacing five aromaticity-dependent patterns with atomic numbers. | NCI first_5K native C++: 2,274→0 scores/28,299 tautomers; 3→0 canonical/4,991 molecules. |
 | **[archesproject/arches #13161](https://github.com/archesproject/arches/pull/13161)** | 🟢 Open | Deduplicate each graph/block pair during JSON-LD ZIP imports | Two resources in one block dropped from four to two processing operations. |
 | **[MPAS-Dev/MPAS-Model #1550](https://github.com/MPAS-Dev/MPAS-Model/pull/1550)** | 🟢 Open | Proposes skipping quicksort inner-loop work when sorting equal block-ID keys. | 163,842-cell mesh, 2 ranks: decomposition 1,665.46 ms to 56.69 ms. |
 | **[ecmwf/eccodes #737](https://github.com/ecmwf/eccodes/pull/737)** | 🟢 Open | Proposes an automatic index to narrow concept rule scans using known parameter keys. | Long-running workload, 1 thread: 165.82→81.91 s CPU for 241,152 messages. |
@@ -71,7 +74,6 @@ CoreFoundry records **original engineering work and verified upstream outcomes**
 | **[nginx/nginx #1889](https://github.com/nginx/nginx/pull/1889)** | 🟢 Open | Rejected oversized upstream response headers through existing error handling. | Stress test RSS growth: 183,208 KiB → 44 KiB; 4,691 suite tests reported passing. |
 | **[OpenCPN/OpenCPN #5522](https://github.com/OpenCPN/OpenCPN/pull/5522)** | 🟢 Open | Proposes rejecting positions with GNSS methods No GNSS, Error, or Unavailable. | Regression tests verified on Linux, including with AddressSanitizer. |
 | **[ArduPilot/pymavlink #1329](https://github.com/ArduPilot/pymavlink/pull/1329)** | 🟢 Open | Proposed moving signing timestamp updates until after successful signature verification. | Regression tests passed; staging also passed 2,983 Mocha tests and existing JS/C integration tests. |
-| **[finos/ai-governance-framework #415](https://github.com/finos/ai-governance-framework/pull/415)** | 🟢 Open | Distinguishes a successful evaluation with no matching gating rule (baseline mi-18 authorization applies; mi-24 approval is not required) from a… | The PR describes a one-bullet change in mi-24, with no schema, runtime, or control-model changes. It reports that git diff --check… |
 | **[bloomberg/blazingmq #1806](https://github.com/bloomberg/blazingmq/pull/1806)** | 🟢 Open | Separated key-building storage from final canonical-string storage | Most targeted PR2-vs-PR1 comparisons improved in final staged validation |
 | **[bloomberg/blazingmq #1803](https://github.com/bloomberg/blazingmq/pull/1803)** | 🟢 Open | Removed temporary schema-key string construction | 120/120 controlled hot-path comparisons faster; median CPU ~61% lower in final validation |
 | **[opencv/opencv #30177](https://github.com/opencv/opencv/pull/30177)** | 🟢 Open | Added a macOS BGRA fast path with frame-lifetime handling. | Regression coverage added for repeated frame retrieval. |
@@ -100,6 +102,17 @@ CoreFoundry records **original engineering work and verified upstream outcomes**
 | **[pandas-dev/pandas #69776](https://github.com/pandas-dev/pandas/pull/69776)** | ⚪ Closed | Investigated preservation of the distinction between pd.NA and IEEE NaN across parser paths | Closed / unmerged |
 | **[lz4/lz4 #1927](https://github.com/lz4/lz4/pull/1927)** | ✅ Integrated | Original zero-length fwrite fix proposed in issue #1858; submitted by another contributor and merged upstream. | 10–25% faster tested small buffered writes; PR author publicly confirmed Johnny Kao's code and benchmarks. |
 
+## Governance & Standards Contributions
+
+Specification and control-design contributions; PR status and attribution are separate. Merged guidance does not establish downstream implementation or deployment.
+
+| Project / PR | Status | Attribution | Governance contribution | Evidence |
+|---|---|---|---|---|
+| **[finos/ai-governance-framework #412](https://github.com/finos/ai-governance-framework/pull/412)** | Merged | Co-Authored | Circuit-breaker reset restores operation, not authority; preserve valid mandates, rolling exposure and unresolved transactions. | Adopted in MI-24; co-author commit retained in main. [Review](https://github.com/finos/ai-governance-framework/pull/412#issuecomment-6367411737) · [Adoption](https://github.com/finos/ai-governance-framework/pull/412#issuecomment-6379562278) · [Co-author](https://github.com/finos/ai-governance-framework/commit/490d0fd73e8f47f459698ee8c6e0843e0f9204cc) · [Merge](https://github.com/finos/ai-governance-framework/commit/55234c4c9f438cd1a4f0119670ebefc19a73003f) |
+| **[finos/ai-governance-framework #415](https://github.com/finos/ai-governance-framework/pull/415)** | Open | Authored | Distinguish a confirmed non-gated action from an indeterminate approval-policy evaluation; fail closed in the latter case. | Contributor-authored MI-24 wording proposal; no executable code. [Proposal](https://github.com/finos/ai-governance-framework/pull/415) |
+| **[finos/ai-governance-framework #422](https://github.com/finos/ai-governance-framework/pull/422)** | Open | Credited | Include resulting obligations and exposures in mandate checks; require atomic registration of a stable action identifier to prevent duplicate commitments. | Exposure wording applied; atomic-registration refinement accepted in review, final integration unverified. [Applied wording](https://github.com/finos/ai-governance-framework/pull/422#discussion_r4375506676) · [Atomicity review](https://github.com/finos/ai-governance-framework/pull/422#discussion_r4751135146) · [Author response](https://github.com/finos/ai-governance-framework/pull/422#discussion_r4755011499) |
+| **[finos/ai-governance-framework #425](https://github.com/finos/ai-governance-framework/pull/425)** | Open | Credited | Distinguish collective risk from individual-agent noncompliance; keep aggregate risk controls applicable beyond reservable or reversible workflows. | Original issues #420 and #421 cited; MI-22 suggestion applied verbatim. Cross-institutional authorization is a separate original issue. [Collective risk](https://github.com/finos/ai-governance-framework/issues/420) · [Cross-institutional authority](https://github.com/finos/ai-governance-framework/issues/421) · [Adopted wording](https://github.com/finos/ai-governance-framework/pull/425#discussion_r4650265388) |
+
 ## Original discoveries, validated research & upstream-integrated findings
 
 Original discoveries, tested solutions, regression coverage and reviews adopted upstream; final implementation and PR authorship are recorded separately from research credit.
@@ -118,7 +131,8 @@ This file is generated by `.github/workflows/sync-contributions.yml` from:
 
 1. public upstream PR state from GitHub;
 2. curated display metadata in `data/contribution_metadata.json`;
-3. curated independently discovered bugs, validated solutions, credited integrations and review findings.
+3. curated independently discovered bugs, validated solutions, credited integrations and review findings;
+4. curated governance contributions with live upstream PR status and explicit attribution.
 
 New public upstream PRs authored by the tracked contributor are discovered automatically. Closed-but-unmerged work remains visible unless explicitly excluded in metadata.
 
