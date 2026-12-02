@@ -38,9 +38,9 @@ class LedgerTests(unittest.TestCase):
             with mock.patch.multiple(sync, ROOT=root,
                     METADATA_PATH=root / "data" / "contribution_metadata.json",
                     OUTPUT_PATH=root / "CONTRIBUTIONS.md",
-                    REGISTRY_PATH=root / "data" / "contribution_registry.json"), \\
-                 mock.patch.object(sync, "discover_prs", return_value=[{}]), \\
-                 mock.patch.object(sync, "fetch_pr", return_value=("upstream/library", authored)), \\
+                    REGISTRY_PATH=root / "data" / "contribution_registry.json"), \
+                 mock.patch.object(sync, "discover_prs", return_value=[{}]), \
+                 mock.patch.object(sync, "fetch_pr", return_value=("upstream/library", authored)), \
                  mock.patch.object(sync, "api_get", side_effect=lambda path: authored if path.endswith("/1") else external):
                 sync.main()
                 first = (root / "CONTRIBUTIONS.md").read_bytes()
