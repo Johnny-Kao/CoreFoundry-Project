@@ -1,5 +1,19 @@
 # Security Research — Confirmed Upstream Findings
 
+## GHSA-6hgq-w42w-26pg — OpenEMS Edge authorization flaw
+
+**Independent vulnerability reporter: Johnny Kao (`Johnny-Kao`), jointly credited with Sharvil Shetty and Karsten Scholten.**  
+**Upstream status:** **FIXED AND RELEASED** in OpenEMS 2026.12.0.  
+**Public evidence:** [GitHub Security Advisory GHSA-6hgq-w42w-26pg](https://github.com/OpenEMS/openems/security/advisories/GHSA-6hgq-w42w-26pg) and [OpenEMS 2026.12.0 release notes](https://github.com/OpenEMS/openems/releases/tag/2026.12.0).  
+**Attribution type:** Independent security discovery / jointly credited reporter; not a claim of exclusive discovery or remediation authorship.
+
+### Finding and disposition
+
+Johnny independently investigated and responsibly reported an authorization flaw in OpenEMS Edge. The 2026.12.0 release notes identify the security fix and explicitly credit all three reporters, including Johnny. The public advisory and released remediation establish upstream recognition and disposition.
+
+**Limits:** This record does not claim sole discovery, CVE assignment, a particular CVSS score, or authorship of the upstream fix. Private disclosure materials are not reproduced here.
+
+
 ## CERN ROOT #23940 — RNTuple mini-file anchor decompression
 
 **Original security issue discoverer and reporter: Johnny Kao.**  
