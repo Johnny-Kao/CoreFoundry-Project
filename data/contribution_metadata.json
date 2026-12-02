@@ -801,13 +801,21 @@
     {
       "repo": "finos/ai-governance-framework",
       "number": 422,
-      "attribution": "credited",
-      "what_changed": "Include resulting obligations and exposures in mandate checks; require atomic registration of a stable action identifier to prevent duplicate commitments.",
-      "evidence": "Exposure wording applied; atomic-registration refinement accepted in review, final integration unverified.",
+      "attribution": "co-authored",
+      "what_changed": "Contributed mandate-scope and resulting obligations/exposures guidance; proposed atomic registration of stable action identifiers.",
+      "evidence": "Exposure wording co-authored in 986319c and retained in open PR; atomicity refinement accepted in review, not yet committed.",
       "sources": [
+        {
+          "label": "Original mandate scope",
+          "url": "https://github.com/finos/ai-governance-framework/issues/407#issuecomment-6229970585"
+        },
         {
           "label": "Applied wording",
           "url": "https://github.com/finos/ai-governance-framework/pull/422#discussion_r4375506676"
+        },
+        {
+          "label": "Co-author commit",
+          "url": "https://github.com/finos/ai-governance-framework/commit/986319c4727bdbd890011f6ab758449bc5121f11"
         },
         {
           "label": "Atomicity review",
