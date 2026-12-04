@@ -691,6 +691,35 @@
         "https://github.com/teksi/wastewater/pull/1278#issuecomment-7347923022",
         "https://github.com/teksi/wastewater/pull/1278#issuecomment-7348639339"
       ]
+    },
+    "quickfix-j/quickfixj#1398": {
+      "what_it_is": "SessionSettings variable interpolation",
+      "what_changed": "Proposed using Matcher.quoteReplacement() to preserve literal replacement characters.",
+      "evidence": "Added tests for Windows paths and dollar signs; changed line is fully covered.",
+      "why_it_matters": "Correctly preserves Windows paths and dollar signs during settings interpolation.",
+      "source_urls": [
+        "https://github.com/quickfix-j/quickfixj/pull/1398",
+        "https://github.com/quickfix-j/quickfixj/pull/1398#issuecomment-7395852353"
+      ]
+    },
+    "quickfix-j/quickfixj#1399": {
+      "what_it_is": "SingleThreadedEventHandlingStrategy graceful shutdown",
+      "what_changed": "Proposed adjusting synchronization so queued messages drain during shutdown without changing shutdown order.",
+      "evidence": "Java 21 SingleThreadedEventHandlingStrategyTest: 12 passed; changed lines and branches fully covered.",
+      "why_it_matters": "Preserves queued message processing and the session timer grace period during shutdown.",
+      "source_urls": [
+        "https://github.com/quickfix-j/quickfixj/pull/1399",
+        "https://github.com/quickfix-j/quickfixj/pull/1399#issuecomment-7395852117"
+      ]
+    },
+    "OpenRailAssociation/netzgrafik-editor-frontend#1594": {
+      "what_it_is": "OD graph construction for trainruns with disconnected sections",
+      "what_changed": "Proposed collecting a root iterator for each connected trainrun part when building graph edges.",
+      "evidence": "Reconnect fixture: proposed change includes 128 vs. 96 directed section edges over 16 hours.",
+      "why_it_matters": "Keeps valid journeys in OD analysis without connecting sections across gaps.",
+      "source_urls": [
+        "https://github.com/OpenRailAssociation/netzgrafik-editor-frontend/pull/1594"
+      ]
     }
   },
   "credited_integrations": [

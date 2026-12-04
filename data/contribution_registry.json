@@ -16,7 +16,7 @@
         "created_at": "2026-11-06T13:48:44Z",
         "draft": false,
         "html_url": "https://github.com/ArduPilot/pymavlink/pull/1329",
-        "merge_commit_sha": "9cba0ecf39e944b0fe2aa37cdb2d557527a193c4",
+        "merge_commit_sha": "bad15c583745f35e370a4b016d7e0939d0d1b5ff",
         "merged_at": null,
         "number": 1329,
         "state": "open",
@@ -125,6 +125,29 @@
         "updated_at": "2026-10-01T06:16:17Z"
       },
       "repo": "Blosc/python-blosc2"
+    },
+    "ESCOMP/CTSM#4383": {
+      "enrichment": {},
+      "pr": {
+        "base": {
+          "repo": {
+            "owner": {
+              "login": "ESCOMP"
+            }
+          }
+        },
+        "closed_at": null,
+        "created_at": "2026-12-03T00:15:13Z",
+        "draft": true,
+        "html_url": "https://github.com/ESCOMP/CTSM/pull/4383",
+        "merge_commit_sha": "9c2ee28886d735afed31e2d6106053db0da0a6db",
+        "merged_at": null,
+        "number": 4383,
+        "state": "open",
+        "title": "Account for fractional snow cover in Vionnet overburden compaction",
+        "updated_at": "2026-12-03T17:25:52Z"
+      },
+      "repo": "ESCOMP/CTSM"
     },
     "Geant4/geant4#143": {
       "enrichment": {
@@ -299,6 +322,31 @@
       },
       "repo": "OpenEMS/openems"
     },
+    "OpenRailAssociation/netzgrafik-editor-frontend#1594": {
+      "enrichment": {
+        "initial": "curated"
+      },
+      "pr": {
+        "base": {
+          "repo": {
+            "owner": {
+              "login": "OpenRailAssociation"
+            }
+          }
+        },
+        "closed_at": null,
+        "created_at": "2026-12-03T18:02:25Z",
+        "draft": false,
+        "html_url": "https://github.com/OpenRailAssociation/netzgrafik-editor-frontend/pull/1594",
+        "merge_commit_sha": "a84c6e32e8caf03ee8a25e73d06b7f8d423972a8",
+        "merged_at": null,
+        "number": 1594,
+        "state": "open",
+        "title": "fix: include disconnected trainrun parts in the OD graph",
+        "updated_at": "2026-12-03T18:11:46Z"
+      },
+      "repo": "OpenRailAssociation/netzgrafik-editor-frontend"
+    },
     "PX4/PX4-Autopilot#29537": {
       "enrichment": {
         "initial": "completed"
@@ -345,7 +393,30 @@
         "number": 242,
         "state": "closed",
         "title": "fix(converter): preserve disconnected trainrun sections",
-        "updated_at": "2026-11-30T09:49:03Z"
+        "updated_at": "2026-12-03T08:41:43Z"
+      },
+      "repo": "SchweizerischeBundesbahnen/netzgrafik-editor-converter"
+    },
+    "SchweizerischeBundesbahnen/netzgrafik-editor-converter#250": {
+      "enrichment": {},
+      "pr": {
+        "base": {
+          "repo": {
+            "owner": {
+              "login": "SchweizerischeBundesbahnen"
+            }
+          }
+        },
+        "closed_at": null,
+        "created_at": "2026-12-03T07:10:22Z",
+        "draft": false,
+        "html_url": "https://github.com/SchweizerischeBundesbahnen/netzgrafik-editor-converter/pull/250",
+        "merge_commit_sha": "9791bb546ecb9afe1d7667014365ef4555ee0f3b",
+        "merged_at": null,
+        "number": 250,
+        "state": "open",
+        "title": "fix(converter): preserve timetable semantics and GTFS export consistency",
+        "updated_at": "2026-12-03T07:19:20Z"
       },
       "repo": "SchweizerischeBundesbahnen/netzgrafik-editor-converter"
     },
@@ -440,7 +511,7 @@
         "created_at": "2026-09-21T12:52:36Z",
         "draft": false,
         "html_url": "https://github.com/apple/container/pull/2292",
-        "merge_commit_sha": "315796fc7f7898c615348ab53a8c4bcc60f412b0",
+        "merge_commit_sha": "6249eed5ff814f28b760fdf9aa1c33af7516561c",
         "merged_at": null,
         "number": 2292,
         "state": "open",
@@ -490,7 +561,7 @@
         "created_at": "2026-11-29T18:23:13Z",
         "draft": false,
         "html_url": "https://github.com/archesproject/arches/pull/13161",
-        "merge_commit_sha": "19e54895058709f26a5478b126f7a76591f3289e",
+        "merge_commit_sha": "188d5e8c0c77a8a02f2b6804c8a88c6abba77ca1",
         "merged_at": null,
         "number": 13161,
         "state": "open",
@@ -515,7 +586,7 @@
         "created_at": "2026-10-27T01:29:36Z",
         "draft": false,
         "html_url": "https://github.com/aws/aws-lc/pull/3700",
-        "merge_commit_sha": "4f38f49cc62a752841f29d007164128e71b64931",
+        "merge_commit_sha": "005cabf63ca54592f928e7bc8be01b4430d4ec12",
         "merged_at": null,
         "number": 3700,
         "state": "open",
@@ -592,7 +663,7 @@
         "created_at": "2026-10-08T19:48:23Z",
         "draft": false,
         "html_url": "https://github.com/bloomberg/bde/pull/319",
-        "merge_commit_sha": "709df61485ef0e112be7b0c2389324556b175851",
+        "merge_commit_sha": "16eef8e72cad21f76ded7f49a112dd8fe901925f",
         "merged_at": null,
         "number": 319,
         "state": "open",
@@ -617,7 +688,7 @@
         "created_at": "2026-10-03T19:54:28Z",
         "draft": false,
         "html_url": "https://github.com/bloomberg/blazingmq/pull/1803",
-        "merge_commit_sha": "64fc37a888cf56346929138fe7cf5c2fcc878f7d",
+        "merge_commit_sha": "fe6f7e1b8fa4cf6a019d100a59b74e1cca57eac5",
         "merged_at": null,
         "number": 1803,
         "state": "open",
@@ -642,7 +713,7 @@
         "created_at": "2026-10-03T20:11:57Z",
         "draft": false,
         "html_url": "https://github.com/bloomberg/blazingmq/pull/1806",
-        "merge_commit_sha": "c7ddee6d8346d50925f5996f4c0dadb4690985d3",
+        "merge_commit_sha": "0c6ab2b34f855b187ea1d2fb56971e17c52b6c60",
         "merged_at": null,
         "number": 1806,
         "state": "open",
@@ -767,7 +838,7 @@
         "created_at": "2026-11-28T12:54:47Z",
         "draft": false,
         "html_url": "https://github.com/ecmwf/eccodes/pull/737",
-        "merge_commit_sha": "ecf2b0ba4ac1ddf4b5244eaf7708c5e511047a8e",
+        "merge_commit_sha": "a484e4a7a7169efa2ddb2ef11b3b0cf09f510fcf",
         "merged_at": null,
         "number": 737,
         "state": "open",
@@ -845,7 +916,7 @@
         "number": 12195,
         "state": "closed",
         "title": "Fix aggregate loss curve statistics for missing realizations",
-        "updated_at": "2026-11-27T05:27:28Z"
+        "updated_at": "2026-12-03T11:49:12Z"
       },
       "repo": "gem/oq-engine"
     },
@@ -865,7 +936,7 @@
         "created_at": "2026-11-25T16:39:06Z",
         "draft": false,
         "html_url": "https://github.com/geodynamics/aspect/pull/7485",
-        "merge_commit_sha": "4cda6b7c2f46be7b62ac5526de38d9e9cce42367",
+        "merge_commit_sha": "cb54271088cd69091c934304ee944444e5338be0",
         "merged_at": null,
         "number": 7485,
         "state": "open",
@@ -1119,7 +1190,7 @@
         "created_at": "2026-09-25T06:41:05Z",
         "draft": false,
         "html_url": "https://github.com/numpy/numpy/pull/32787",
-        "merge_commit_sha": "2956a129e2f354587066a648738e531cc8359f08",
+        "merge_commit_sha": "ffcbb1f84d125805221b1460287b97ad6e0c19fc",
         "merged_at": null,
         "number": 32787,
         "state": "open",
@@ -1219,7 +1290,7 @@
         "created_at": "2026-10-07T16:29:38Z",
         "draft": false,
         "html_url": "https://github.com/opencv/opencv/pull/30177",
-        "merge_commit_sha": "bf43e82f331528bb02c0a1c5bf78e60b650c4adc",
+        "merge_commit_sha": "3d8d0fc4784a90d131fe0b86f5dbe1eaafcea9b0",
         "merged_at": null,
         "number": 30177,
         "state": "open",
@@ -1421,7 +1492,7 @@
         "created_at": "2026-10-01T00:16:30Z",
         "draft": false,
         "html_url": "https://github.com/python-cffi/cffi/pull/282",
-        "merge_commit_sha": "060408c95f8ee5c8de0d7184bfc41a2168605f75",
+        "merge_commit_sha": "4ffb601a374bde04ef176fc040a11d81042af552",
         "merged_at": null,
         "number": 282,
         "state": "open",
@@ -1481,6 +1552,102 @@
       },
       "repo": "quickfix-j/quickfixj"
     },
+    "quickfix-j/quickfixj#1396": {
+      "enrichment": {},
+      "pr": {
+        "base": {
+          "repo": {
+            "owner": {
+              "login": "quickfix-j"
+            }
+          }
+        },
+        "closed_at": null,
+        "created_at": "2026-12-03T07:42:30Z",
+        "draft": false,
+        "html_url": "https://github.com/quickfix-j/quickfixj/pull/1396",
+        "merge_commit_sha": "c845bac0878d7e56dd2bd85cd313fbf7b36d9e09",
+        "merged_at": null,
+        "number": 1396,
+        "state": "open",
+        "title": "Fix repeating group count changes affecting cloned messages",
+        "updated_at": "2026-12-03T08:57:37Z"
+      },
+      "repo": "quickfix-j/quickfixj"
+    },
+    "quickfix-j/quickfixj#1397": {
+      "enrichment": {},
+      "pr": {
+        "base": {
+          "repo": {
+            "owner": {
+              "login": "quickfix-j"
+            }
+          }
+        },
+        "closed_at": null,
+        "created_at": "2026-12-03T07:42:44Z",
+        "draft": false,
+        "html_url": "https://github.com/quickfix-j/quickfixj/pull/1397",
+        "merge_commit_sha": "911e23a9e4c9947f33727f7844548506f884b562",
+        "merged_at": null,
+        "number": 1397,
+        "state": "open",
+        "title": "Fix queue watermark handling when the lower watermark is zero",
+        "updated_at": "2026-12-03T08:58:29Z"
+      },
+      "repo": "quickfix-j/quickfixj"
+    },
+    "quickfix-j/quickfixj#1398": {
+      "enrichment": {
+        "initial": "curated"
+      },
+      "pr": {
+        "base": {
+          "repo": {
+            "owner": {
+              "login": "quickfix-j"
+            }
+          }
+        },
+        "closed_at": null,
+        "created_at": "2026-12-03T23:11:27Z",
+        "draft": false,
+        "html_url": "https://github.com/quickfix-j/quickfixj/pull/1398",
+        "merge_commit_sha": "8b77d7549d4c9e9fc078f84e7d4a17d98b622637",
+        "merged_at": null,
+        "number": 1398,
+        "state": "open",
+        "title": "Preserve literal characters in SessionSettings variable interpolation",
+        "updated_at": "2026-12-03T23:40:30Z"
+      },
+      "repo": "quickfix-j/quickfixj"
+    },
+    "quickfix-j/quickfixj#1399": {
+      "enrichment": {
+        "initial": "curated"
+      },
+      "pr": {
+        "base": {
+          "repo": {
+            "owner": {
+              "login": "quickfix-j"
+            }
+          }
+        },
+        "closed_at": null,
+        "created_at": "2026-12-03T23:11:30Z",
+        "draft": false,
+        "html_url": "https://github.com/quickfix-j/quickfixj/pull/1399",
+        "merge_commit_sha": "e1f2ec68d3b2107d5f715857cf1b475bdd8c250a",
+        "merged_at": null,
+        "number": 1399,
+        "state": "open",
+        "title": "Fix graceful shutdown in SingleThreadedEventHandlingStrategy",
+        "updated_at": "2026-12-03T23:40:29Z"
+      },
+      "repo": "quickfix-j/quickfixj"
+    },
     "rack/rack#2549": {
       "enrichment": {
         "initial": "completed"
@@ -1522,7 +1689,7 @@
         "created_at": "2026-11-28T06:29:44Z",
         "draft": false,
         "html_url": "https://github.com/rdkit/rdkit/pull/9932",
-        "merge_commit_sha": "42f714f0f99172c9d3e58ce5d91a7732f2c5f6fd",
+        "merge_commit_sha": "ecab3e5bdd9f066acde588313f6fc42366a2c499",
         "merged_at": null,
         "number": 9932,
         "state": "open",
@@ -1547,7 +1714,7 @@
         "created_at": "2026-11-13T17:01:06Z",
         "draft": false,
         "html_url": "https://github.com/root-project/root/pull/24147",
-        "merge_commit_sha": "30c116fad546c34cc7180588ab333cbc7c89c4cf",
+        "merge_commit_sha": "620ee954a82456db7d2fcefd18fc1eabb287cb90",
         "merged_at": null,
         "number": 24147,
         "state": "open",
@@ -1647,7 +1814,7 @@
         "created_at": "2026-09-21T17:16:56Z",
         "draft": false,
         "html_url": "https://github.com/scipy/scipy/pull/26226",
-        "merge_commit_sha": "fe081cb7313b39e7f40d22bde739d7ff6d5beb74",
+        "merge_commit_sha": "cf9cbdb53a9ff7fdabb176ff6928ba9b57eaa22a",
         "merged_at": null,
         "number": 26226,
         "state": "open",
@@ -1842,12 +2009,81 @@
         "created_at": "2026-12-02T14:03:30Z",
         "draft": false,
         "html_url": "https://github.com/teksi/wastewater/pull/1278",
-        "merge_commit_sha": "b8349282e5a669fa511a2eba362f2b686c5723c4",
+        "merge_commit_sha": "5d479aed364987e1002a832aa72d93de4e5910a2",
         "merged_at": null,
         "number": 1278,
         "state": "open",
         "title": "Fix missing SUBAREAS in SWMM export",
         "updated_at": "2026-12-02T14:29:45Z"
+      },
+      "repo": "teksi/wastewater"
+    },
+    "teksi/wastewater#1280": {
+      "enrichment": {},
+      "pr": {
+        "base": {
+          "repo": {
+            "owner": {
+              "login": "teksi"
+            }
+          }
+        },
+        "closed_at": null,
+        "created_at": "2026-12-02T22:30:32Z",
+        "draft": false,
+        "html_url": "https://github.com/teksi/wastewater/pull/1280",
+        "merge_commit_sha": "bcda7ac137b833c6bb61dc163b5a8504b658a65f",
+        "merged_at": null,
+        "number": 1280,
+        "state": "open",
+        "title": "Fix pump startup and shutoff depths in SWMM export",
+        "updated_at": "2026-12-02T22:35:31Z"
+      },
+      "repo": "teksi/wastewater"
+    },
+    "teksi/wastewater#1281": {
+      "enrichment": {},
+      "pr": {
+        "base": {
+          "repo": {
+            "owner": {
+              "login": "teksi"
+            }
+          }
+        },
+        "closed_at": null,
+        "created_at": "2026-12-03T03:27:30Z",
+        "draft": false,
+        "html_url": "https://github.com/teksi/wastewater/pull/1281",
+        "merge_commit_sha": "fd37e4002b871fc6b0f2250c04bb6590c1b549b5",
+        "merged_at": null,
+        "number": 1281,
+        "state": "open",
+        "title": "Improve CI reliability and test coverage",
+        "updated_at": "2026-12-03T15:39:57Z"
+      },
+      "repo": "teksi/wastewater"
+    },
+    "teksi/wastewater#1283": {
+      "enrichment": {},
+      "pr": {
+        "base": {
+          "repo": {
+            "owner": {
+              "login": "teksi"
+            }
+          }
+        },
+        "closed_at": null,
+        "created_at": "2026-12-03T11:43:42Z",
+        "draft": false,
+        "html_url": "https://github.com/teksi/wastewater/pull/1283",
+        "merge_commit_sha": "403620b52ff419a137136a8271cb3c6db84fd25d",
+        "merged_at": null,
+        "number": 1283,
+        "state": "open",
+        "title": "Preserve downstream log card references in DSS import and export",
+        "updated_at": "2026-12-03T12:59:34Z"
       },
       "repo": "teksi/wastewater"
     },

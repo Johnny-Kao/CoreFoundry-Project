@@ -4,9 +4,9 @@ A live public record of upstream open-source work tracked by CoreFoundry.
 
 PR totals below track the authored-PR ledger and existing separate integrations; external governance co-authorship and review credit are listed separately.
 
-**Merged:** 30 · **Integrated separately:** 3 · **Open:** 34 · **Draft:** 0 · **Closed:** 12
+**Merged:** 30 · **Integrated separately:** 3 · **Open:** 43 · **Draft:** 1 · **Closed:** 12
 
-> **Last synchronized:** 2026-12-02 16:06 UTC
+> **Last synchronized:** 2026-12-04 01:15 UTC
 
 ## Record and attribution
 
@@ -55,6 +55,15 @@ CoreFoundry records **original engineering work and verified upstream outcomes**
 | **[scipy/scipy #26225](https://github.com/scipy/scipy/pull/26225)** | ✅ Merged | Initialized bracketing-solver iteration counts on early-return paths | Correct zero-iteration solver statistics |
 | **[bloomberg/bde #317](https://github.com/bloomberg/bde/pull/317)** | ✅ Integrated | Avoided repeated path-length scans in appendRaw and popLeaf. | 14–65% lower appendRaw latency; 38–73% lower popLeaf latency in microbenchmarks. |
 | **[bloomberg/bde #315](https://github.com/bloomberg/bde/pull/315)** | ✅ Integrated | Removed AIX-only semaphore policy macros while retaining other platform policies. | Linux/macOS policy and contention checks reported; separately integrated upstream. |
+| **[quickfix-j/quickfixj #1398](https://github.com/quickfix-j/quickfixj/pull/1398)** | 🟢 Open | Proposed using Matcher.quoteReplacement() to preserve literal replacement characters. | Added tests for Windows paths and dollar signs; changed line is fully covered. |
+| **[quickfix-j/quickfixj #1399](https://github.com/quickfix-j/quickfixj/pull/1399)** | 🟢 Open | Proposed adjusting synchronization so queued messages drain during shutdown without changing shutdown order. | Java 21 SingleThreadedEventHandlingStrategyTest: 12 passed; changed lines and branches fully covered. |
+| **[OpenRailAssociation/netzgrafik-editor-frontend #1594](https://github.com/OpenRailAssociation/netzgrafik-editor-frontend/pull/1594)** | 🟢 Open | Proposed collecting a root iterator for each connected trainrun part when building graph edges. | Reconnect fixture: proposed change includes 128 vs. 96 directed section edges over 16 hours. |
+| **[teksi/wastewater #1281](https://github.com/teksi/wastewater/pull/1281)** | 🟢 Open | Improve CI reliability and test coverage | — |
+| **[teksi/wastewater #1283](https://github.com/teksi/wastewater/pull/1283)** | 🟢 Open | Preserve downstream log card references in DSS import and export | — |
+| **[quickfix-j/quickfixj #1397](https://github.com/quickfix-j/quickfixj/pull/1397)** | 🟢 Open | Fix queue watermark handling when the lower watermark is zero | — |
+| **[quickfix-j/quickfixj #1396](https://github.com/quickfix-j/quickfixj/pull/1396)** | 🟢 Open | Fix repeating group count changes affecting cloned messages | — |
+| **[SchweizerischeBundesbahnen/netzgrafik-editor-converter #250](https://github.com/SchweizerischeBundesbahnen/netzgrafik-editor-converter/pull/250)** | 🟢 Open | fix(converter): preserve timetable semantics and GTFS export consistency | — |
+| **[teksi/wastewater #1280](https://github.com/teksi/wastewater/pull/1280)** | 🟢 Open | Fix pump startup and shutoff depths in SWMM export | — |
 | **[teksi/wastewater #1278](https://github.com/teksi/wastewater/pull/1278)** | 🟢 Open | Propose aligning SUBAREAS state filtering with subcatchment export state handling. | Aletsch export: 0→6 current, 0→8 planned, 0→4 for selected elements. |
 | **[aws/aws-lc #3700](https://github.com/aws/aws-lc/pull/3700)** | 🟢 Open | Used lock-free atomics for common fork-generation checks, preserving fallback behavior. | 14.5% lower RAND_bytes(32) time; 94.9% lower fork-check time in 4-thread tests. |
 | **[rdkit/rdkit #9932](https://github.com/rdkit/rdkit/pull/9932)** | 🟢 Open | Propose replacing five aromaticity-dependent patterns with atomic numbers. | NCI first_5K native C++: 2,274→0 scores/28,299 tautomers; 3→0 canonical/4,991 molecules. |
@@ -88,6 +97,7 @@ CoreFoundry records **original engineering work and verified upstream outcomes**
 | **[scientific-python/blog.scientific-python.org #277](https://github.com/scientific-python/blog.scientific-python.org/pull/277)** | 🟢 Open | The PR adds article content that focuses on reusing information from prior searches, deciding when locality is useful, the 8 / 16 / 32 observation… | — |
 | **[scipy/scipy #26226](https://github.com/scipy/scipy/pull/26226)** | 🟢 Open | Handled single-coefficient cspline1d_eval/qspline1d_eval without recursive failure | Correctness fix; targeted tests passed |
 | **[apple/container #2293](https://github.com/apple/container/pull/2293)** | 🟢 Open | Reconciled persisted container state with still-running runtimes after apiserver restart | End-to-end state recovery and stop/kill behavior validated on macOS |
+| **[ESCOMP/CTSM #4383](https://github.com/ESCOMP/CTSM/pull/4383)** | 🟡 Draft | Account for fractional snow cover in Vionnet overburden compaction | — |
 | **[bloomberg/memray #1040](https://github.com/bloomberg/memray/pull/1040)** | ⚪ Closed | The production change is limited to src/memray/_memray/record_writer.cpp, tests/integration/test_record_writer.py, and news/1039.feature.rst. It… | — |
 | **[scionproto/scion #5011](https://github.com/scionproto/scion/pull/5011)** | ⚪ Closed | Replaces a temporary slice with a fixed-size stack buffer while retaining CRC64 hashing and path selection. | The author reports controlled encoder tests reduced allocations from 4 to 1 per packet and wall time by about 9–11% across tested… |
 | **[TNO-Quantum/communication.qkd_key_rate #7](https://github.com/TNO-Quantum/communication.qkd_key_rate/pull/7)** | ⚪ Closed | Proposed replacing the single-photon error count with its rate in privacy amplification | At 10^12 pulses and 0.2 dB attenuation, calculated rate changed from 0.03480129 to 0.02943905. |
