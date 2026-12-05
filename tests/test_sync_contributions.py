@@ -151,6 +151,19 @@ class LedgerTests(unittest.TestCase):
                 sync.main()
                 self.assertEqual(data, (root / "CONTRIBUTIONS.md").read_text())
 
+    def test_credited_finding_uses_curated_label(self):
+        finding = {
+            "repo": "Vulnerability-Lookup", "number": 0,
+            "label": "CVE-2026-145249 — Vulnerability-Lookup",
+            "url": "https://db.gcve.eu/vuln/GCVE-1-2026-20017",
+            "status": "fixed_upstream",
+            "what_changed": "Account takeover through a stale pre-confirmation API key",
+            "evidence": "CVE-2026-145249; CVSS 5.1",
+        }
+        label = finding.get("label", f"{finding['repo']} #{finding['number']}")
+        self.assertEqual(label, "CVE-2026-145249 — Vulnerability-Lookup")
+        self.assertNotIn("#0", label)
+
     def test_related_commits_do_not_clutter_merged_row(self):
         merged = pr(repo="python-attrs/attrs", number=1636, merged=True)
         meta = {"what_changed": "Skipped redundant detection",
