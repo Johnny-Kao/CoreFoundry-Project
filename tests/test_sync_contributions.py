@@ -164,6 +164,33 @@ class LedgerTests(unittest.TestCase):
         self.assertEqual(label, "CVE-2026-145249 — Vulnerability-Lookup")
         self.assertNotIn("#0", label)
 
+    def test_credited_finding_custom_label_is_rendered(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            (root / "data").mkdir()
+            finding = {
+                "repo": "Vulnerability-Lookup", "number": 0,
+                "label": "CVE-2026-145249 — Vulnerability-Lookup",
+                "url": "https://db.gcve.eu/vuln/GCVE-1-2026-20017",
+                "status": "fixed_upstream",
+                "what_changed": "Unconfirmed registration API key remained valid after email confirmation",
+                "evidence": "CVE-2026-145249; CVSS 4.0 5.1; same-day fix",
+            }
+            metadata = {"entries": {}, "credited_findings": [finding]}
+            (root / "data" / "contribution_metadata.json").write_text(
+                json.dumps(metadata), encoding="utf-8")
+            with mock.patch.multiple(
+                    sync, ROOT=root,
+                    METADATA_PATH=root / "data" / "contribution_metadata.json",
+                    OUTPUT_PATH=root / "CONTRIBUTIONS.md",
+                    REGISTRY_PATH=root / "data" / "contribution_registry.json"), \
+                 mock.patch.object(sync, "discover_prs", return_value=[]):
+                sync.main()
+            ledger = (root / "CONTRIBUTIONS.md").read_text(encoding="utf-8")
+            self.assertIn("CVE-2026-145249 — Vulnerability-Lookup", ledger)
+            self.assertNotIn("Vulnerability-Lookup #0", ledger)
+            self.assertIn("Fixed upstream", ledger)
+
     def test_related_commits_do_not_clutter_merged_row(self):
         merged = pr(repo="python-attrs/attrs", number=1636, merged=True)
         meta = {"what_changed": "Skipped redundant detection",
