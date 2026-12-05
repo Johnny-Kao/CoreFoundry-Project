@@ -6,7 +6,7 @@ PR totals below track the authored-PR ledger and existing separate integrations;
 
 **Merged:** 30 · **Integrated separately:** 3 · **Open:** 43 · **Draft:** 1 · **Closed:** 12
 
-> **Last synchronized:** 2026-12-04 01:15 UTC
+> **Last synchronized:** 2026-12-05 01:31 UTC
 
 ## Record and attribution
 
@@ -55,11 +55,12 @@ CoreFoundry records **original engineering work and verified upstream outcomes**
 | **[scipy/scipy #26225](https://github.com/scipy/scipy/pull/26225)** | ✅ Merged | Initialized bracketing-solver iteration counts on early-return paths | Correct zero-iteration solver statistics |
 | **[bloomberg/bde #317](https://github.com/bloomberg/bde/pull/317)** | ✅ Integrated | Avoided repeated path-length scans in appendRaw and popLeaf. | 14–65% lower appendRaw latency; 38–73% lower popLeaf latency in microbenchmarks. |
 | **[bloomberg/bde #315](https://github.com/bloomberg/bde/pull/315)** | ✅ Integrated | Removed AIX-only semaphore policy macros while retaining other platform policies. | Linux/macOS policy and contention checks reported; separately integrated upstream. |
+| **[OpenRailAssociation/netzgrafik-editor-frontend #1594](https://github.com/OpenRailAssociation/netzgrafik-editor-frontend/pull/1594)** | 🟢 Open | Proposed collecting a root iterator for each connected trainrun part when building graph edges. | Reconnect fixture: proposed change includes 128 vs. 96 directed section edges over 16 hours. |
+| **[ecmwf/eccodes #737](https://github.com/ecmwf/eccodes/pull/737)** | 🟢 Open | Proposes an automatic index to narrow concept rule scans using known parameter keys. | Long-running workload, 1 thread: 165.82→81.91 s CPU for 241,152 messages. |
 | **[quickfix-j/quickfixj #1398](https://github.com/quickfix-j/quickfixj/pull/1398)** | 🟢 Open | Proposed using Matcher.quoteReplacement() to preserve literal replacement characters. | Added tests for Windows paths and dollar signs; changed line is fully covered. |
 | **[quickfix-j/quickfixj #1399](https://github.com/quickfix-j/quickfixj/pull/1399)** | 🟢 Open | Proposed adjusting synchronization so queued messages drain during shutdown without changing shutdown order. | Java 21 SingleThreadedEventHandlingStrategyTest: 12 passed; changed lines and branches fully covered. |
-| **[OpenRailAssociation/netzgrafik-editor-frontend #1594](https://github.com/OpenRailAssociation/netzgrafik-editor-frontend/pull/1594)** | 🟢 Open | Proposed collecting a root iterator for each connected trainrun part when building graph edges. | Reconnect fixture: proposed change includes 128 vs. 96 directed section edges over 16 hours. |
-| **[teksi/wastewater #1281](https://github.com/teksi/wastewater/pull/1281)** | 🟢 Open | Improve CI reliability and test coverage | — |
-| **[teksi/wastewater #1283](https://github.com/teksi/wastewater/pull/1283)** | 🟢 Open | Preserve downstream log card references in DSS import and export | — |
+| **[teksi/wastewater #1281](https://github.com/teksi/wastewater/pull/1281)** | 🟢 Open | Proposes TCP readiness checks with timeouts for PostgreSQL CI databases | 30 fresh PostgreSQL initializations passed after waiting for TCP readiness |
+| **[teksi/wastewater #1283](https://github.com/teksi/wastewater/pull/1283)** | 🟢 Open | Proposes mapping Naechstes_SBWRef in both DSS import and export directions. | — |
 | **[quickfix-j/quickfixj #1397](https://github.com/quickfix-j/quickfixj/pull/1397)** | 🟢 Open | Fix queue watermark handling when the lower watermark is zero | — |
 | **[quickfix-j/quickfixj #1396](https://github.com/quickfix-j/quickfixj/pull/1396)** | 🟢 Open | Fix repeating group count changes affecting cloned messages | — |
 | **[SchweizerischeBundesbahnen/netzgrafik-editor-converter #250](https://github.com/SchweizerischeBundesbahnen/netzgrafik-editor-converter/pull/250)** | 🟢 Open | fix(converter): preserve timetable semantics and GTFS export consistency | — |
@@ -71,7 +72,6 @@ CoreFoundry records **original engineering work and verified upstream outcomes**
 | **[ec-jrc/lisflood-code #240](https://github.com/ec-jrc/lisflood-code/pull/240)** | 🟢 Open | Proposes capping the upper soil-layer water deficit at zero before lower-layer allocation. | Six-month ETRS89: excess allocations fell 9,448→0 daily and 38,927→0 at 6-hourly. |
 | **[archesproject/arches #13161](https://github.com/archesproject/arches/pull/13161)** | 🟢 Open | Deduplicate each graph/block pair during JSON-LD ZIP imports | Two resources in one block dropped from four to two processing operations. |
 | **[MPAS-Dev/MPAS-Model #1550](https://github.com/MPAS-Dev/MPAS-Model/pull/1550)** | 🟢 Open | Proposes skipping quicksort inner-loop work when sorting equal block-ID keys. | 163,842-cell mesh, 2 ranks: decomposition 1,665.46 ms to 56.69 ms. |
-| **[ecmwf/eccodes #737](https://github.com/ecmwf/eccodes/pull/737)** | 🟢 Open | Proposes an automatic index to narrow concept rule scans using known parameter keys. | Long-running workload, 1 thread: 165.82→81.91 s CPU for 241,152 messages. |
 | **[geodynamics/aspect #7485](https://github.com/geodynamics/aspect/pull/7485)** | 🟢 Open | Proposes correcting bound/free water summation and updating regression test reference outputs. | Existing #6486 test: water 0.0166890→0.0166221; porosity 0.0248263→0.0247276. |
 | **[Geant4/geant4 #144](https://github.com/Geant4/geant4/pull/144)** | 🟢 Open | Propose preserving momentum coordinates through interpolation and sampling. | test27 electron spectrum exposed a mismatch in the sampled distribution. |
 | **[Geant4/geant4 #143](https://github.com/Geant4/geant4/pull/143)** | 🟢 Open | Proposes corrected not-a-knot and fixed-edge spline curvature calculations | Adds polynomial regressions; x=1.25 y=x² changed from 1.867305 toward 1.5625 |
@@ -97,7 +97,7 @@ CoreFoundry records **original engineering work and verified upstream outcomes**
 | **[scientific-python/blog.scientific-python.org #277](https://github.com/scientific-python/blog.scientific-python.org/pull/277)** | 🟢 Open | The PR adds article content that focuses on reusing information from prior searches, deciding when locality is useful, the 8 / 16 / 32 observation… | — |
 | **[scipy/scipy #26226](https://github.com/scipy/scipy/pull/26226)** | 🟢 Open | Handled single-coefficient cspline1d_eval/qspline1d_eval without recursive failure | Correctness fix; targeted tests passed |
 | **[apple/container #2293](https://github.com/apple/container/pull/2293)** | 🟢 Open | Reconciled persisted container state with still-running runtimes after apiserver restart | End-to-end state recovery and stop/kill behavior validated on macOS |
-| **[ESCOMP/CTSM #4383](https://github.com/ESCOMP/CTSM/pull/4383)** | 🟡 Draft | Account for fractional snow cover in Vionnet overburden compaction | — |
+| **[ESCOMP/CTSM #4383](https://github.com/ESCOMP/CTSM/pull/4383)** | 🟡 Draft | Propose scaling snow water, overlying mass, and layer mass by fractional snow cover. | 16/16 fractional-cover dry/wet cases passed; 4/4 full-cover controls passed. |
 | **[bloomberg/memray #1040](https://github.com/bloomberg/memray/pull/1040)** | ⚪ Closed | The production change is limited to src/memray/_memray/record_writer.cpp, tests/integration/test_record_writer.py, and news/1039.feature.rst. It… | — |
 | **[scionproto/scion #5011](https://github.com/scionproto/scion/pull/5011)** | ⚪ Closed | Replaces a temporary slice with a fixed-size stack buffer while retaining CRC64 hashing and path selection. | The author reports controlled encoder tests reduced allocations from 4 to 1 per packet and wall time by about 9–11% across tested… |
 | **[TNO-Quantum/communication.qkd_key_rate #7](https://github.com/TNO-Quantum/communication.qkd_key_rate/pull/7)** | ⚪ Closed | Proposed replacing the single-photon error count with its rate in privacy amplification | At 10^12 pulses and 0.2 dB attenuation, calculated rate changed from 0.03480129 to 0.02943905. |
@@ -132,6 +132,7 @@ Original discoveries, tested solutions, regression coverage and reviews adopted 
 | **[root-project/root #24018](https://github.com/root-project/root/issues/24018)** | Fixed upstream | Reported that hadd aborted when merging valid RNTuples with page checksums disabled; the ROOT maintainer fixed the same-page merging guard in #24085. | Reproduced on official ROOT 6.42.00-rc1: checksum ON+ON passed (260/260); OFF+ON and OFF+OFF aborted. GitHub Actions independently reproduced additional mixed-order… |
 | **[SchweizerischeBundesbahnen/netzgrafik-editor-converter #232](https://github.com/SchweizerischeBundesbahnen/netzgrafik-editor-converter/issues/232)** | Fixed upstream | Originally discovered the multi-segment route-connectivity defect; independently developed a CI-validated corrective approach and route-validation/converging-track tests. Subsequent review… | Original Research RED→GREEN: full Maven build and 90 library tests passed on candidate correction; later coordinate-conflict RED and order-dependence tests informed… |
 | **[evcc-io/evcc #36184](https://github.com/evcc-io/evcc/issues/36184)** | Fixed upstream | Discovered that a phase-power read failure could bypass the circuit's stale-current timeout protection; reproduced the control path to a mock charger, authored and CI-validated a minimal… | Original 16 A circuit / stale 10 A reading allowed another 6 A after timeout in the reproducer; a production loadpoint path reached mock-charger limit/enable calls.… |
+| **[CVE-2026-145249 — Vulnerability-Lookup](https://db.gcve.eu/vuln/GCVE-1-2026-20017)** | Fixed upstream | Reported an account-takeover flaw: self-registration exposed an unconfirmed account's API key, which remained valid after the legitimate email owner confirmed the account, bypassing… | CVE-2026-145249 / GCVE-1-2026-20017; CVSS 4.0 5.1 (Medium), CWE-287. The vulnerability page records same-day remediation and advisory publication; the project identifies… |
 
 ---
 

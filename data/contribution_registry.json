@@ -16,7 +16,7 @@
         "created_at": "2026-11-06T13:48:44Z",
         "draft": false,
         "html_url": "https://github.com/ArduPilot/pymavlink/pull/1329",
-        "merge_commit_sha": "bad15c583745f35e370a4b016d7e0939d0d1b5ff",
+        "merge_commit_sha": "700f710dbcee4e7c9fba55e61c7c63362d2ca431",
         "merged_at": null,
         "number": 1329,
         "state": "open",
@@ -127,7 +127,9 @@
       "repo": "Blosc/python-blosc2"
     },
     "ESCOMP/CTSM#4383": {
-      "enrichment": {},
+      "enrichment": {
+        "initial": "curated"
+      },
       "pr": {
         "base": {
           "repo": {
@@ -165,7 +167,7 @@
         "created_at": "2026-11-25T05:32:53Z",
         "draft": false,
         "html_url": "https://github.com/Geant4/geant4/pull/143",
-        "merge_commit_sha": "f607c01412a9e4afef151872d5c5e93266aed41e",
+        "merge_commit_sha": "8b41d8ffe0fefc892defd4d852d9cfeb34d31967",
         "merged_at": null,
         "number": 143,
         "state": "open",
@@ -190,7 +192,7 @@
         "created_at": "2026-11-25T11:04:02Z",
         "draft": false,
         "html_url": "https://github.com/Geant4/geant4/pull/144",
-        "merge_commit_sha": "caefdcc87b33cc1a1615fa6e1ca345658570b3e5",
+        "merge_commit_sha": "3cf6f6621f94908d096b7ea6000c28bd1772a7f5",
         "merged_at": null,
         "number": 144,
         "state": "open",
@@ -263,7 +265,7 @@
         "created_at": "2026-11-29T10:46:37Z",
         "draft": false,
         "html_url": "https://github.com/MPAS-Dev/MPAS-Model/pull/1550",
-        "merge_commit_sha": "735a0ad37ab11796a4eac1ce5bbcc7379baa1fa7",
+        "merge_commit_sha": "b34e0ba98ab21f24d6bb553555a2a0cb68e12e52",
         "merged_at": null,
         "number": 1550,
         "state": "open",
@@ -338,12 +340,12 @@
         "created_at": "2026-12-03T18:02:25Z",
         "draft": false,
         "html_url": "https://github.com/OpenRailAssociation/netzgrafik-editor-frontend/pull/1594",
-        "merge_commit_sha": "a84c6e32e8caf03ee8a25e73d06b7f8d423972a8",
+        "merge_commit_sha": "00dc0f4686ea17d14aa3ca46d9d1611b2dc6e2df",
         "merged_at": null,
         "number": 1594,
         "state": "open",
         "title": "fix: include disconnected trainrun parts in the OD graph",
-        "updated_at": "2026-12-03T18:11:46Z"
+        "updated_at": "2026-12-04T15:48:54Z"
       },
       "repo": "OpenRailAssociation/netzgrafik-editor-frontend"
     },
@@ -561,7 +563,7 @@
         "created_at": "2026-11-29T18:23:13Z",
         "draft": false,
         "html_url": "https://github.com/archesproject/arches/pull/13161",
-        "merge_commit_sha": "188d5e8c0c77a8a02f2b6804c8a88c6abba77ca1",
+        "merge_commit_sha": "4637ec3e8afb332c36bcbd0a55688a231ecd026b",
         "merged_at": null,
         "number": 13161,
         "state": "open",
@@ -586,7 +588,7 @@
         "created_at": "2026-10-27T01:29:36Z",
         "draft": false,
         "html_url": "https://github.com/aws/aws-lc/pull/3700",
-        "merge_commit_sha": "005cabf63ca54592f928e7bc8be01b4430d4ec12",
+        "merge_commit_sha": "665c5efd8431f8f2b23e54a385d26a9f92f4e012",
         "merged_at": null,
         "number": 3700,
         "state": "open",
@@ -663,7 +665,7 @@
         "created_at": "2026-10-08T19:48:23Z",
         "draft": false,
         "html_url": "https://github.com/bloomberg/bde/pull/319",
-        "merge_commit_sha": "16eef8e72cad21f76ded7f49a112dd8fe901925f",
+        "merge_commit_sha": "e1a43bf66996b787f0037ccb91898fc42944f8b4",
         "merged_at": null,
         "number": 319,
         "state": "open",
@@ -688,7 +690,7 @@
         "created_at": "2026-10-03T19:54:28Z",
         "draft": false,
         "html_url": "https://github.com/bloomberg/blazingmq/pull/1803",
-        "merge_commit_sha": "fe6f7e1b8fa4cf6a019d100a59b74e1cca57eac5",
+        "merge_commit_sha": "b2aee9110864584833584717c49a1cb254f8401f",
         "merged_at": null,
         "number": 1803,
         "state": "open",
@@ -713,7 +715,7 @@
         "created_at": "2026-10-03T20:11:57Z",
         "draft": false,
         "html_url": "https://github.com/bloomberg/blazingmq/pull/1806",
-        "merge_commit_sha": "0c6ab2b34f855b187ea1d2fb56971e17c52b6c60",
+        "merge_commit_sha": "3059a5f69b44821df1f6e9904e1db9cc7afcbfe5",
         "merged_at": null,
         "number": 1806,
         "state": "open",
@@ -813,7 +815,7 @@
         "created_at": "2026-12-01T00:20:01Z",
         "draft": false,
         "html_url": "https://github.com/ec-jrc/lisflood-code/pull/240",
-        "merge_commit_sha": "daabc8a4973bf8007cd8b0f85735edd8359d9dfd",
+        "merge_commit_sha": null,
         "merged_at": null,
         "number": 240,
         "state": "open",
@@ -843,7 +845,7 @@
         "number": 737,
         "state": "open",
         "title": "Improve GRIB parameter concept lookup performance",
-        "updated_at": "2026-11-28T12:57:22Z"
+        "updated_at": "2026-12-04T07:54:28Z"
       },
       "repo": "ecmwf/eccodes"
     },
@@ -936,7 +938,7 @@
         "created_at": "2026-11-25T16:39:06Z",
         "draft": false,
         "html_url": "https://github.com/geodynamics/aspect/pull/7485",
-        "merge_commit_sha": "cb54271088cd69091c934304ee944444e5338be0",
+        "merge_commit_sha": "d606b7c638f9dfd9e14b6681c6250c073d9e09ff",
         "merged_at": null,
         "number": 7485,
         "state": "open",
@@ -1190,7 +1192,7 @@
         "created_at": "2026-09-25T06:41:05Z",
         "draft": false,
         "html_url": "https://github.com/numpy/numpy/pull/32787",
-        "merge_commit_sha": "ffcbb1f84d125805221b1460287b97ad6e0c19fc",
+        "merge_commit_sha": "2edc0680799875cb58670041a8884af4ee16e61f",
         "merged_at": null,
         "number": 32787,
         "state": "open",
@@ -1290,7 +1292,7 @@
         "created_at": "2026-10-07T16:29:38Z",
         "draft": false,
         "html_url": "https://github.com/opencv/opencv/pull/30177",
-        "merge_commit_sha": "3d8d0fc4784a90d131fe0b86f5dbe1eaafcea9b0",
+        "merge_commit_sha": "23672f2c144f3523261bbd133df5e6fb2b26aa94",
         "merged_at": null,
         "number": 30177,
         "state": "open",
@@ -1492,7 +1494,7 @@
         "created_at": "2026-10-01T00:16:30Z",
         "draft": false,
         "html_url": "https://github.com/python-cffi/cffi/pull/282",
-        "merge_commit_sha": "4ffb601a374bde04ef176fc040a11d81042af552",
+        "merge_commit_sha": "24b36afaf1c54e09d943203ca6052ee558a53edb",
         "merged_at": null,
         "number": 282,
         "state": "open",
@@ -1689,7 +1691,7 @@
         "created_at": "2026-11-28T06:29:44Z",
         "draft": false,
         "html_url": "https://github.com/rdkit/rdkit/pull/9932",
-        "merge_commit_sha": "ecab3e5bdd9f066acde588313f6fc42366a2c499",
+        "merge_commit_sha": "43bd00f3c6909d2ab112760da00abb85f71ad48f",
         "merged_at": null,
         "number": 9932,
         "state": "open",
@@ -1714,7 +1716,7 @@
         "created_at": "2026-11-13T17:01:06Z",
         "draft": false,
         "html_url": "https://github.com/root-project/root/pull/24147",
-        "merge_commit_sha": "620ee954a82456db7d2fcefd18fc1eabb287cb90",
+        "merge_commit_sha": "9d653c579b96a1ab115b3789f645779d9eeebd46",
         "merged_at": null,
         "number": 24147,
         "state": "open",
@@ -1814,7 +1816,7 @@
         "created_at": "2026-09-21T17:16:56Z",
         "draft": false,
         "html_url": "https://github.com/scipy/scipy/pull/26226",
-        "merge_commit_sha": "cf9cbdb53a9ff7fdabb176ff6928ba9b57eaa22a",
+        "merge_commit_sha": "7e3e58c4e4150df6341027d38583d81e7052d3ab",
         "merged_at": null,
         "number": 26226,
         "state": "open",
@@ -2009,7 +2011,7 @@
         "created_at": "2026-12-02T14:03:30Z",
         "draft": false,
         "html_url": "https://github.com/teksi/wastewater/pull/1278",
-        "merge_commit_sha": "5d479aed364987e1002a832aa72d93de4e5910a2",
+        "merge_commit_sha": "6df6a5aef9534124db62acc56dbeb1a4af643a89",
         "merged_at": null,
         "number": 1278,
         "state": "open",
@@ -2032,7 +2034,7 @@
         "created_at": "2026-12-02T22:30:32Z",
         "draft": false,
         "html_url": "https://github.com/teksi/wastewater/pull/1280",
-        "merge_commit_sha": "bcda7ac137b833c6bb61dc163b5a8504b658a65f",
+        "merge_commit_sha": "00e6c9e13b8f47b0b9d01838ed297816ef3f24df",
         "merged_at": null,
         "number": 1280,
         "state": "open",
@@ -2042,7 +2044,9 @@
       "repo": "teksi/wastewater"
     },
     "teksi/wastewater#1281": {
-      "enrichment": {},
+      "enrichment": {
+        "initial": "curated"
+      },
       "pr": {
         "base": {
           "repo": {
@@ -2055,7 +2059,7 @@
         "created_at": "2026-12-03T03:27:30Z",
         "draft": false,
         "html_url": "https://github.com/teksi/wastewater/pull/1281",
-        "merge_commit_sha": "fd37e4002b871fc6b0f2250c04bb6590c1b549b5",
+        "merge_commit_sha": "98633380c03b77a95358999514618c916c45b1a4",
         "merged_at": null,
         "number": 1281,
         "state": "open",
@@ -2065,7 +2069,9 @@
       "repo": "teksi/wastewater"
     },
     "teksi/wastewater#1283": {
-      "enrichment": {},
+      "enrichment": {
+        "initial": "curated"
+      },
       "pr": {
         "base": {
           "repo": {
@@ -2078,7 +2084,7 @@
         "created_at": "2026-12-03T11:43:42Z",
         "draft": false,
         "html_url": "https://github.com/teksi/wastewater/pull/1283",
-        "merge_commit_sha": "403620b52ff419a137136a8271cb3c6db84fd25d",
+        "merge_commit_sha": "ac271d0bc4b52356eb15c8d896fbd35f030f34c2",
         "merged_at": null,
         "number": 1283,
         "state": "open",

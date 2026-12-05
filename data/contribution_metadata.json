@@ -720,6 +720,33 @@
       "source_urls": [
         "https://github.com/OpenRailAssociation/netzgrafik-editor-frontend/pull/1594"
       ]
+    },
+    "ESCOMP/CTSM#4383": {
+      "what_it_is": "CTSM Vionnet snow-overburden compaction",
+      "what_changed": "Propose scaling snow water, overlying mass, and layer mass by fractional snow cover.",
+      "evidence": "16/16 fractional-cover dry/wet cases passed; 4/4 full-cover controls passed.",
+      "why_it_matters": "Prevents identical snowpacks from compacting differently across fractional cover.",
+      "source_urls": [
+        "https://github.com/ESCOMP/CTSM/pull/4383"
+      ]
+    },
+    "teksi/wastewater#1281": {
+      "what_it_is": "PostgreSQL readiness checks in wastewater CI",
+      "what_changed": "Proposes TCP readiness checks with timeouts for PostgreSQL CI databases",
+      "evidence": "30 fresh PostgreSQL initializations passed after waiting for TCP readiness",
+      "why_it_matters": "Reduces intermittent database-shutdown failures and avoids premature test startup",
+      "source_urls": [
+        "https://github.com/teksi/wastewater/pull/1281",
+        "https://github.com/teksi/wastewater/pull/1281#issuecomment-7383526995"
+      ]
+    },
+    "teksi/wastewater#1283": {
+      "what_it_is": "DSS import and export mapping for downstream log card references",
+      "what_changed": "Proposes mapping Naechstes_SBWRef in both DSS import and export directions.",
+      "why_it_matters": "Preserves catchment population aggregation instead of losing downstream connections.",
+      "source_urls": [
+        "https://github.com/teksi/wastewater/pull/1283"
+      ]
     }
   },
   "credited_integrations": [

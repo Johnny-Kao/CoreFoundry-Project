@@ -1,20 +1,20 @@
 {
-  "deferred": 4,
+  "deferred": 1,
   "events": [
     {
-      "key": "ESCOMP/CTSM#4383",
+      "key": "quickfix-j/quickfixj#1397",
       "phase": "initial",
-      "url": "https://github.com/ESCOMP/CTSM/pull/4383"
+      "url": "https://github.com/quickfix-j/quickfixj/pull/1397"
     },
     {
-      "key": "teksi/wastewater#1281",
+      "key": "quickfix-j/quickfixj#1396",
       "phase": "initial",
-      "url": "https://github.com/teksi/wastewater/pull/1281"
+      "url": "https://github.com/quickfix-j/quickfixj/pull/1396"
     },
     {
-      "key": "teksi/wastewater#1283",
+      "key": "SchweizerischeBundesbahnen/netzgrafik-editor-converter#250",
       "phase": "initial",
-      "url": "https://github.com/teksi/wastewater/pull/1283"
+      "url": "https://github.com/SchweizerischeBundesbahnen/netzgrafik-editor-converter/pull/250"
     }
   ],
   "schema_version": 1
