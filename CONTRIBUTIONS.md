@@ -4,9 +4,9 @@ A live public record of upstream open-source work tracked by CoreFoundry.
 
 PR totals below track the authored-PR ledger and existing separate integrations; external governance co-authorship and review credit are listed separately.
 
-**Merged:** 30 · **Integrated separately:** 3 · **Open:** 43 · **Draft:** 1 · **Closed:** 12
+**Merged:** 30 · **Integrated separately:** 3 · **Open:** 44 · **Draft:** 1 · **Closed:** 12
 
-> **Last synchronized:** 2026-12-05 01:31 UTC
+> **Last synchronized:** 2026-12-05 08:02 UTC
 
 ## Record and attribution
 
@@ -55,14 +55,15 @@ CoreFoundry records **original engineering work and verified upstream outcomes**
 | **[scipy/scipy #26225](https://github.com/scipy/scipy/pull/26225)** | ✅ Merged | Initialized bracketing-solver iteration counts on early-return paths | Correct zero-iteration solver statistics |
 | **[bloomberg/bde #317](https://github.com/bloomberg/bde/pull/317)** | ✅ Integrated | Avoided repeated path-length scans in appendRaw and popLeaf. | 14–65% lower appendRaw latency; 38–73% lower popLeaf latency in microbenchmarks. |
 | **[bloomberg/bde #315](https://github.com/bloomberg/bde/pull/315)** | ✅ Integrated | Removed AIX-only semaphore policy macros while retaining other platform policies. | Linux/macOS policy and contention checks reported; separately integrated upstream. |
+| **[vulnerability-lookup/vulnerability-lookup #860](https://github.com/vulnerability-lookup/vulnerability-lookup/pull/860)** | 🟢 Open | Proposed filtering both comment-enrichment queries to published comments. | Tests assert single and bulk responses return only published comments. |
 | **[OpenRailAssociation/netzgrafik-editor-frontend #1594](https://github.com/OpenRailAssociation/netzgrafik-editor-frontend/pull/1594)** | 🟢 Open | Proposed collecting a root iterator for each connected trainrun part when building graph edges. | Reconnect fixture: proposed change includes 128 vs. 96 directed section edges over 16 hours. |
 | **[ecmwf/eccodes #737](https://github.com/ecmwf/eccodes/pull/737)** | 🟢 Open | Proposes an automatic index to narrow concept rule scans using known parameter keys. | Long-running workload, 1 thread: 165.82→81.91 s CPU for 241,152 messages. |
 | **[quickfix-j/quickfixj #1398](https://github.com/quickfix-j/quickfixj/pull/1398)** | 🟢 Open | Proposed using Matcher.quoteReplacement() to preserve literal replacement characters. | Added tests for Windows paths and dollar signs; changed line is fully covered. |
 | **[quickfix-j/quickfixj #1399](https://github.com/quickfix-j/quickfixj/pull/1399)** | 🟢 Open | Proposed adjusting synchronization so queued messages drain during shutdown without changing shutdown order. | Java 21 SingleThreadedEventHandlingStrategyTest: 12 passed; changed lines and branches fully covered. |
 | **[teksi/wastewater #1281](https://github.com/teksi/wastewater/pull/1281)** | 🟢 Open | Proposes TCP readiness checks with timeouts for PostgreSQL CI databases | 30 fresh PostgreSQL initializations passed after waiting for TCP readiness |
 | **[teksi/wastewater #1283](https://github.com/teksi/wastewater/pull/1283)** | 🟢 Open | Proposes mapping Naechstes_SBWRef in both DSS import and export directions. | — |
-| **[quickfix-j/quickfixj #1397](https://github.com/quickfix-j/quickfixj/pull/1397)** | 🟢 Open | Fix queue watermark handling when the lower watermark is zero | — |
-| **[quickfix-j/quickfixj #1396](https://github.com/quickfix-j/quickfixj/pull/1396)** | 🟢 Open | Fix repeating group count changes affecting cloned messages | — |
+| **[quickfix-j/quickfixj #1397](https://github.com/quickfix-j/quickfixj/pull/1397)** | 🟢 Open | Proposed accepting zero in both queue event handling strategies | Added queue tracker tests for zero lower watermarks in both strategies |
+| **[quickfix-j/quickfixj #1396](https://github.com/quickfix-j/quickfixj/pull/1396)** | 🟢 Open | Proposes copying repeating-group count fields independently when cloning messages. | Regression test verifies original and cloned messages keep independent group counts. |
 | **[SchweizerischeBundesbahnen/netzgrafik-editor-converter #250](https://github.com/SchweizerischeBundesbahnen/netzgrafik-editor-converter/pull/250)** | 🟢 Open | fix(converter): preserve timetable semantics and GTFS export consistency | — |
 | **[teksi/wastewater #1280](https://github.com/teksi/wastewater/pull/1280)** | 🟢 Open | Fix pump startup and shutoff depths in SWMM export | — |
 | **[teksi/wastewater #1278](https://github.com/teksi/wastewater/pull/1278)** | 🟢 Open | Propose aligning SUBAREAS state filtering with subcatchment export state handling. | Aletsch export: 0→6 current, 0→8 planned, 0→4 for selected elements. |

@@ -747,6 +747,35 @@
       "source_urls": [
         "https://github.com/teksi/wastewater/pull/1283"
       ]
+    },
+    "vulnerability-lookup/vulnerability-lookup#860": {
+      "what_it_is": "Vulnerability API comment enrichment for single and bulk responses",
+      "what_changed": "Proposed filtering both comment-enrichment queries to published comments.",
+      "evidence": "Tests assert single and bulk responses return only published comments.",
+      "why_it_matters": "Keeps pending or rejected comments out of unauthenticated vulnerability API responses.",
+      "source_urls": [
+        "https://github.com/vulnerability-lookup/vulnerability-lookup/pull/860"
+      ]
+    },
+    "quickfix-j/quickfixj#1397": {
+      "what_it_is": "Queue watermark handling for an empty lower watermark",
+      "what_changed": "Proposed accepting zero in both queue event handling strategies",
+      "evidence": "Added queue tracker tests for zero lower watermarks in both strategies",
+      "why_it_matters": "It lets configured queues resume tracking when the queue becomes empty",
+      "source_urls": [
+        "https://github.com/quickfix-j/quickfixj/pull/1397",
+        "https://github.com/quickfix-j/quickfixj/pull/1397#issuecomment-7371931407"
+      ]
+    },
+    "quickfix-j/quickfixj#1396": {
+      "what_it_is": "QuickFIX/J repeating group cloning",
+      "what_changed": "Proposes copying repeating-group count fields independently when cloning messages.",
+      "evidence": "Regression test verifies original and cloned messages keep independent group counts.",
+      "why_it_matters": "Prevents clone edits from corrupting the original message's repeating-group count.",
+      "source_urls": [
+        "https://github.com/quickfix-j/quickfixj/pull/1396",
+        "https://github.com/quickfix-j/quickfixj/pull/1396#issuecomment-7371927462"
+      ]
     }
   },
   "credited_integrations": [

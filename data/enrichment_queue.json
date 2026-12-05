@@ -1,20 +1,15 @@
 {
-  "deferred": 1,
+  "deferred": 0,
   "events": [
-    {
-      "key": "quickfix-j/quickfixj#1397",
-      "phase": "initial",
-      "url": "https://github.com/quickfix-j/quickfixj/pull/1397"
-    },
-    {
-      "key": "quickfix-j/quickfixj#1396",
-      "phase": "initial",
-      "url": "https://github.com/quickfix-j/quickfixj/pull/1396"
-    },
     {
       "key": "SchweizerischeBundesbahnen/netzgrafik-editor-converter#250",
       "phase": "initial",
       "url": "https://github.com/SchweizerischeBundesbahnen/netzgrafik-editor-converter/pull/250"
+    },
+    {
+      "key": "teksi/wastewater#1280",
+      "phase": "initial",
+      "url": "https://github.com/teksi/wastewater/pull/1280"
     }
   ],
   "schema_version": 1

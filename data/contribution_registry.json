@@ -938,7 +938,7 @@
         "created_at": "2026-11-25T16:39:06Z",
         "draft": false,
         "html_url": "https://github.com/geodynamics/aspect/pull/7485",
-        "merge_commit_sha": "d606b7c638f9dfd9e14b6681c6250c073d9e09ff",
+        "merge_commit_sha": "9d363c622e0b0968ca853656410bc38f954aec7c",
         "merged_at": null,
         "number": 7485,
         "state": "open",
@@ -1292,7 +1292,7 @@
         "created_at": "2026-10-07T16:29:38Z",
         "draft": false,
         "html_url": "https://github.com/opencv/opencv/pull/30177",
-        "merge_commit_sha": "23672f2c144f3523261bbd133df5e6fb2b26aa94",
+        "merge_commit_sha": "416a4ca14dfc11a0a062a72097c4005b3f4982ef",
         "merged_at": null,
         "number": 30177,
         "state": "open",
@@ -1555,7 +1555,9 @@
       "repo": "quickfix-j/quickfixj"
     },
     "quickfix-j/quickfixj#1396": {
-      "enrichment": {},
+      "enrichment": {
+        "initial": "curated"
+      },
       "pr": {
         "base": {
           "repo": {
@@ -1578,7 +1580,9 @@
       "repo": "quickfix-j/quickfixj"
     },
     "quickfix-j/quickfixj#1397": {
-      "enrichment": {},
+      "enrichment": {
+        "initial": "curated"
+      },
       "pr": {
         "base": {
           "repo": {
@@ -1691,7 +1695,7 @@
         "created_at": "2026-11-28T06:29:44Z",
         "draft": false,
         "html_url": "https://github.com/rdkit/rdkit/pull/9932",
-        "merge_commit_sha": "43bd00f3c6909d2ab112760da00abb85f71ad48f",
+        "merge_commit_sha": "85a068e6f3da233dfcfa22c3f3abe7386f484bf2",
         "merged_at": null,
         "number": 9932,
         "state": "open",
@@ -2190,6 +2194,31 @@
         "state": "closed",
         "title": "Fix stale indexes when updating CNA CVE IDs",
         "updated_at": "2026-11-13T13:19:29Z"
+      },
+      "repo": "vulnerability-lookup/vulnerability-lookup"
+    },
+    "vulnerability-lookup/vulnerability-lookup#860": {
+      "enrichment": {
+        "initial": "curated"
+      },
+      "pr": {
+        "base": {
+          "repo": {
+            "owner": {
+              "login": "vulnerability-lookup"
+            }
+          }
+        },
+        "closed_at": null,
+        "created_at": "2026-12-05T06:57:47Z",
+        "draft": false,
+        "html_url": "https://github.com/vulnerability-lookup/vulnerability-lookup/pull/860",
+        "merge_commit_sha": "d25023d5193a770e0f635580ba62d02ee3b13674",
+        "merged_at": null,
+        "number": 860,
+        "state": "open",
+        "title": "fix: with_comments API returns only published comments",
+        "updated_at": "2026-12-05T07:07:29Z"
       },
       "repo": "vulnerability-lookup/vulnerability-lookup"
     }
