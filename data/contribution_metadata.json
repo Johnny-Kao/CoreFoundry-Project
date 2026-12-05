@@ -786,6 +786,22 @@
         "https://github.com/evcc-io/evcc/pull/36185",
         "https://github.com/evcc-io/evcc/commit/0075cdb8c7e6d3ea17cdcf032c96b8b4fa6a25cb"
       ]
+    },
+    {
+      "repo": "Vulnerability-Lookup",
+      "number": 0,
+      "label": "CVE-2026-145249 — Vulnerability-Lookup",
+      "url": "https://db.gcve.eu/vuln/GCVE-1-2026-20017",
+      "type": "security_vulnerability",
+      "status": "fixed_upstream",
+      "credit": "Jointly credited to Johnny Kao and Moe Jia (CoreFoundry Project) in the public CVE/GCVE record, alongside Cédric Bonhomme and Claude Fable 5.2. Credit is for the reported vulnerability finding; upstream remediation authorship is not claimed.",
+      "what_changed": "Reported an account-takeover flaw: self-registration exposed an unconfirmed account's API key, which remained valid after the legitimate email owner confirmed the account, bypassing password and second-factor authentication.",
+      "evidence": "CVE-2026-145249 / GCVE-1-2026-20017; CVSS 4.0 5.1 (Medium), CWE-287. The vulnerability page records same-day remediation and advisory publication; the project identifies v7.2.1 as the fixed release.",
+      "source_urls": [
+        "https://db.gcve.eu/vuln/GCVE-1-2026-20017",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-145249",
+        "https://github.com/vulnerability-lookup/vulnerability-lookup/releases/tag/v7.2.1"
+      ]
     }
   ],
   "governance_contributions": [
