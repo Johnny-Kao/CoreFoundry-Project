@@ -351,7 +351,7 @@ def main():
         finding_rows = []
         for finding in findings:
             finding_rows.append([
-                f"**[{finding['repo']} #{finding['number']}]({finding['url']})**",
+                f"**[{finding.get('label', f\"{finding['repo']} #{finding['number']}\")}]({finding['url']})**",
                 "Fixed upstream" if finding.get("status") == "fixed_upstream" else "Reported",
                 escape_cell(concise(finding.get("what_changed"), 190)),
                 escape_cell(concise(finding.get("evidence"), 170)),
