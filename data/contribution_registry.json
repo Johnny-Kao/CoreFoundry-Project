@@ -16,7 +16,7 @@
         "created_at": "2026-11-06T13:48:44Z",
         "draft": false,
         "html_url": "https://github.com/ArduPilot/pymavlink/pull/1329",
-        "merge_commit_sha": "700f710dbcee4e7c9fba55e61c7c63362d2ca431",
+        "merge_commit_sha": "3ec39e34f63528c68ce129d5b85c909b1ae4e3bd",
         "merged_at": null,
         "number": 1329,
         "state": "open",
@@ -265,7 +265,7 @@
         "created_at": "2026-11-29T10:46:37Z",
         "draft": false,
         "html_url": "https://github.com/MPAS-Dev/MPAS-Model/pull/1550",
-        "merge_commit_sha": "b34e0ba98ab21f24d6bb553555a2a0cb68e12e52",
+        "merge_commit_sha": "aa29cf66be50dff9f82ec38749a2ff20cc6a4a9b",
         "merged_at": null,
         "number": 1550,
         "state": "open",
@@ -400,7 +400,9 @@
       "repo": "SchweizerischeBundesbahnen/netzgrafik-editor-converter"
     },
     "SchweizerischeBundesbahnen/netzgrafik-editor-converter#250": {
-      "enrichment": {},
+      "enrichment": {
+        "initial": "curated"
+      },
       "pr": {
         "base": {
           "repo": {
@@ -513,7 +515,7 @@
         "created_at": "2026-09-21T12:52:36Z",
         "draft": false,
         "html_url": "https://github.com/apple/container/pull/2292",
-        "merge_commit_sha": "6249eed5ff814f28b760fdf9aa1c33af7516561c",
+        "merge_commit_sha": "36cfd0314e6845987c8bb138220a4532befda3a7",
         "merged_at": null,
         "number": 2292,
         "state": "open",
@@ -1292,7 +1294,7 @@
         "created_at": "2026-10-07T16:29:38Z",
         "draft": false,
         "html_url": "https://github.com/opencv/opencv/pull/30177",
-        "merge_commit_sha": "416a4ca14dfc11a0a062a72097c4005b3f4982ef",
+        "merge_commit_sha": "62859c94bfadd72b70124325c5bd1cbd49435cf3",
         "merged_at": null,
         "number": 30177,
         "state": "open",
@@ -1374,6 +1376,31 @@
         "state": "closed",
         "title": "pm/hydra: clean up pending PMI2 requests on client exit",
         "updated_at": "2026-11-09T23:18:23Z"
+      },
+      "repo": "pmodels/mpich"
+    },
+    "pmodels/mpich#8233": {
+      "enrichment": {
+        "initial": "curated"
+      },
+      "pr": {
+        "base": {
+          "repo": {
+            "owner": {
+              "login": "pmodels"
+            }
+          }
+        },
+        "closed_at": null,
+        "created_at": "2026-12-05T08:24:03Z",
+        "draft": false,
+        "html_url": "https://github.com/pmodels/mpich/pull/8233",
+        "merge_commit_sha": "bc64c3421fcaef01f2890e3de05bdcb1a4ef4ed2",
+        "merged_at": null,
+        "number": 8233,
+        "state": "open",
+        "title": "romio: report bytes actually read for noncontiguous reads past EOF",
+        "updated_at": "2026-12-05T08:26:28Z"
       },
       "repo": "pmodels/mpich"
     },
@@ -1720,7 +1747,7 @@
         "created_at": "2026-11-13T17:01:06Z",
         "draft": false,
         "html_url": "https://github.com/root-project/root/pull/24147",
-        "merge_commit_sha": "9d653c579b96a1ab115b3789f645779d9eeebd46",
+        "merge_commit_sha": "49442260d8c7b05ce9bff37c0b89d838b15e69da",
         "merged_at": null,
         "number": 24147,
         "state": "open",
@@ -1820,7 +1847,7 @@
         "created_at": "2026-09-21T17:16:56Z",
         "draft": false,
         "html_url": "https://github.com/scipy/scipy/pull/26226",
-        "merge_commit_sha": "7e3e58c4e4150df6341027d38583d81e7052d3ab",
+        "merge_commit_sha": "4eb37574630cd7fc5ab0744e93087ac22b1a651b",
         "merged_at": null,
         "number": 26226,
         "state": "open",
@@ -2219,6 +2246,31 @@
         "state": "open",
         "title": "fix: with_comments API returns only published comments",
         "updated_at": "2026-12-05T07:07:29Z"
+      },
+      "repo": "vulnerability-lookup/vulnerability-lookup"
+    },
+    "vulnerability-lookup/vulnerability-lookup#861": {
+      "enrichment": {
+        "initial": "curated"
+      },
+      "pr": {
+        "base": {
+          "repo": {
+            "owner": {
+              "login": "vulnerability-lookup"
+            }
+          }
+        },
+        "closed_at": null,
+        "created_at": "2026-12-05T10:58:02Z",
+        "draft": false,
+        "html_url": "https://github.com/vulnerability-lookup/vulnerability-lookup/pull/861",
+        "merge_commit_sha": "0185088c2f1fff531716297dfe772cb80ced433e",
+        "merged_at": null,
+        "number": 861,
+        "state": "open",
+        "title": "fix: [api] Batch author loading for sighting listings",
+        "updated_at": "2026-12-05T15:58:37Z"
       },
       "repo": "vulnerability-lookup/vulnerability-lookup"
     }

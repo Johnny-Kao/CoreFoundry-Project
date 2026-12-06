@@ -776,6 +776,33 @@
         "https://github.com/quickfix-j/quickfixj/pull/1396",
         "https://github.com/quickfix-j/quickfixj/pull/1396#issuecomment-7371927462"
       ]
+    },
+    "vulnerability-lookup/vulnerability-lookup#861": {
+      "what_it_is": "Author loading for the GET /api/sighting/ endpoint",
+      "what_changed": "Propose batching author loads with SQLAlchemy selectinload for sighting pagination.",
+      "evidence": "1,000 sightings, 100 authors: 136.1 ms to 65.8 ms; 102 to 3 SQL queries.",
+      "why_it_matters": "Reduces database queries for large sighting pages with identical JSON responses.",
+      "source_urls": [
+        "https://github.com/vulnerability-lookup/vulnerability-lookup/pull/861"
+      ]
+    },
+    "pmodels/mpich#8233": {
+      "what_it_is": "ROMIO strided read byte counting past EOF",
+      "what_changed": "Proposes tracking actual buffered bytes and clamping strided-read counts to file size.",
+      "evidence": "In a 10-int strided read past a 4-int file, the proposed count changes from 10 to 4.",
+      "why_it_matters": "MPI_Get_count accurately reports bytes read instead of claiming unavailable data.",
+      "source_urls": [
+        "https://github.com/pmodels/mpich/pull/8233"
+      ]
+    },
+    "SchweizerischeBundesbahnen/netzgrafik-editor-converter#250": {
+      "what_it_is": "GTFS timetable export consistency",
+      "what_changed": "Proposes preserving no-halt and weekday semantics while replacing stale GTFS output on re-export.",
+      "evidence": "Regression tests pass; full Maven build passes all 296 tests.",
+      "why_it_matters": "Repeated exports preserve timetable meaning and avoid stale or invalid GTFS files.",
+      "source_urls": [
+        "https://github.com/SchweizerischeBundesbahnen/netzgrafik-editor-converter/pull/250"
+      ]
     }
   },
   "credited_integrations": [
