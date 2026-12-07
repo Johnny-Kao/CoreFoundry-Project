@@ -803,6 +803,32 @@
       "source_urls": [
         "https://github.com/SchweizerischeBundesbahnen/netzgrafik-editor-converter/pull/250"
       ]
+    },
+    "interuss/dss#2200": {
+      "what_it_is": "RID subscription update capacity accounting",
+      "what_changed": "Proposes excluding existing coverage cells from update capacity checks.",
+      "why_it_matters": "Documents a scoped upstream engineering change.",
+      "source_urls": [
+        "https://github.com/interuss/dss/pull/2200"
+      ]
+    },
+    "CLIMADA-project/climada_python#1369": {
+      "what_it_is": "CLIMADA's deductible adjustment for insured impact",
+      "what_changed": "Proposed flooring deductible-adjusted sparse impacts at zero.",
+      "evidence": "Regression tests cover the clamp and deductible-only runs with save_mat=True and False.",
+      "why_it_matters": "Prevents negative insured losses from offsetting positive payouts in impact totals.",
+      "source_urls": [
+        "https://github.com/CLIMADA-project/climada_python/pull/1369"
+      ]
+    },
+    "teksi/wastewater#1280": {
+      "what_it_is": "SWMM pump startup and shutoff depth export",
+      "what_changed": "Propose subtracting inlet bottom elevation from pump startup and shutoff elevations.",
+      "evidence": "In a 2-hour isolated-pump SWMM run: peak 0 to 5 L/s; flooding 9.74 to 0 m³.",
+      "why_it_matters": "The proposed conversion may prevent pumps from missing activation depths and triggering flooding.",
+      "source_urls": [
+        "https://github.com/teksi/wastewater/pull/1280"
+      ]
     }
   },
   "credited_integrations": [

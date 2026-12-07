@@ -16,7 +16,7 @@
         "created_at": "2026-11-06T13:48:44Z",
         "draft": false,
         "html_url": "https://github.com/ArduPilot/pymavlink/pull/1329",
-        "merge_commit_sha": "3ec39e34f63528c68ce129d5b85c909b1ae4e3bd",
+        "merge_commit_sha": "e986cf1c0541081e238e93c42a77925ff9c0ce64",
         "merged_at": null,
         "number": 1329,
         "state": "open",
@@ -125,6 +125,31 @@
         "updated_at": "2026-10-01T06:16:17Z"
       },
       "repo": "Blosc/python-blosc2"
+    },
+    "CLIMADA-project/climada_python#1369": {
+      "enrichment": {
+        "initial": "curated"
+      },
+      "pr": {
+        "base": {
+          "repo": {
+            "owner": {
+              "login": "CLIMADA-project"
+            }
+          }
+        },
+        "closed_at": null,
+        "created_at": "2026-12-06T12:13:23Z",
+        "draft": false,
+        "html_url": "https://github.com/CLIMADA-project/climada_python/pull/1369",
+        "merge_commit_sha": "47e87093cbb88ec584a2a6461db32a1fa33a2d8b",
+        "merged_at": null,
+        "number": 1369,
+        "state": "open",
+        "title": "fix: bound deductible-adjusted insured impact at zero",
+        "updated_at": "2026-12-06T12:23:34Z"
+      },
+      "repo": "CLIMADA-project/climada_python"
     },
     "ESCOMP/CTSM#4383": {
       "enrichment": {
@@ -290,7 +315,7 @@
         "created_at": "2026-11-07T11:56:58Z",
         "draft": false,
         "html_url": "https://github.com/OpenCPN/OpenCPN/pull/5522",
-        "merge_commit_sha": "d5154f0d2e21669791021fdfeed05ed15048eb6a",
+        "merge_commit_sha": "7304085b9c43ff0493f76e3e1dd571c892181d0a",
         "merged_at": null,
         "number": 5522,
         "state": "open",
@@ -897,7 +922,7 @@
         "number": 415,
         "state": "open",
         "title": "docs(mi-24): Clarify fail-closed behavior for ungated actions",
-        "updated_at": "2026-11-03T09:15:16Z"
+        "updated_at": "2026-12-06T18:28:45Z"
       },
       "repo": "finos/ai-governance-framework"
     },
@@ -971,6 +996,31 @@
         "state": "closed",
         "title": "[geo] Fix circle covering that can miss overlapping areas",
         "updated_at": "2026-11-12T01:31:41Z"
+      },
+      "repo": "interuss/dss"
+    },
+    "interuss/dss#2200": {
+      "enrichment": {
+        "initial": "curated"
+      },
+      "pr": {
+        "base": {
+          "repo": {
+            "owner": {
+              "login": "interuss"
+            }
+          }
+        },
+        "closed_at": null,
+        "created_at": "2026-12-06T09:42:39Z",
+        "draft": false,
+        "html_url": "https://github.com/interuss/dss/pull/2200",
+        "merge_commit_sha": "05312a1d54af4c4a4cdf4346de348b265f00df6d",
+        "merged_at": null,
+        "number": 2200,
+        "state": "open",
+        "title": "[rid] Avoid counting existing subscriptions as new capacity on update",
+        "updated_at": "2026-12-07T08:21:08Z"
       },
       "repo": "interuss/dss"
     },
@@ -1144,7 +1194,7 @@
         "created_at": "2026-11-23T15:17:52Z",
         "draft": false,
         "html_url": "https://github.com/netbox-community/netbox-operator/pull/675",
-        "merge_commit_sha": "471fe104e768182d0802783517bc35d9d38b5368",
+        "merge_commit_sha": "11bc72edbb4d82835c27d24db5a4090ae24167ee",
         "merged_at": null,
         "number": 675,
         "state": "open",
@@ -1194,7 +1244,7 @@
         "created_at": "2026-09-25T06:41:05Z",
         "draft": false,
         "html_url": "https://github.com/numpy/numpy/pull/32787",
-        "merge_commit_sha": "2edc0680799875cb58670041a8884af4ee16e61f",
+        "merge_commit_sha": "e1a64a5380c2607f7ef7ea4033f78e87aa6537fb",
         "merged_at": null,
         "number": 32787,
         "state": "open",
@@ -1294,7 +1344,7 @@
         "created_at": "2026-10-07T16:29:38Z",
         "draft": false,
         "html_url": "https://github.com/opencv/opencv/pull/30177",
-        "merge_commit_sha": "62859c94bfadd72b70124325c5bd1cbd49435cf3",
+        "merge_commit_sha": "fafc1aac4fe09aec82e9fbe66e503cfe60f91268",
         "merged_at": null,
         "number": 30177,
         "state": "open",
@@ -1747,7 +1797,7 @@
         "created_at": "2026-11-13T17:01:06Z",
         "draft": false,
         "html_url": "https://github.com/root-project/root/pull/24147",
-        "merge_commit_sha": "49442260d8c7b05ce9bff37c0b89d838b15e69da",
+        "merge_commit_sha": "d819622ccc022ca09ede6d0e7c58d6d1830b257c",
         "merged_at": null,
         "number": 24147,
         "state": "open",
@@ -1847,7 +1897,7 @@
         "created_at": "2026-09-21T17:16:56Z",
         "draft": false,
         "html_url": "https://github.com/scipy/scipy/pull/26226",
-        "merge_commit_sha": "4eb37574630cd7fc5ab0744e93087ac22b1a651b",
+        "merge_commit_sha": "087d189e77d9c743ec79dd70fd058d96ef0e4fef",
         "merged_at": null,
         "number": 26226,
         "state": "open",
@@ -1921,7 +1971,7 @@
         "created_at": "2026-10-16T09:37:44Z",
         "draft": false,
         "html_url": "https://github.com/serde-rs/json/pull/1356",
-        "merge_commit_sha": "8042f66960bdb2a88225cada91488c7d9e2565e2",
+        "merge_commit_sha": "1e7576db8ef4107fc2d694dec74b5793b9687ae6",
         "merged_at": null,
         "number": 1356,
         "state": "open",
@@ -2042,7 +2092,7 @@
         "created_at": "2026-12-02T14:03:30Z",
         "draft": false,
         "html_url": "https://github.com/teksi/wastewater/pull/1278",
-        "merge_commit_sha": "6df6a5aef9534124db62acc56dbeb1a4af643a89",
+        "merge_commit_sha": "7fbd5596d579b409a2cfcf201e120cbb03999680",
         "merged_at": null,
         "number": 1278,
         "state": "open",
@@ -2052,7 +2102,9 @@
       "repo": "teksi/wastewater"
     },
     "teksi/wastewater#1280": {
-      "enrichment": {},
+      "enrichment": {
+        "initial": "curated"
+      },
       "pr": {
         "base": {
           "repo": {
@@ -2065,7 +2117,7 @@
         "created_at": "2026-12-02T22:30:32Z",
         "draft": false,
         "html_url": "https://github.com/teksi/wastewater/pull/1280",
-        "merge_commit_sha": "00e6c9e13b8f47b0b9d01838ed297816ef3f24df",
+        "merge_commit_sha": "d8cca080b4895b81f4e07ff533e570e082338ad0",
         "merged_at": null,
         "number": 1280,
         "state": "open",
@@ -2090,7 +2142,7 @@
         "created_at": "2026-12-03T03:27:30Z",
         "draft": false,
         "html_url": "https://github.com/teksi/wastewater/pull/1281",
-        "merge_commit_sha": "98633380c03b77a95358999514618c916c45b1a4",
+        "merge_commit_sha": "89f48ce0fe3ec6b4f31dd56b55f342ea2d0c7541",
         "merged_at": null,
         "number": 1281,
         "state": "open",
@@ -2115,7 +2167,7 @@
         "created_at": "2026-12-03T11:43:42Z",
         "draft": false,
         "html_url": "https://github.com/teksi/wastewater/pull/1283",
-        "merge_commit_sha": "ac271d0bc4b52356eb15c8d896fbd35f030f34c2",
+        "merge_commit_sha": "e5411fc7ceec7af39e1ac3fb8848184679fb3e71",
         "merged_at": null,
         "number": 1283,
         "state": "open",
@@ -2240,7 +2292,7 @@
         "created_at": "2026-12-05T06:57:47Z",
         "draft": false,
         "html_url": "https://github.com/vulnerability-lookup/vulnerability-lookup/pull/860",
-        "merge_commit_sha": "d25023d5193a770e0f635580ba62d02ee3b13674",
+        "merge_commit_sha": "d0ba4d75429a234ae6bd9b1dc1645abf285a1b84",
         "merged_at": null,
         "number": 860,
         "state": "open",
@@ -2265,7 +2317,7 @@
         "created_at": "2026-12-05T10:58:02Z",
         "draft": false,
         "html_url": "https://github.com/vulnerability-lookup/vulnerability-lookup/pull/861",
-        "merge_commit_sha": "0185088c2f1fff531716297dfe772cb80ced433e",
+        "merge_commit_sha": "ee9972f1bde6634078b0919eb53da0aec6d915a9",
         "merged_at": null,
         "number": 861,
         "state": "open",

@@ -1,11 +1,5 @@
 {
   "deferred": 0,
-  "events": [
-    {
-      "key": "teksi/wastewater#1280",
-      "phase": "initial",
-      "url": "https://github.com/teksi/wastewater/pull/1280"
-    }
-  ],
+  "events": [],
   "schema_version": 1
 }
