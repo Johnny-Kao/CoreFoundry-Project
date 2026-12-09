@@ -16,7 +16,7 @@
         "created_at": "2026-11-06T13:48:44Z",
         "draft": false,
         "html_url": "https://github.com/ArduPilot/pymavlink/pull/1329",
-        "merge_commit_sha": "e986cf1c0541081e238e93c42a77925ff9c0ce64",
+        "merge_commit_sha": "7ffac727a70c2d7f9f650168356debd1bc19c035",
         "merged_at": null,
         "number": 1329,
         "state": "open",
@@ -290,7 +290,7 @@
         "created_at": "2026-11-29T10:46:37Z",
         "draft": false,
         "html_url": "https://github.com/MPAS-Dev/MPAS-Model/pull/1550",
-        "merge_commit_sha": "a36eda9fb8b1d606fe336154f787b7242199f223",
+        "merge_commit_sha": "9a3696d695adfd30f96b2c240061774ab06e7e5b",
         "merged_at": null,
         "number": 1550,
         "state": "open",
@@ -370,7 +370,57 @@
         "number": 1594,
         "state": "closed",
         "title": "fix: include disconnected trainrun parts in the OD graph",
-        "updated_at": "2026-12-07T10:12:00Z"
+        "updated_at": "2026-12-09T01:31:10Z"
+      },
+      "repo": "OpenRailAssociation/netzgrafik-editor-frontend"
+    },
+    "OpenRailAssociation/netzgrafik-editor-frontend#1607": {
+      "enrichment": {
+        "initial": "curated"
+      },
+      "pr": {
+        "base": {
+          "repo": {
+            "owner": {
+              "login": "OpenRailAssociation"
+            }
+          }
+        },
+        "closed_at": null,
+        "created_at": "2026-12-09T04:45:26Z",
+        "draft": false,
+        "html_url": "https://github.com/OpenRailAssociation/netzgrafik-editor-frontend/pull/1607",
+        "merge_commit_sha": "6edc8d60af4960f85cc02cfd2141bbeb7b0c447c",
+        "merged_at": null,
+        "number": 1607,
+        "state": "open",
+        "title": "fix(analytics): preserve non-stop departure identity and travel order",
+        "updated_at": "2026-12-09T11:01:19Z"
+      },
+      "repo": "OpenRailAssociation/netzgrafik-editor-frontend"
+    },
+    "OpenRailAssociation/netzgrafik-editor-frontend#1609": {
+      "enrichment": {
+        "initial": "curated"
+      },
+      "pr": {
+        "base": {
+          "repo": {
+            "owner": {
+              "login": "OpenRailAssociation"
+            }
+          }
+        },
+        "closed_at": null,
+        "created_at": "2026-12-09T11:27:34Z",
+        "draft": false,
+        "html_url": "https://github.com/OpenRailAssociation/netzgrafik-editor-frontend/pull/1609",
+        "merge_commit_sha": "bffe30c007eb0eaffe79f7251bbe5c61d8dffb9c",
+        "merged_at": null,
+        "number": 1609,
+        "state": "open",
+        "title": "perf(models): resolve trainrun section port once per lookup",
+        "updated_at": "2026-12-09T11:34:22Z"
       },
       "repo": "OpenRailAssociation/netzgrafik-editor-frontend"
     },
@@ -420,7 +470,7 @@
         "number": 242,
         "state": "closed",
         "title": "fix(converter): preserve disconnected trainrun sections",
-        "updated_at": "2026-12-03T08:41:43Z"
+        "updated_at": "2026-12-09T02:05:34Z"
       },
       "repo": "SchweizerischeBundesbahnen/netzgrafik-editor-converter"
     },
@@ -540,7 +590,7 @@
         "created_at": "2026-09-21T12:52:36Z",
         "draft": false,
         "html_url": "https://github.com/apple/container/pull/2292",
-        "merge_commit_sha": "c23a6361bf083ee78ee9f3533462944c081f8431",
+        "merge_commit_sha": "e572ff41397ee068af6ac024549a9d5a5291f989",
         "merged_at": null,
         "number": 2292,
         "state": "open",
@@ -615,7 +665,7 @@
         "created_at": "2026-10-27T01:29:36Z",
         "draft": false,
         "html_url": "https://github.com/aws/aws-lc/pull/3700",
-        "merge_commit_sha": "86e7f3f8fc6e2495b914b8d330513241406bb1c5",
+        "merge_commit_sha": "c23294c2527dfe8ff500f3aa1af3e26cc5c46459",
         "merged_at": null,
         "number": 3700,
         "state": "open",
@@ -692,7 +742,7 @@
         "created_at": "2026-10-08T19:48:23Z",
         "draft": false,
         "html_url": "https://github.com/bloomberg/bde/pull/319",
-        "merge_commit_sha": "e1a43bf66996b787f0037ccb91898fc42944f8b4",
+        "merge_commit_sha": "964f9f08fed797d4a660058f8d52667cf659fca5",
         "merged_at": null,
         "number": 319,
         "state": "open",
@@ -717,7 +767,7 @@
         "created_at": "2026-10-03T19:54:28Z",
         "draft": false,
         "html_url": "https://github.com/bloomberg/blazingmq/pull/1803",
-        "merge_commit_sha": "aafd5f66c0d4727803fb1a572b02f5c34aae9c37",
+        "merge_commit_sha": "f5c1acdf56bd2783a9c541b6d11e93bb70eca1bb",
         "merged_at": null,
         "number": 1803,
         "state": "open",
@@ -742,7 +792,7 @@
         "created_at": "2026-10-03T20:11:57Z",
         "draft": false,
         "html_url": "https://github.com/bloomberg/blazingmq/pull/1806",
-        "merge_commit_sha": "49cc8e90f9b03631bf93618d0fde39bd48168d9b",
+        "merge_commit_sha": "c626410b49539108188958d13476bb8425e4050e",
         "merged_at": null,
         "number": 1806,
         "state": "open",
@@ -867,12 +917,12 @@
         "created_at": "2026-11-28T12:54:47Z",
         "draft": false,
         "html_url": "https://github.com/ecmwf/eccodes/pull/737",
-        "merge_commit_sha": "a484e4a7a7169efa2ddb2ef11b3b0cf09f510fcf",
+        "merge_commit_sha": "eb53745f59f9841370b0b2b88890f6503f920143",
         "merged_at": null,
         "number": 737,
         "state": "open",
         "title": "Improve GRIB parameter concept lookup performance",
-        "updated_at": "2026-12-04T07:54:28Z"
+        "updated_at": "2026-12-08T23:38:45Z"
       },
       "repo": "ecmwf/eccodes"
     },
@@ -1015,7 +1065,7 @@
         "created_at": "2026-12-06T09:42:39Z",
         "draft": false,
         "html_url": "https://github.com/interuss/dss/pull/2200",
-        "merge_commit_sha": "3527bf3662858e2b34e1449955d2fb9b2f44b212",
+        "merge_commit_sha": "e9cd78f881a0cd938bb0069058d34087f6e459ad",
         "merged_at": null,
         "number": 2200,
         "state": "open",
@@ -1096,7 +1146,7 @@
         "number": 9725,
         "state": "closed",
         "title": "Fix integer overflow in MDRangePolicy tile size recommendation",
-        "updated_at": "2026-11-24T17:36:43Z"
+        "updated_at": "2026-12-09T05:25:52Z"
       },
       "repo": "kokkos/kokkos"
     },
@@ -1244,7 +1294,7 @@
         "created_at": "2026-09-25T06:41:05Z",
         "draft": false,
         "html_url": "https://github.com/numpy/numpy/pull/32787",
-        "merge_commit_sha": "e1a64a5380c2607f7ef7ea4033f78e87aa6537fb",
+        "merge_commit_sha": "8e48d7bb3f3b8f7965624b021dd606f84fa5684d",
         "merged_at": null,
         "number": 32787,
         "state": "open",
@@ -1344,7 +1394,7 @@
         "created_at": "2026-10-07T16:29:38Z",
         "draft": false,
         "html_url": "https://github.com/opencv/opencv/pull/30177",
-        "merge_commit_sha": "1cb10ae233cc03c270ee7625364be6efc9be417e",
+        "merge_commit_sha": "c3677102def49898c4116f0ada55acab00439098",
         "merged_at": null,
         "number": 30177,
         "state": "open",
@@ -1352,6 +1402,31 @@
         "updated_at": "2026-10-27T14:53:44Z"
       },
       "repo": "opencv/opencv"
+    },
+    "opendatazurich/ckanext-stadtzh_losdharvest#52": {
+      "enrichment": {
+        "initial": "curated"
+      },
+      "pr": {
+        "base": {
+          "repo": {
+            "owner": {
+              "login": "opendatazurich"
+            }
+          }
+        },
+        "closed_at": null,
+        "created_at": "2026-12-09T11:32:21Z",
+        "draft": false,
+        "html_url": "https://github.com/opendatazurich/ckanext-stadtzh_losdharvest/pull/52",
+        "merge_commit_sha": "0201c34a12ffc30f29c3c5fade81d39ece40099f",
+        "merged_at": null,
+        "number": 52,
+        "state": "open",
+        "title": "fix: Preserve blank node scope when merging RDF views",
+        "updated_at": "2026-12-09T11:35:57Z"
+      },
+      "repo": "opendatazurich/ckanext-stadtzh_losdharvest"
     },
     "pandas-dev/pandas#69776": {
       "enrichment": {
@@ -1445,7 +1520,7 @@
         "created_at": "2026-12-05T08:24:03Z",
         "draft": false,
         "html_url": "https://github.com/pmodels/mpich/pull/8233",
-        "merge_commit_sha": "1775c366a66f8fbc584c9cb504bcbe3633cbb1be",
+        "merge_commit_sha": "5d2b3f78146e21d3f9f15519f13fe933322c7cee",
         "merged_at": null,
         "number": 8233,
         "state": "open",
@@ -1551,7 +1626,7 @@
         "number": 1646,
         "state": "closed",
         "title": "Improve astuple performance for atomic dictionary keys and values",
-        "updated_at": "2026-11-23T12:21:58Z"
+        "updated_at": "2026-12-09T05:26:23Z"
       },
       "repo": "python-attrs/attrs"
     },
@@ -1797,7 +1872,7 @@
         "created_at": "2026-11-13T17:01:06Z",
         "draft": false,
         "html_url": "https://github.com/root-project/root/pull/24147",
-        "merge_commit_sha": "92a11efe8af393a5e5a1c8e4040f7b90959eb9de",
+        "merge_commit_sha": "9e3df886afd1b8dd60ec6a3ae8d9fd1efbece480",
         "merged_at": null,
         "number": 24147,
         "state": "open",
@@ -1897,7 +1972,7 @@
         "created_at": "2026-09-21T17:16:56Z",
         "draft": false,
         "html_url": "https://github.com/scipy/scipy/pull/26226",
-        "merge_commit_sha": "7c40e417c3f32ab39192f9629676e203edc69824",
+        "merge_commit_sha": "c3b673b73d49c25171ed479a979442c99d60b897",
         "merged_at": null,
         "number": 26226,
         "state": "open",
@@ -2092,7 +2167,7 @@
         "created_at": "2026-12-02T14:03:30Z",
         "draft": false,
         "html_url": "https://github.com/teksi/wastewater/pull/1278",
-        "merge_commit_sha": "7fbd5596d579b409a2cfcf201e120cbb03999680",
+        "merge_commit_sha": "8f65537f06661d3c9ac5760ba58616a0c5603a7d",
         "merged_at": null,
         "number": 1278,
         "state": "open",
@@ -2117,7 +2192,7 @@
         "created_at": "2026-12-02T22:30:32Z",
         "draft": false,
         "html_url": "https://github.com/teksi/wastewater/pull/1280",
-        "merge_commit_sha": "d8cca080b4895b81f4e07ff533e570e082338ad0",
+        "merge_commit_sha": "215608cb4efe342ece99baeeed8f86360ffbdbb8",
         "merged_at": null,
         "number": 1280,
         "state": "open",
@@ -2138,16 +2213,16 @@
             }
           }
         },
-        "closed_at": null,
+        "closed_at": "2026-12-08T13:07:47Z",
         "created_at": "2026-12-03T03:27:30Z",
         "draft": false,
         "html_url": "https://github.com/teksi/wastewater/pull/1281",
-        "merge_commit_sha": "3ba15d92f8badf90a858420b206134f411f95102",
-        "merged_at": null,
+        "merge_commit_sha": "f697a8f6411b344480948305c103abd33662e467",
+        "merged_at": "2026-12-08T13:07:47Z",
         "number": 1281,
-        "state": "open",
+        "state": "closed",
         "title": "Improve CI reliability and test coverage",
-        "updated_at": "2026-12-08T09:16:48Z"
+        "updated_at": "2026-12-09T01:30:09Z"
       },
       "repo": "teksi/wastewater"
     },
@@ -2167,7 +2242,7 @@
         "created_at": "2026-12-03T11:43:42Z",
         "draft": false,
         "html_url": "https://github.com/teksi/wastewater/pull/1283",
-        "merge_commit_sha": "e5411fc7ceec7af39e1ac3fb8848184679fb3e71",
+        "merge_commit_sha": "4c55402d039711665b56abed8397632d7ee53758",
         "merged_at": null,
         "number": 1283,
         "state": "open",
@@ -2292,7 +2367,7 @@
         "created_at": "2026-12-05T06:57:47Z",
         "draft": false,
         "html_url": "https://github.com/vulnerability-lookup/vulnerability-lookup/pull/860",
-        "merge_commit_sha": "64481057316a9802731bd2ebac79d44df5315aba",
+        "merge_commit_sha": "4a0d4ca32532ee3c7d45db632f2b5d6502272ede",
         "merged_at": null,
         "number": 860,
         "state": "open",
@@ -2317,7 +2392,7 @@
         "created_at": "2026-12-05T10:58:02Z",
         "draft": false,
         "html_url": "https://github.com/vulnerability-lookup/vulnerability-lookup/pull/861",
-        "merge_commit_sha": "b0c534c58a7ad64972b21cc6476502d5b9df6bf7",
+        "merge_commit_sha": "d57e929afc89be2fb69ace0ef3d96fc22f719826",
         "merged_at": null,
         "number": 861,
         "state": "open",

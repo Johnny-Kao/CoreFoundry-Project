@@ -4,9 +4,9 @@ A live public record of upstream open-source work tracked by CoreFoundry.
 
 PR totals below track the authored-PR ledger and existing separate integrations; external governance co-authorship and review credit are listed separately.
 
-**Merged:** 31 · **Integrated separately:** 3 · **Open:** 47 · **Draft:** 1 · **Closed:** 12
+**Merged:** 32 · **Integrated separately:** 3 · **Open:** 49 · **Draft:** 1 · **Closed:** 12
 
-> **Last synchronized:** 2026-12-08 11:02 UTC
+> **Last synchronized:** 2026-12-09 11:42 UTC
 
 ## Record and attribution
 
@@ -23,6 +23,7 @@ CoreFoundry records **original engineering work and verified upstream outcomes**
 
 | Project / PR | Status | Engineering contribution | Evidence / impact |
 |---|---|---|---|
+| **[teksi/wastewater #1281](https://github.com/teksi/wastewater/pull/1281)** | ✅ Merged | Proposes TCP readiness checks with timeouts for PostgreSQL CI databases | 30 fresh PostgreSQL initializations passed after waiting for TCP readiness |
 | **[OpenRailAssociation/netzgrafik-editor-frontend #1594](https://github.com/OpenRailAssociation/netzgrafik-editor-frontend/pull/1594)** | ✅ Merged | Proposed collecting a root iterator for each connected trainrun part when building graph edges. | Reconnect fixture: proposed change includes 128 vs. 96 directed section edges over 16 hours. |
 | **[teksi/wastewater #1268](https://github.com/teksi/wastewater/pull/1268)** | ✅ Merged | Fix direct catchment area totals in aggregated view | — |
 | **[teksi/wastewater #1257](https://github.com/teksi/wastewater/pull/1257)** | ✅ Merged | Correct proposed field references and remove 749 obsolete settings. | 69 regression executions passed across 3 database configurations. |
@@ -56,7 +57,10 @@ CoreFoundry records **original engineering work and verified upstream outcomes**
 | **[scipy/scipy #26225](https://github.com/scipy/scipy/pull/26225)** | ✅ Merged | Initialized bracketing-solver iteration counts on early-return paths | Correct zero-iteration solver statistics |
 | **[bloomberg/bde #317](https://github.com/bloomberg/bde/pull/317)** | ✅ Integrated | Avoided repeated path-length scans in appendRaw and popLeaf. | 14–65% lower appendRaw latency; 38–73% lower popLeaf latency in microbenchmarks. |
 | **[bloomberg/bde #315](https://github.com/bloomberg/bde/pull/315)** | ✅ Integrated | Removed AIX-only semaphore policy macros while retaining other platform policies. | Linux/macOS policy and contention checks reported; separately integrated upstream. |
-| **[teksi/wastewater #1281](https://github.com/teksi/wastewater/pull/1281)** | 🟢 Open | Proposes TCP readiness checks with timeouts for PostgreSQL CI databases | 30 fresh PostgreSQL initializations passed after waiting for TCP readiness |
+| **[opendatazurich/ckanext-stadtzh_losdharvest #52](https://github.com/opendatazurich/ckanext-stadtzh_losdharvest/pull/52)** | 🟢 Open | Proposed parsing each RDF document separately before merging graphs. | CKAN 2.11 research: before fix 2 failed, 6 passed; after fix 8 passed. |
+| **[OpenRailAssociation/netzgrafik-editor-frontend #1609](https://github.com/OpenRailAssociation/netzgrafik-editor-frontend/pull/1609)** | 🟢 Open | Proposed caching each port lookup outside repeated transition searches | 230-port lookup benchmark: 214.5 ms to 5.9 ms (-97.2%) |
+| **[OpenRailAssociation/netzgrafik-editor-frontend #1607](https://github.com/OpenRailAssociation/netzgrafik-editor-frontend/pull/1607)** | 🟢 Open | Proposed storing section expansions in forward travel order and filtering actual departures. | 72 Lausanne/Genf journeys: 38 discontinuous paths became 0; 39,013 edges stayed unchanged. |
+| **[ecmwf/eccodes #737](https://github.com/ecmwf/eccodes/pull/737)** | 🟢 Open | Proposes an automatic index to narrow concept rule scans using known parameter keys. | Long-running workload, 1 thread: 165.82→81.91 s CPU for 241,152 messages. |
 | **[teksi/wastewater #1280](https://github.com/teksi/wastewater/pull/1280)** | 🟢 Open | Propose subtracting inlet bottom elevation from pump startup and shutoff elevations. | In a 2-hour isolated-pump SWMM run: peak 0 to 5 L/s; flooding 9.74 to 0 m³. |
 | **[rack/rack #2549](https://github.com/rack/rack/pull/2549)** | 🟢 Open | Hash lookups now use the normalized request path, with a regression test added. Array mappings and index handling remain unchanged. | — |
 | **[interuss/dss #2200](https://github.com/interuss/dss/pull/2200)** | 🟢 Open | Proposes excluding existing coverage cells from update capacity checks. | — |
@@ -64,7 +68,6 @@ CoreFoundry records **original engineering work and verified upstream outcomes**
 | **[vulnerability-lookup/vulnerability-lookup #861](https://github.com/vulnerability-lookup/vulnerability-lookup/pull/861)** | 🟢 Open | Propose batching author loads with SQLAlchemy selectinload for sighting pagination. | 1,000 sightings, 100 authors: 136.1 ms to 65.8 ms; 102 to 3 SQL queries. |
 | **[pmodels/mpich #8233](https://github.com/pmodels/mpich/pull/8233)** | 🟢 Open | Proposes tracking actual buffered bytes and clamping strided-read counts to file size. | In a 10-int strided read past a 4-int file, the proposed count changes from 10 to 4. |
 | **[vulnerability-lookup/vulnerability-lookup #860](https://github.com/vulnerability-lookup/vulnerability-lookup/pull/860)** | 🟢 Open | Proposed filtering both comment-enrichment queries to published comments. | Tests assert single and bulk responses return only published comments. |
-| **[ecmwf/eccodes #737](https://github.com/ecmwf/eccodes/pull/737)** | 🟢 Open | Proposes an automatic index to narrow concept rule scans using known parameter keys. | Long-running workload, 1 thread: 165.82→81.91 s CPU for 241,152 messages. |
 | **[quickfix-j/quickfixj #1398](https://github.com/quickfix-j/quickfixj/pull/1398)** | 🟢 Open | Proposed using Matcher.quoteReplacement() to preserve literal replacement characters. | Added tests for Windows paths and dollar signs; changed line is fully covered. |
 | **[quickfix-j/quickfixj #1399](https://github.com/quickfix-j/quickfixj/pull/1399)** | 🟢 Open | Proposed adjusting synchronization so queued messages drain during shutdown without changing shutdown order. | Java 21 SingleThreadedEventHandlingStrategyTest: 12 passed; changed lines and branches fully covered. |
 | **[teksi/wastewater #1283](https://github.com/teksi/wastewater/pull/1283)** | 🟢 Open | Proposes mapping Naechstes_SBWRef in both DSS import and export directions. | — |

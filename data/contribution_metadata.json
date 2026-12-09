@@ -829,6 +829,35 @@
       "source_urls": [
         "https://github.com/teksi/wastewater/pull/1280"
       ]
+    },
+    "opendatazurich/ckanext-stadtzh_losdharvest#52": {
+      "what_it_is": "RDF view graph merging for CKAN datasets",
+      "what_changed": "Proposed parsing each RDF document separately before merging graphs.",
+      "evidence": "CKAN 2.11 research: before fix 2 failed, 6 passed; after fix 8 passed.",
+      "why_it_matters": "Keeps RDF resources linked to the intended CKAN dataset.",
+      "source_urls": [
+        "https://github.com/opendatazurich/ckanext-stadtzh_losdharvest/pull/52"
+      ]
+    },
+    "OpenRailAssociation/netzgrafik-editor-frontend#1609": {
+      "what_it_is": "Trainrun section port lookup in Node model methods",
+      "what_changed": "Proposed caching each port lookup outside repeated transition searches",
+      "evidence": "230-port lookup benchmark: 214.5 ms to 5.9 ms (-97.2%)",
+      "why_it_matters": "Reduces model traversal work while preserving transition ordering and fallback behavior.",
+      "source_urls": [
+        "https://github.com/OpenRailAssociation/netzgrafik-editor-frontend/pull/1609"
+      ]
+    },
+    "OpenRailAssociation/netzgrafik-editor-frontend#1607": {
+      "what_it_is": "Origin-destination analytics path reconstruction and direction highlighting",
+      "what_changed": "Proposed storing section expansions in forward travel order and filtering actual departures.",
+      "evidence": "72 Lausanne/Genf journeys: 38 discontinuous paths became 0; 39,013 edges stayed unchanged.",
+      "why_it_matters": "It allows proposed analytics visualization to highlight travel directions and transfers correctly.",
+      "source_urls": [
+        "https://github.com/OpenRailAssociation/netzgrafik-editor-frontend/pull/1607",
+        "https://github.com/OpenRailAssociation/netzgrafik-editor-frontend/pull/1607#issuecomment-7547481426",
+        "https://github.com/OpenRailAssociation/netzgrafik-editor-frontend/pull/1607#issuecomment-7548748677"
+      ]
     }
   },
   "credited_integrations": [
