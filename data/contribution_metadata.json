@@ -858,6 +858,35 @@
         "https://github.com/OpenRailAssociation/netzgrafik-editor-frontend/pull/1607#issuecomment-7547481426",
         "https://github.com/OpenRailAssociation/netzgrafik-editor-frontend/pull/1607#issuecomment-7548748677"
       ]
+    },
+    "teksi/wastewater#1294": {
+      "what_it_is": "QGIS upstream and downstream wastewater network traversal",
+      "what_changed": "Proposed restoring the cursor and preserving results when missing nodes raise NodeNotFound",
+      "evidence": "Native QGIS regression tests: 5/5 passed.",
+      "why_it_matters": "Users can continue after missing-node selections without restarting QGIS.",
+      "source_urls": [
+        "https://github.com/teksi/wastewater/pull/1294"
+      ]
+    },
+    "teksi/wastewater#1293": {
+      "what_it_is": "Partial DSS export dependency validation",
+      "what_changed": "Proposes reporting missing dependencies before creating invalid XTF exports.",
+      "evidence": "Native check median: 1.67 ms vs 165.24 ms diagnostic-only on same fixture.",
+      "why_it_matters": "Users can correct incomplete selections without silently changing exported relationships.",
+      "source_urls": [
+        "https://github.com/teksi/wastewater/pull/1293",
+        "https://github.com/teksi/wastewater/pull/1293#issuecomment-7580552659",
+        "https://github.com/teksi/wastewater/pull/1293#issuecomment-7580608871"
+      ]
+    },
+    "teksi/wastewater#1288": {
+      "what_it_is": "Wastewater structure main-node reselection after deletion",
+      "what_changed": "Propose triggering reselection from the wastewater structure after node deletion",
+      "evidence": "11 extended regression scenarios passed",
+      "why_it_matters": "Preserves a valid main node across view and direct table deletions",
+      "source_urls": [
+        "https://github.com/teksi/wastewater/pull/1288"
+      ]
     }
   },
   "credited_integrations": [

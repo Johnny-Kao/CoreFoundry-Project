@@ -138,16 +138,16 @@
             }
           }
         },
-        "closed_at": null,
+        "closed_at": "2026-12-10T11:17:46Z",
         "created_at": "2026-12-06T12:13:23Z",
         "draft": false,
         "html_url": "https://github.com/CLIMADA-project/climada_python/pull/1369",
         "merge_commit_sha": "47e87093cbb88ec584a2a6461db32a1fa33a2d8b",
         "merged_at": null,
         "number": 1369,
-        "state": "open",
+        "state": "closed",
         "title": "fix: bound deductible-adjusted insured impact at zero",
-        "updated_at": "2026-12-06T12:23:34Z"
+        "updated_at": "2026-12-10T11:17:46Z"
       },
       "repo": "CLIMADA-project/climada_python"
     },
@@ -295,7 +295,7 @@
         "number": 1550,
         "state": "open",
         "title": "Speed up integer sorting when all keys are equal",
-        "updated_at": "2026-11-29T11:02:11Z"
+        "updated_at": "2026-12-10T00:09:24Z"
       },
       "repo": "MPAS-Dev/MPAS-Model"
     },
@@ -395,7 +395,7 @@
         "number": 1607,
         "state": "open",
         "title": "fix(analytics): preserve non-stop departure identity and travel order",
-        "updated_at": "2026-12-09T11:01:19Z"
+        "updated_at": "2026-12-09T11:58:00Z"
       },
       "repo": "OpenRailAssociation/netzgrafik-editor-frontend"
     },
@@ -421,6 +421,75 @@
         "state": "open",
         "title": "perf(models): resolve trainrun section port once per lookup",
         "updated_at": "2026-12-09T11:34:22Z"
+      },
+      "repo": "OpenRailAssociation/netzgrafik-editor-frontend"
+    },
+    "OpenRailAssociation/netzgrafik-editor-frontend#1613": {
+      "enrichment": {},
+      "pr": {
+        "base": {
+          "repo": {
+            "owner": {
+              "login": "OpenRailAssociation"
+            }
+          }
+        },
+        "closed_at": null,
+        "created_at": "2026-12-09T19:41:18Z",
+        "draft": false,
+        "html_url": "https://github.com/OpenRailAssociation/netzgrafik-editor-frontend/pull/1613",
+        "merge_commit_sha": "b1d66b7cf0f7317560991e11d6f9bb6856ddb82c",
+        "merged_at": null,
+        "number": 1613,
+        "state": "open",
+        "title": "feat(analytics): support independent OD search objectives",
+        "updated_at": "2026-12-09T19:43:53Z"
+      },
+      "repo": "OpenRailAssociation/netzgrafik-editor-frontend"
+    },
+    "OpenRailAssociation/netzgrafik-editor-frontend#1615": {
+      "enrichment": {},
+      "pr": {
+        "base": {
+          "repo": {
+            "owner": {
+              "login": "OpenRailAssociation"
+            }
+          }
+        },
+        "closed_at": null,
+        "created_at": "2026-12-10T00:00:37Z",
+        "draft": false,
+        "html_url": "https://github.com/OpenRailAssociation/netzgrafik-editor-frontend/pull/1615",
+        "merge_commit_sha": "3edb093f48ec80bc4877682425104984f9df97b9",
+        "merged_at": null,
+        "number": 1615,
+        "state": "open",
+        "title": "perf(filters): skip unnecessary trainrun symmetry scans",
+        "updated_at": "2026-12-10T00:10:08Z"
+      },
+      "repo": "OpenRailAssociation/netzgrafik-editor-frontend"
+    },
+    "OpenRailAssociation/netzgrafik-editor-frontend#1616": {
+      "enrichment": {},
+      "pr": {
+        "base": {
+          "repo": {
+            "owner": {
+              "login": "OpenRailAssociation"
+            }
+          }
+        },
+        "closed_at": null,
+        "created_at": "2026-12-10T02:44:03Z",
+        "draft": false,
+        "html_url": "https://github.com/OpenRailAssociation/netzgrafik-editor-frontend/pull/1616",
+        "merge_commit_sha": "25e4e140240908a4cbad77d155259cae28528647",
+        "merged_at": null,
+        "number": 1616,
+        "state": "open",
+        "title": "refactor(services): consolidate missing transition repair",
+        "updated_at": "2026-12-10T02:58:26Z"
       },
       "repo": "OpenRailAssociation/netzgrafik-editor-frontend"
     },
@@ -590,7 +659,7 @@
         "created_at": "2026-09-21T12:52:36Z",
         "draft": false,
         "html_url": "https://github.com/apple/container/pull/2292",
-        "merge_commit_sha": "e572ff41397ee068af6ac024549a9d5a5291f989",
+        "merge_commit_sha": "7784637ea895ad76947d9a28d8dd0029bfb8b8c2",
         "merged_at": null,
         "number": 2292,
         "state": "open",
@@ -665,7 +734,7 @@
         "created_at": "2026-10-27T01:29:36Z",
         "draft": false,
         "html_url": "https://github.com/aws/aws-lc/pull/3700",
-        "merge_commit_sha": "c23294c2527dfe8ff500f3aa1af3e26cc5c46459",
+        "merge_commit_sha": "6d3e4b85eaf1ec5c6003abb54d8554f2d6f6dbe0",
         "merged_at": null,
         "number": 3700,
         "state": "open",
@@ -742,7 +811,7 @@
         "created_at": "2026-10-08T19:48:23Z",
         "draft": false,
         "html_url": "https://github.com/bloomberg/bde/pull/319",
-        "merge_commit_sha": "964f9f08fed797d4a660058f8d52667cf659fca5",
+        "merge_commit_sha": "d6ee5130fa0f880903b098390f3cfa89ee4a3803",
         "merged_at": null,
         "number": 319,
         "state": "open",
@@ -767,7 +836,7 @@
         "created_at": "2026-10-03T19:54:28Z",
         "draft": false,
         "html_url": "https://github.com/bloomberg/blazingmq/pull/1803",
-        "merge_commit_sha": "f5c1acdf56bd2783a9c541b6d11e93bb70eca1bb",
+        "merge_commit_sha": "70b4a217fb7e472121aba5efd92765af30b7ddfb",
         "merged_at": null,
         "number": 1803,
         "state": "open",
@@ -792,7 +861,7 @@
         "created_at": "2026-10-03T20:11:57Z",
         "draft": false,
         "html_url": "https://github.com/bloomberg/blazingmq/pull/1806",
-        "merge_commit_sha": "c626410b49539108188958d13476bb8425e4050e",
+        "merge_commit_sha": "eddb2ecd2f4cb269f59c8fd37754ff754b2c3934",
         "merged_at": null,
         "number": 1806,
         "state": "open",
@@ -897,7 +966,7 @@
         "number": 240,
         "state": "open",
         "title": "Fix excess water allocation in prescribed irrigation",
-        "updated_at": "2026-12-01T00:25:19Z"
+        "updated_at": "2026-12-09T15:44:15Z"
       },
       "repo": "ec-jrc/lisflood-code"
     },
@@ -917,7 +986,7 @@
         "created_at": "2026-11-28T12:54:47Z",
         "draft": false,
         "html_url": "https://github.com/ecmwf/eccodes/pull/737",
-        "merge_commit_sha": "eb53745f59f9841370b0b2b88890f6503f920143",
+        "merge_commit_sha": "f3ca684af8e8992d45d8a56023db62ded2817ac5",
         "merged_at": null,
         "number": 737,
         "state": "open",
@@ -1065,7 +1134,7 @@
         "created_at": "2026-12-06T09:42:39Z",
         "draft": false,
         "html_url": "https://github.com/interuss/dss/pull/2200",
-        "merge_commit_sha": "e9cd78f881a0cd938bb0069058d34087f6e459ad",
+        "merge_commit_sha": "9a2b27d748c868d7a5a85a618f3b2d25d7f3a73a",
         "merged_at": null,
         "number": 2200,
         "state": "open",
@@ -1269,7 +1338,7 @@
         "created_at": "2026-10-22T02:34:41Z",
         "draft": false,
         "html_url": "https://github.com/nginx/nginx/pull/1889",
-        "merge_commit_sha": "cc74b2c9eed1726ddd1c26e9c7e262bfd1ec0d9f",
+        "merge_commit_sha": "8c04963a3a3b7e25dc343763a4a6c5466637c9a6",
         "merged_at": null,
         "number": 1889,
         "state": "open",
@@ -1294,7 +1363,7 @@
         "created_at": "2026-09-25T06:41:05Z",
         "draft": false,
         "html_url": "https://github.com/numpy/numpy/pull/32787",
-        "merge_commit_sha": "8e48d7bb3f3b8f7965624b021dd606f84fa5684d",
+        "merge_commit_sha": "2432562a278495e52e8ce675ad2549e21f9010d6",
         "merged_at": null,
         "number": 32787,
         "state": "open",
@@ -1394,7 +1463,7 @@
         "created_at": "2026-10-07T16:29:38Z",
         "draft": false,
         "html_url": "https://github.com/opencv/opencv/pull/30177",
-        "merge_commit_sha": "c3677102def49898c4116f0ada55acab00439098",
+        "merge_commit_sha": "131186b063d7ec7d7b0bf1aa6349d389f8bc6de7",
         "merged_at": null,
         "number": 30177,
         "state": "open",
@@ -1520,12 +1589,12 @@
         "created_at": "2026-12-05T08:24:03Z",
         "draft": false,
         "html_url": "https://github.com/pmodels/mpich/pull/8233",
-        "merge_commit_sha": "5d2b3f78146e21d3f9f15519f13fe933322c7cee",
+        "merge_commit_sha": "75dbc0db6e746941a3b7ae354ce7868cfc758217",
         "merged_at": null,
         "number": 8233,
         "state": "open",
         "title": "romio: report bytes actually read for noncontiguous reads past EOF",
-        "updated_at": "2026-12-05T08:26:28Z"
+        "updated_at": "2026-12-10T01:24:58Z"
       },
       "repo": "pmodels/mpich"
     },
@@ -1847,7 +1916,7 @@
         "created_at": "2026-11-28T06:29:44Z",
         "draft": false,
         "html_url": "https://github.com/rdkit/rdkit/pull/9932",
-        "merge_commit_sha": "85a068e6f3da233dfcfa22c3f3abe7386f484bf2",
+        "merge_commit_sha": "b1d462c8d94b31b1513ddecc0b35e370a0750b0a",
         "merged_at": null,
         "number": 9932,
         "state": "open",
@@ -1872,12 +1941,12 @@
         "created_at": "2026-11-13T17:01:06Z",
         "draft": false,
         "html_url": "https://github.com/root-project/root/pull/24147",
-        "merge_commit_sha": "9e3df886afd1b8dd60ec6a3ae8d9fd1efbece480",
+        "merge_commit_sha": "35c8aff029ad76177cc929b723899364883afba8",
         "merged_at": null,
         "number": 24147,
         "state": "open",
         "title": "[ntuple] Fix page checksum handling during recompression",
-        "updated_at": "2026-11-17T23:20:04Z"
+        "updated_at": "2026-12-10T12:37:52Z"
       },
       "repo": "root-project/root"
     },
@@ -1972,7 +2041,7 @@
         "created_at": "2026-09-21T17:16:56Z",
         "draft": false,
         "html_url": "https://github.com/scipy/scipy/pull/26226",
-        "merge_commit_sha": "c3b673b73d49c25171ed479a979442c99d60b897",
+        "merge_commit_sha": "7229512278d1c927412835fa3ed58deede030d5f",
         "merged_at": null,
         "number": 26226,
         "state": "open",
@@ -2167,12 +2236,12 @@
         "created_at": "2026-12-02T14:03:30Z",
         "draft": false,
         "html_url": "https://github.com/teksi/wastewater/pull/1278",
-        "merge_commit_sha": "8f65537f06661d3c9ac5760ba58616a0c5603a7d",
+        "merge_commit_sha": "d463b977ed5c5aafe638098b02d49f4369b79e2a",
         "merged_at": null,
         "number": 1278,
         "state": "open",
         "title": "Fix missing SUBAREAS in SWMM export",
-        "updated_at": "2026-12-02T14:29:45Z"
+        "updated_at": "2026-12-09T13:31:31Z"
       },
       "repo": "teksi/wastewater"
     },
@@ -2197,7 +2266,7 @@
         "number": 1280,
         "state": "open",
         "title": "Fix pump startup and shutoff depths in SWMM export",
-        "updated_at": "2026-12-08T06:38:29Z"
+        "updated_at": "2026-12-09T13:39:16Z"
       },
       "repo": "teksi/wastewater"
     },
@@ -2222,7 +2291,7 @@
         "number": 1281,
         "state": "closed",
         "title": "Improve CI reliability and test coverage",
-        "updated_at": "2026-12-09T01:30:09Z"
+        "updated_at": "2026-12-09T13:39:06Z"
       },
       "repo": "teksi/wastewater"
     },
@@ -2247,7 +2316,105 @@
         "number": 1283,
         "state": "open",
         "title": "Preserve downstream log card references in DSS import and export",
-        "updated_at": "2026-12-03T12:59:34Z"
+        "updated_at": "2026-12-10T08:49:35Z"
+      },
+      "repo": "teksi/wastewater"
+    },
+    "teksi/wastewater#1288": {
+      "enrichment": {
+        "initial": "curated"
+      },
+      "pr": {
+        "base": {
+          "repo": {
+            "owner": {
+              "login": "teksi"
+            }
+          }
+        },
+        "closed_at": null,
+        "created_at": "2026-12-09T16:48:17Z",
+        "draft": false,
+        "html_url": "https://github.com/teksi/wastewater/pull/1288",
+        "merge_commit_sha": "a9dc32e12c2abae784b6e9a813df7c1a5265081a",
+        "merged_at": null,
+        "number": 1288,
+        "state": "open",
+        "title": "Fix main node reselection after deletion",
+        "updated_at": "2026-12-10T08:48:43Z"
+      },
+      "repo": "teksi/wastewater"
+    },
+    "teksi/wastewater#1290": {
+      "enrichment": {},
+      "pr": {
+        "base": {
+          "repo": {
+            "owner": {
+              "login": "teksi"
+            }
+          }
+        },
+        "closed_at": null,
+        "created_at": "2026-12-09T20:33:10Z",
+        "draft": false,
+        "html_url": "https://github.com/teksi/wastewater/pull/1290",
+        "merge_commit_sha": "7362f0e4b4bc5504488323d0e145c0e57365e73f",
+        "merged_at": null,
+        "number": 1290,
+        "state": "open",
+        "title": "Fix network following after refreshing topology",
+        "updated_at": "2026-12-10T08:47:14Z"
+      },
+      "repo": "teksi/wastewater"
+    },
+    "teksi/wastewater#1293": {
+      "enrichment": {
+        "initial": "curated"
+      },
+      "pr": {
+        "base": {
+          "repo": {
+            "owner": {
+              "login": "teksi"
+            }
+          }
+        },
+        "closed_at": null,
+        "created_at": "2026-12-10T08:39:36Z",
+        "draft": false,
+        "html_url": "https://github.com/teksi/wastewater/pull/1293",
+        "merge_commit_sha": "c5ea7e67542d27f74ec720610b3e3891307d0d51",
+        "merged_at": null,
+        "number": 1293,
+        "state": "open",
+        "title": "Improve dependency handling in partial DSS exports",
+        "updated_at": "2026-12-10T08:56:31Z"
+      },
+      "repo": "teksi/wastewater"
+    },
+    "teksi/wastewater#1294": {
+      "enrichment": {
+        "initial": "curated"
+      },
+      "pr": {
+        "base": {
+          "repo": {
+            "owner": {
+              "login": "teksi"
+            }
+          }
+        },
+        "closed_at": null,
+        "created_at": "2026-12-10T12:39:33Z",
+        "draft": false,
+        "html_url": "https://github.com/teksi/wastewater/pull/1294",
+        "merge_commit_sha": "bbbb4bbba80877c3e4dfa3885d958b9666b22b75",
+        "merged_at": null,
+        "number": 1294,
+        "state": "open",
+        "title": "Handle missing network nodes in upstream and downstream tools",
+        "updated_at": "2026-12-10T12:42:03Z"
       },
       "repo": "teksi/wastewater"
     },
@@ -2363,16 +2530,16 @@
             }
           }
         },
-        "closed_at": null,
+        "closed_at": "2026-12-09T13:56:25Z",
         "created_at": "2026-12-05T06:57:47Z",
         "draft": false,
         "html_url": "https://github.com/vulnerability-lookup/vulnerability-lookup/pull/860",
-        "merge_commit_sha": "4a0d4ca32532ee3c7d45db632f2b5d6502272ede",
-        "merged_at": null,
+        "merge_commit_sha": "af04c0b539a542eb5f5b7bdddc25d85a65154b24",
+        "merged_at": "2026-12-09T13:56:25Z",
         "number": 860,
-        "state": "open",
+        "state": "closed",
         "title": "fix: with_comments API returns only published comments",
-        "updated_at": "2026-12-05T07:07:29Z"
+        "updated_at": "2026-12-10T04:12:19Z"
       },
       "repo": "vulnerability-lookup/vulnerability-lookup"
     },
@@ -2388,16 +2555,16 @@
             }
           }
         },
-        "closed_at": null,
+        "closed_at": "2026-12-09T14:13:22Z",
         "created_at": "2026-12-05T10:58:02Z",
         "draft": false,
         "html_url": "https://github.com/vulnerability-lookup/vulnerability-lookup/pull/861",
-        "merge_commit_sha": "d57e929afc89be2fb69ace0ef3d96fc22f719826",
-        "merged_at": null,
+        "merge_commit_sha": "e30ca26743a5e2252e93c7cf871999b5917cd980",
+        "merged_at": "2026-12-09T14:13:22Z",
         "number": 861,
-        "state": "open",
+        "state": "closed",
         "title": "fix: [api] Batch author loading for sighting listings",
-        "updated_at": "2026-12-05T15:58:37Z"
+        "updated_at": "2026-12-10T04:28:32Z"
       },
       "repo": "vulnerability-lookup/vulnerability-lookup"
     }
