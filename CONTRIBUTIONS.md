@@ -4,9 +4,9 @@ A live public record of upstream open-source work tracked by CoreFoundry.
 
 PR totals below track the authored-PR ledger and existing separate integrations; external governance co-authorship and review credit are listed separately.
 
-**Merged:** 34 · **Integrated separately:** 3 · **Open:** 53 · **Draft:** 1 · **Closed:** 13
+**Merged:** 37 · **Integrated separately:** 3 · **Open:** 50 · **Draft:** 1 · **Closed:** 13
 
-> **Last synchronized:** 2026-12-10 14:38 UTC
+> **Last synchronized:** 2026-12-11 15:25 UTC
 
 ## Record and attribution
 
@@ -23,6 +23,9 @@ CoreFoundry records **original engineering work and verified upstream outcomes**
 
 | Project / PR | Status | Engineering contribution | Evidence / impact |
 |---|---|---|---|
+| **[ec-jrc/lisflood-code #240](https://github.com/ec-jrc/lisflood-code/pull/240)** | ✅ Merged | Proposes capping the upper soil-layer water deficit at zero before lower-layer allocation. | Six-month ETRS89: excess allocations fell 9,448→0 daily and 38,927→0 at 6-hourly. |
+| **[ArduPilot/pymavlink #1329](https://github.com/ArduPilot/pymavlink/pull/1329)** | ✅ Merged | Proposed moving signing timestamp updates until after successful signature verification. | Regression tests passed; staging also passed 2,983 Mocha tests and existing JS/C integration tests. |
+| **[pmodels/mpich #8233](https://github.com/pmodels/mpich/pull/8233)** | ✅ Merged | Proposes tracking actual buffered bytes and clamping strided-read counts to file size. | In a 10-int strided read past a 4-int file, the proposed count changes from 10 to 4. |
 | **[vulnerability-lookup/vulnerability-lookup #861](https://github.com/vulnerability-lookup/vulnerability-lookup/pull/861)** | ✅ Merged | Propose batching author loads with SQLAlchemy selectinload for sighting pagination. | 1,000 sightings, 100 authors: 136.1 ms to 65.8 ms; 102 to 3 SQL queries. |
 | **[vulnerability-lookup/vulnerability-lookup #860](https://github.com/vulnerability-lookup/vulnerability-lookup/pull/860)** | ✅ Merged | Proposed filtering both comment-enrichment queries to published comments. | Tests assert single and bulk responses return only published comments. |
 | **[teksi/wastewater #1281](https://github.com/teksi/wastewater/pull/1281)** | ✅ Merged | Proposes TCP readiness checks with timeouts for PostgreSQL CI databases | 30 fresh PostgreSQL initializations passed after waiting for TCP readiness |
@@ -59,23 +62,21 @@ CoreFoundry records **original engineering work and verified upstream outcomes**
 | **[scipy/scipy #26225](https://github.com/scipy/scipy/pull/26225)** | ✅ Merged | Initialized bracketing-solver iteration counts on early-return paths | Correct zero-iteration solver statistics |
 | **[bloomberg/bde #317](https://github.com/bloomberg/bde/pull/317)** | ✅ Integrated | Avoided repeated path-length scans in appendRaw and popLeaf. | 14–65% lower appendRaw latency; 38–73% lower popLeaf latency in microbenchmarks. |
 | **[bloomberg/bde #315](https://github.com/bloomberg/bde/pull/315)** | ✅ Integrated | Removed AIX-only semaphore policy macros while retaining other platform policies. | Linux/macOS policy and contention checks reported; separately integrated upstream. |
+| **[OpenRailAssociation/netzgrafik-editor-frontend #1609](https://github.com/OpenRailAssociation/netzgrafik-editor-frontend/pull/1609)** | 🟢 Open | Proposed caching each port lookup outside repeated transition searches | 230-port lookup benchmark: 214.5 ms to 5.9 ms (-97.2%) |
+| **[OpenRailAssociation/netzgrafik-editor-frontend #1616](https://github.com/OpenRailAssociation/netzgrafik-editor-frontend/pull/1616)** | 🟢 Open | Proposes consolidating repair logic in NodeService while preserving existing behavior. | Full native suite: 671/671 passed; circular trainrun and loop regressions added. |
+| **[OpenRailAssociation/netzgrafik-editor-frontend #1615](https://github.com/OpenRailAssociation/netzgrafik-editor-frontend/pull/1615)** | 🟢 Open | Propose skipping symmetry scans for trainruns with shared or already filtered visibility. | 38% less default-filtering time across 2 existing network datasets; identical results; 672 native tests passed. |
 | **[teksi/wastewater #1294](https://github.com/teksi/wastewater/pull/1294)** | 🟢 Open | Proposed restoring the cursor and preserving results when missing nodes raise NodeNotFound | Native QGIS regression tests: 5/5 passed. |
 | **[root-project/root #24147](https://github.com/root-project/root/pull/24147)** | 🟢 Open | Propose keeping recompressed-page checksum sizing consistent with the source page. | On ROOT 6.43.01, 6/12 cases failed before; all 12 passed after. TFileMerger checked 260 entries per source order. |
 | **[teksi/wastewater #1293](https://github.com/teksi/wastewater/pull/1293)** | 🟢 Open | Proposes reporting missing dependencies before creating invalid XTF exports. | Native check median: 1.67 ms vs 165.24 ms diagnostic-only on same fixture. |
 | **[teksi/wastewater #1283](https://github.com/teksi/wastewater/pull/1283)** | 🟢 Open | Proposes mapping Naechstes_SBWRef in both DSS import and export directions. | — |
 | **[teksi/wastewater #1288](https://github.com/teksi/wastewater/pull/1288)** | 🟢 Open | Propose triggering reselection from the wastewater structure after node deletion | 11 extended regression scenarios passed |
-| **[teksi/wastewater #1290](https://github.com/teksi/wastewater/pull/1290)** | 🟢 Open | Fix network following after refreshing topology | — |
-| **[OpenRailAssociation/netzgrafik-editor-frontend #1616](https://github.com/OpenRailAssociation/netzgrafik-editor-frontend/pull/1616)** | 🟢 Open | refactor(services): consolidate missing transition repair | — |
-| **[pmodels/mpich #8233](https://github.com/pmodels/mpich/pull/8233)** | 🟢 Open | Proposes tracking actual buffered bytes and clamping strided-read counts to file size. | In a 10-int strided read past a 4-int file, the proposed count changes from 10 to 4. |
-| **[OpenRailAssociation/netzgrafik-editor-frontend #1615](https://github.com/OpenRailAssociation/netzgrafik-editor-frontend/pull/1615)** | 🟢 Open | perf(filters): skip unnecessary trainrun symmetry scans | — |
+| **[teksi/wastewater #1290](https://github.com/teksi/wastewater/pull/1290)** | 🟢 Open | Proposed reload of both network layers before rebuilding the network graph. | Regression passed 8/8 after versus 2/8 before across two QGIS environments. |
 | **[MPAS-Dev/MPAS-Model #1550](https://github.com/MPAS-Dev/MPAS-Model/pull/1550)** | 🟢 Open | Proposes skipping quicksort inner-loop work when sorting equal block-ID keys. | 163,842-cell mesh, 2 ranks: decomposition 1,665.46 ms to 56.69 ms. |
 | **[OpenRailAssociation/netzgrafik-editor-frontend #1613](https://github.com/OpenRailAssociation/netzgrafik-editor-frontend/pull/1613)** | 🟢 Open | feat(analytics): support independent OD search objectives | — |
-| **[ec-jrc/lisflood-code #240](https://github.com/ec-jrc/lisflood-code/pull/240)** | 🟢 Open | Proposes capping the upper soil-layer water deficit at zero before lower-layer allocation. | Six-month ETRS89: excess allocations fell 9,448→0 daily and 38,927→0 at 6-hourly. |
 | **[teksi/wastewater #1280](https://github.com/teksi/wastewater/pull/1280)** | 🟢 Open | Propose subtracting inlet bottom elevation from pump startup and shutoff elevations. | In a 2-hour isolated-pump SWMM run: peak 0 to 5 L/s; flooding 9.74 to 0 m³. |
 | **[teksi/wastewater #1278](https://github.com/teksi/wastewater/pull/1278)** | 🟢 Open | Propose aligning SUBAREAS state filtering with subcatchment export state handling. | Aletsch export: 0→6 current, 0→8 planned, 0→4 for selected elements. |
 | **[OpenRailAssociation/netzgrafik-editor-frontend #1607](https://github.com/OpenRailAssociation/netzgrafik-editor-frontend/pull/1607)** | 🟢 Open | Proposed storing section expansions in forward travel order and filtering actual departures. | 72 Lausanne/Genf journeys: 38 discontinuous paths became 0; 39,013 edges stayed unchanged. |
 | **[opendatazurich/ckanext-stadtzh_losdharvest #52](https://github.com/opendatazurich/ckanext-stadtzh_losdharvest/pull/52)** | 🟢 Open | Proposed parsing each RDF document separately before merging graphs. | CKAN 2.11 research: before fix 2 failed, 6 passed; after fix 8 passed. |
-| **[OpenRailAssociation/netzgrafik-editor-frontend #1609](https://github.com/OpenRailAssociation/netzgrafik-editor-frontend/pull/1609)** | 🟢 Open | Proposed caching each port lookup outside repeated transition searches | 230-port lookup benchmark: 214.5 ms to 5.9 ms (-97.2%) |
 | **[ecmwf/eccodes #737](https://github.com/ecmwf/eccodes/pull/737)** | 🟢 Open | Proposes an automatic index to narrow concept rule scans using known parameter keys. | Long-running workload, 1 thread: 165.82→81.91 s CPU for 241,152 messages. |
 | **[rack/rack #2549](https://github.com/rack/rack/pull/2549)** | 🟢 Open | Hash lookups now use the normalized request path, with a regression test added. Array mappings and index handling remain unchanged. | — |
 | **[interuss/dss #2200](https://github.com/interuss/dss/pull/2200)** | 🟢 Open | Proposes excluding existing coverage cells from update capacity checks. | — |
@@ -96,7 +97,6 @@ CoreFoundry records **original engineering work and verified upstream outcomes**
 | **[teslamotors/fleet-telemetry #590](https://github.com/teslamotors/fleet-telemetry/pull/590)** | 🟢 Open | Proposes rejecting missing or empty vehicle datum fields before MQTT publishing | Seven regression tests cover malformed fields; stated make and race/vet checks pass. |
 | **[nginx/nginx #1889](https://github.com/nginx/nginx/pull/1889)** | 🟢 Open | Rejected oversized upstream response headers through existing error handling. | Stress test RSS growth: 183,208 KiB → 44 KiB; 4,691 suite tests reported passing. |
 | **[OpenCPN/OpenCPN #5522](https://github.com/OpenCPN/OpenCPN/pull/5522)** | 🟢 Open | Proposes rejecting positions with GNSS methods No GNSS, Error, or Unavailable. | Regression tests verified on Linux, including with AddressSanitizer. |
-| **[ArduPilot/pymavlink #1329](https://github.com/ArduPilot/pymavlink/pull/1329)** | 🟢 Open | Proposed moving signing timestamp updates until after successful signature verification. | Regression tests passed; staging also passed 2,983 Mocha tests and existing JS/C integration tests. |
 | **[bloomberg/blazingmq #1806](https://github.com/bloomberg/blazingmq/pull/1806)** | 🟢 Open | Separated key-building storage from final canonical-string storage | Most targeted PR2-vs-PR1 comparisons improved in final staged validation |
 | **[bloomberg/blazingmq #1803](https://github.com/bloomberg/blazingmq/pull/1803)** | 🟢 Open | Removed temporary schema-key string construction | 120/120 controlled hot-path comparisons faster; median CPU ~61% lower in final validation |
 | **[opencv/opencv #30177](https://github.com/opencv/opencv/pull/30177)** | 🟢 Open | Added a macOS BGRA fast path with frame-lifetime handling. | Regression coverage added for repeated frame retrieval. |

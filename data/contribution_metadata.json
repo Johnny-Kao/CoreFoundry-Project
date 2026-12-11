@@ -887,6 +887,38 @@
       "source_urls": [
         "https://github.com/teksi/wastewater/pull/1288"
       ]
+    },
+    "OpenRailAssociation/netzgrafik-editor-frontend#1615": {
+      "what_it_is": "Trainrun symmetry-check filtering",
+      "what_changed": "Propose skipping symmetry scans for trainruns with shared or already filtered visibility.",
+      "evidence": "38% less default-filtering time across 2 existing network datasets; identical results; 672 native tests passed.",
+      "why_it_matters": "Reduces redundant symmetry computations during filtering.",
+      "source_urls": [
+        "https://github.com/OpenRailAssociation/netzgrafik-editor-frontend/pull/1615",
+        "https://github.com/OpenRailAssociation/netzgrafik-editor-frontend/pull/1615#issuecomment-7608284571",
+        "https://github.com/OpenRailAssociation/netzgrafik-editor-frontend/pull/1615#issuecomment-7616870560",
+        "https://github.com/OpenRailAssociation/netzgrafik-editor-frontend/pull/1615#discussion_r4877809176",
+        "https://github.com/OpenRailAssociation/netzgrafik-editor-frontend/pull/1615#discussion_r4882419269"
+      ]
+    },
+    "teksi/wastewater#1290": {
+      "what_it_is": "QGIS wastewater network topology refresh handling",
+      "what_changed": "Proposed reload of both network layers before rebuilding the network graph.",
+      "evidence": "Regression passed 8/8 after versus 2/8 before across two QGIS environments.",
+      "why_it_matters": "Previously initialized network-following tools retain consistent feature IDs.",
+      "source_urls": [
+        "https://github.com/teksi/wastewater/pull/1290"
+      ]
+    },
+    "OpenRailAssociation/netzgrafik-editor-frontend#1616": {
+      "what_it_is": "Missing transition repair for circular trainruns",
+      "what_changed": "Proposes consolidating repair logic in NodeService while preserving existing behavior.",
+      "evidence": "Full native suite: 671/671 passed; circular trainrun and loop regressions added.",
+      "why_it_matters": "Documents a scoped upstream engineering change.",
+      "source_urls": [
+        "https://github.com/OpenRailAssociation/netzgrafik-editor-frontend/pull/1616",
+        "https://github.com/OpenRailAssociation/netzgrafik-editor-frontend/pull/1616#issuecomment-7616904443"
+      ]
     }
   },
   "credited_integrations": [

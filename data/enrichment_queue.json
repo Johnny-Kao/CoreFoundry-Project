@@ -1,20 +1,10 @@
 {
-  "deferred": 1,
+  "deferred": 0,
   "events": [
     {
-      "key": "teksi/wastewater#1290",
+      "key": "OpenRailAssociation/netzgrafik-editor-frontend#1613",
       "phase": "initial",
-      "url": "https://github.com/teksi/wastewater/pull/1290"
-    },
-    {
-      "key": "OpenRailAssociation/netzgrafik-editor-frontend#1616",
-      "phase": "initial",
-      "url": "https://github.com/OpenRailAssociation/netzgrafik-editor-frontend/pull/1616"
-    },
-    {
-      "key": "OpenRailAssociation/netzgrafik-editor-frontend#1615",
-      "phase": "initial",
-      "url": "https://github.com/OpenRailAssociation/netzgrafik-editor-frontend/pull/1615"
+      "url": "https://github.com/OpenRailAssociation/netzgrafik-editor-frontend/pull/1613"
     }
   ],
   "schema_version": 1
