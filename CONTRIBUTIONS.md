@@ -6,7 +6,7 @@ PR totals below track the authored-PR ledger and existing separate integrations;
 
 **Merged:** 37 · **Integrated separately:** 3 · **Open:** 50 · **Draft:** 1 · **Closed:** 13
 
-> **Last synchronized:** 2026-12-11 15:25 UTC
+> **Last synchronized:** 2026-12-12 14:58 UTC
 
 ## Record and attribution
 
@@ -72,7 +72,7 @@ CoreFoundry records **original engineering work and verified upstream outcomes**
 | **[teksi/wastewater #1288](https://github.com/teksi/wastewater/pull/1288)** | 🟢 Open | Propose triggering reselection from the wastewater structure after node deletion | 11 extended regression scenarios passed |
 | **[teksi/wastewater #1290](https://github.com/teksi/wastewater/pull/1290)** | 🟢 Open | Proposed reload of both network layers before rebuilding the network graph. | Regression passed 8/8 after versus 2/8 before across two QGIS environments. |
 | **[MPAS-Dev/MPAS-Model #1550](https://github.com/MPAS-Dev/MPAS-Model/pull/1550)** | 🟢 Open | Proposes skipping quicksort inner-loop work when sorting equal block-ID keys. | 163,842-cell mesh, 2 ranks: decomposition 1,665.46 ms to 56.69 ms. |
-| **[OpenRailAssociation/netzgrafik-editor-frontend #1613](https://github.com/OpenRailAssociation/netzgrafik-editor-frontend/pull/1613)** | 🟢 Open | feat(analytics): support independent OD search objectives | — |
+| **[OpenRailAssociation/netzgrafik-editor-frontend #1613](https://github.com/OpenRailAssociation/netzgrafik-editor-frontend/pull/1613)** | 🟢 Open | Adds independent OD search objectives while proposing unchanged existing transfer and cost behavior | Proposed: 86 of 2,352 OD pairs are faster; 404 use fewer transfers |
 | **[teksi/wastewater #1280](https://github.com/teksi/wastewater/pull/1280)** | 🟢 Open | Propose subtracting inlet bottom elevation from pump startup and shutoff elevations. | In a 2-hour isolated-pump SWMM run: peak 0 to 5 L/s; flooding 9.74 to 0 m³. |
 | **[teksi/wastewater #1278](https://github.com/teksi/wastewater/pull/1278)** | 🟢 Open | Propose aligning SUBAREAS state filtering with subcatchment export state handling. | Aletsch export: 0→6 current, 0→8 planned, 0→4 for selected elements. |
 | **[OpenRailAssociation/netzgrafik-editor-frontend #1607](https://github.com/OpenRailAssociation/netzgrafik-editor-frontend/pull/1607)** | 🟢 Open | Proposed storing section expansions in forward travel order and filtering actual departures. | 72 Lausanne/Genf journeys: 38 discontinuous paths became 0; 39,013 edges stayed unchanged. |

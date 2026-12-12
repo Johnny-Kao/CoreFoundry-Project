@@ -919,6 +919,15 @@
         "https://github.com/OpenRailAssociation/netzgrafik-editor-frontend/pull/1616",
         "https://github.com/OpenRailAssociation/netzgrafik-editor-frontend/pull/1616#issuecomment-7616904443"
       ]
+    },
+    "OpenRailAssociation/netzgrafik-editor-frontend#1613": {
+      "what_it_is": "OD journey search with selectable travel-time, transfer, or cost objectives",
+      "what_changed": "Adds independent OD search objectives while proposing unchanged existing transfer and cost behavior",
+      "evidence": "Proposed: 86 of 2,352 OD pairs are faster; 404 use fewer transfers",
+      "why_it_matters": "Enables route searches optimized for travel time or transfer count",
+      "source_urls": [
+        "https://github.com/OpenRailAssociation/netzgrafik-editor-frontend/pull/1613"
+      ]
     }
   },
   "credited_integrations": [
