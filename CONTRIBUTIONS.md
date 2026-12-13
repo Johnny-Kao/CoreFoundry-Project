@@ -6,7 +6,7 @@ PR totals below track the authored-PR ledger and existing separate integrations;
 
 **Merged:** 37 · **Integrated separately:** 3 · **Open:** 50 · **Draft:** 1 · **Closed:** 13
 
-> **Last synchronized:** 2026-12-12 14:58 UTC
+> **Last synchronized:** 2026-12-13 13:37 UTC
 
 ## Record and attribution
 
@@ -62,6 +62,7 @@ CoreFoundry records **original engineering work and verified upstream outcomes**
 | **[scipy/scipy #26225](https://github.com/scipy/scipy/pull/26225)** | ✅ Merged | Initialized bracketing-solver iteration counts on early-return paths | Correct zero-iteration solver statistics |
 | **[bloomberg/bde #317](https://github.com/bloomberg/bde/pull/317)** | ✅ Integrated | Avoided repeated path-length scans in appendRaw and popLeaf. | 14–65% lower appendRaw latency; 38–73% lower popLeaf latency in microbenchmarks. |
 | **[bloomberg/bde #315](https://github.com/bloomberg/bde/pull/315)** | ✅ Integrated | Removed AIX-only semaphore policy macros while retaining other platform policies. | Linux/macOS policy and contention checks reported; separately integrated upstream. |
+| **[opencv/opencv #30177](https://github.com/opencv/opencv/pull/30177)** | 🟢 Open | Added a macOS BGRA fast path with frame-lifetime handling. | Regression coverage added for repeated frame retrieval. |
 | **[OpenRailAssociation/netzgrafik-editor-frontend #1609](https://github.com/OpenRailAssociation/netzgrafik-editor-frontend/pull/1609)** | 🟢 Open | Proposed caching each port lookup outside repeated transition searches | 230-port lookup benchmark: 214.5 ms to 5.9 ms (-97.2%) |
 | **[OpenRailAssociation/netzgrafik-editor-frontend #1616](https://github.com/OpenRailAssociation/netzgrafik-editor-frontend/pull/1616)** | 🟢 Open | Proposes consolidating repair logic in NodeService while preserving existing behavior. | Full native suite: 671/671 passed; circular trainrun and loop regressions added. |
 | **[OpenRailAssociation/netzgrafik-editor-frontend #1615](https://github.com/OpenRailAssociation/netzgrafik-editor-frontend/pull/1615)** | 🟢 Open | Propose skipping symmetry scans for trainruns with shared or already filtered visibility. | 38% less default-filtering time across 2 existing network datasets; identical results; 672 native tests passed. |
@@ -99,7 +100,6 @@ CoreFoundry records **original engineering work and verified upstream outcomes**
 | **[OpenCPN/OpenCPN #5522](https://github.com/OpenCPN/OpenCPN/pull/5522)** | 🟢 Open | Proposes rejecting positions with GNSS methods No GNSS, Error, or Unavailable. | Regression tests verified on Linux, including with AddressSanitizer. |
 | **[bloomberg/blazingmq #1806](https://github.com/bloomberg/blazingmq/pull/1806)** | 🟢 Open | Separated key-building storage from final canonical-string storage | Most targeted PR2-vs-PR1 comparisons improved in final staged validation |
 | **[bloomberg/blazingmq #1803](https://github.com/bloomberg/blazingmq/pull/1803)** | 🟢 Open | Removed temporary schema-key string construction | 120/120 controlled hot-path comparisons faster; median CPU ~61% lower in final validation |
-| **[opencv/opencv #30177](https://github.com/opencv/opencv/pull/30177)** | 🟢 Open | Added a macOS BGRA fast path with frame-lifetime handling. | Regression coverage added for repeated frame retrieval. |
 | **[dateutil/dateutil #1590](https://github.com/dateutil/dateutil/pull/1590)** | 🟢 Open | Used binary search for deep queries over already-ordered completed recurrence caches | ~4,500–5,700× faster on tested deep 200k-cache queries |
 | **[apple/container #2292](https://github.com/apple/container/pull/2292)** | 🟢 Open | Prevented container stop from silently succeeding against an orphaned live runtime | End-to-end orphaned-runtime behavior validated on macOS |
 | **[numpy/numpy #32787](https://github.com/numpy/numpy/pull/32787)** | 🟢 Open | Preserved BitGenerator state when reinitialization fails | Correctness / state-integrity fix |
