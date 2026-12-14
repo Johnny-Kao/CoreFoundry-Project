@@ -4,9 +4,9 @@ A live public record of upstream open-source work tracked by CoreFoundry.
 
 PR totals below track the authored-PR ledger and existing separate integrations; external governance co-authorship and review credit are listed separately.
 
-**Merged:** 37 · **Integrated separately:** 3 · **Open:** 50 · **Draft:** 1 · **Closed:** 13
+**Merged:** 38 · **Integrated separately:** 3 · **Open:** 51 · **Draft:** 1 · **Closed:** 13
 
-> **Last synchronized:** 2026-12-13 13:37 UTC
+> **Last synchronized:** 2026-12-14 14:31 UTC
 
 ## Record and attribution
 
@@ -23,6 +23,7 @@ CoreFoundry records **original engineering work and verified upstream outcomes**
 
 | Project / PR | Status | Engineering contribution | Evidence / impact |
 |---|---|---|---|
+| **[postgis/postgis #1201](https://github.com/postgis/postgis/pull/1201)** | ✅ Merged | Prevent NaN Z from affecting independent XY coordinates in affine transformations | — |
 | **[ec-jrc/lisflood-code #240](https://github.com/ec-jrc/lisflood-code/pull/240)** | ✅ Merged | Proposes capping the upper soil-layer water deficit at zero before lower-layer allocation. | Six-month ETRS89: excess allocations fell 9,448→0 daily and 38,927→0 at 6-hourly. |
 | **[ArduPilot/pymavlink #1329](https://github.com/ArduPilot/pymavlink/pull/1329)** | ✅ Merged | Proposed moving signing timestamp updates until after successful signature verification. | Regression tests passed; staging also passed 2,983 Mocha tests and existing JS/C integration tests. |
 | **[pmodels/mpich #8233](https://github.com/pmodels/mpich/pull/8233)** | ✅ Merged | Proposes tracking actual buffered bytes and clamping strided-read counts to file size. | In a 10-int strided read past a 4-int file, the proposed count changes from 10 to 4. |
@@ -62,7 +63,9 @@ CoreFoundry records **original engineering work and verified upstream outcomes**
 | **[scipy/scipy #26225](https://github.com/scipy/scipy/pull/26225)** | ✅ Merged | Initialized bracketing-solver iteration counts on early-return paths | Correct zero-iteration solver statistics |
 | **[bloomberg/bde #317](https://github.com/bloomberg/bde/pull/317)** | ✅ Integrated | Avoided repeated path-length scans in appendRaw and popLeaf. | 14–65% lower appendRaw latency; 38–73% lower popLeaf latency in microbenchmarks. |
 | **[bloomberg/bde #315](https://github.com/bloomberg/bde/pull/315)** | ✅ Integrated | Removed AIX-only semaphore policy macros while retaining other platform policies. | Linux/macOS policy and contention checks reported; separately integrated upstream. |
+| **[dateutil/dateutil #1590](https://github.com/dateutil/dateutil/pull/1590)** | 🟢 Open | Used binary search for deep queries over already-ordered completed recurrence caches | ~4,500–5,700× faster on tested deep 200k-cache queries |
 | **[opencv/opencv #30177](https://github.com/opencv/opencv/pull/30177)** | 🟢 Open | Added a macOS BGRA fast path with frame-lifetime handling. | Regression coverage added for repeated frame retrieval. |
+| **[NeoGeographyToolkit/StereoPipeline #523](https://github.com/NeoGeographyToolkit/StereoPipeline/pull/523)** | 🟢 Open | Adjust the tile halo to cover point2dem's actual search radius. | Shifted output window: elevation 124.77→132.54 m before; consistent after. |
 | **[OpenRailAssociation/netzgrafik-editor-frontend #1609](https://github.com/OpenRailAssociation/netzgrafik-editor-frontend/pull/1609)** | 🟢 Open | Proposed caching each port lookup outside repeated transition searches | 230-port lookup benchmark: 214.5 ms to 5.9 ms (-97.2%) |
 | **[OpenRailAssociation/netzgrafik-editor-frontend #1616](https://github.com/OpenRailAssociation/netzgrafik-editor-frontend/pull/1616)** | 🟢 Open | Proposes consolidating repair logic in NodeService while preserving existing behavior. | Full native suite: 671/671 passed; circular trainrun and loop regressions added. |
 | **[OpenRailAssociation/netzgrafik-editor-frontend #1615](https://github.com/OpenRailAssociation/netzgrafik-editor-frontend/pull/1615)** | 🟢 Open | Propose skipping symmetry scans for trainruns with shared or already filtered visibility. | 38% less default-filtering time across 2 existing network datasets; identical results; 672 native tests passed. |
@@ -100,7 +103,6 @@ CoreFoundry records **original engineering work and verified upstream outcomes**
 | **[OpenCPN/OpenCPN #5522](https://github.com/OpenCPN/OpenCPN/pull/5522)** | 🟢 Open | Proposes rejecting positions with GNSS methods No GNSS, Error, or Unavailable. | Regression tests verified on Linux, including with AddressSanitizer. |
 | **[bloomberg/blazingmq #1806](https://github.com/bloomberg/blazingmq/pull/1806)** | 🟢 Open | Separated key-building storage from final canonical-string storage | Most targeted PR2-vs-PR1 comparisons improved in final staged validation |
 | **[bloomberg/blazingmq #1803](https://github.com/bloomberg/blazingmq/pull/1803)** | 🟢 Open | Removed temporary schema-key string construction | 120/120 controlled hot-path comparisons faster; median CPU ~61% lower in final validation |
-| **[dateutil/dateutil #1590](https://github.com/dateutil/dateutil/pull/1590)** | 🟢 Open | Used binary search for deep queries over already-ordered completed recurrence caches | ~4,500–5,700× faster on tested deep 200k-cache queries |
 | **[apple/container #2292](https://github.com/apple/container/pull/2292)** | 🟢 Open | Prevented container stop from silently succeeding against an orphaned live runtime | End-to-end orphaned-runtime behavior validated on macOS |
 | **[numpy/numpy #32787](https://github.com/numpy/numpy/pull/32787)** | 🟢 Open | Preserved BitGenerator state when reinitialization fails | Correctness / state-integrity fix |
 | **[numpy/numpy #32895](https://github.com/numpy/numpy/pull/32895)** | 🟢 Open | Added locality-aware batched searchsorted selection with adversarial-case checks. | Large-query and dtype edge-case tests added; PR benchmarks require scoped interpretation. |

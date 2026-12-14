@@ -928,6 +928,15 @@
       "source_urls": [
         "https://github.com/OpenRailAssociation/netzgrafik-editor-frontend/pull/1613"
       ]
+    },
+    "NeoGeographyToolkit/StereoPipeline#523": {
+      "what_it_is": "Point2dem DEM elevation consistency at tile boundaries",
+      "what_changed": "Adjust the tile halo to cover point2dem's actual search radius.",
+      "evidence": "Shifted output window: elevation 124.77→132.54 m before; consistent after.",
+      "why_it_matters": "Keeps DEM elevations stable when tile boundaries shift.",
+      "source_urls": [
+        "https://github.com/NeoGeographyToolkit/StereoPipeline/pull/523"
+      ]
     }
   },
   "credited_integrations": [

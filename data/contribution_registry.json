@@ -167,7 +167,7 @@
         "created_at": "2026-12-03T00:15:13Z",
         "draft": true,
         "html_url": "https://github.com/ESCOMP/CTSM/pull/4383",
-        "merge_commit_sha": "0125a2dec4f45c776458c69680c71174575fd081",
+        "merge_commit_sha": "741b1cb3389f47730cf78529922acf6a5c06796e",
         "merged_at": null,
         "number": 4383,
         "state": "open",
@@ -299,6 +299,31 @@
       },
       "repo": "MPAS-Dev/MPAS-Model"
     },
+    "NeoGeographyToolkit/StereoPipeline#523": {
+      "enrichment": {
+        "initial": "curated"
+      },
+      "pr": {
+        "base": {
+          "repo": {
+            "owner": {
+              "login": "NeoGeographyToolkit"
+            }
+          }
+        },
+        "closed_at": null,
+        "created_at": "2026-12-13T22:40:22Z",
+        "draft": false,
+        "html_url": "https://github.com/NeoGeographyToolkit/StereoPipeline/pull/523",
+        "merge_commit_sha": "e991a5c7044271073cdf163dfd10cc789823379f",
+        "merged_at": null,
+        "number": 523,
+        "state": "open",
+        "title": "point2dem: Fix inconsistent DEM values near tile boundaries",
+        "updated_at": "2026-12-13T22:46:41Z"
+      },
+      "repo": "NeoGeographyToolkit/StereoPipeline"
+    },
     "OpenCPN/OpenCPN#5522": {
       "enrichment": {
         "initial": "curated"
@@ -315,7 +340,7 @@
         "created_at": "2026-11-07T11:56:58Z",
         "draft": false,
         "html_url": "https://github.com/OpenCPN/OpenCPN/pull/5522",
-        "merge_commit_sha": "e2f7acd952acb216397587e199f31b061c2dfc13",
+        "merge_commit_sha": "93c2cbf67549b93edaab7efd36c6a40afead9162",
         "merged_at": null,
         "number": 5522,
         "state": "open",
@@ -390,7 +415,7 @@
         "created_at": "2026-12-09T04:45:26Z",
         "draft": false,
         "html_url": "https://github.com/OpenRailAssociation/netzgrafik-editor-frontend/pull/1607",
-        "merge_commit_sha": "2f3d48d9b3a451d3b61bbedd47ff269506e2b4b6",
+        "merge_commit_sha": "1bf923966bb52b21e7992c10ef6895c62117e718",
         "merged_at": null,
         "number": 1607,
         "state": "open",
@@ -415,7 +440,7 @@
         "created_at": "2026-12-09T11:27:34Z",
         "draft": false,
         "html_url": "https://github.com/OpenRailAssociation/netzgrafik-editor-frontend/pull/1609",
-        "merge_commit_sha": "e226052fa7b39291d3558609bf3fc72bc08759f4",
+        "merge_commit_sha": "a9485bab74ac23a015ae59fff0e29afd39d6f29e",
         "merged_at": null,
         "number": 1609,
         "state": "open",
@@ -440,7 +465,7 @@
         "created_at": "2026-12-09T19:41:18Z",
         "draft": false,
         "html_url": "https://github.com/OpenRailAssociation/netzgrafik-editor-frontend/pull/1613",
-        "merge_commit_sha": "a946baa6445701c8f4334ef0b5d986c83ace8590",
+        "merge_commit_sha": "da65ce97196491d7963d02aea1aa9bd2e2c2916b",
         "merged_at": null,
         "number": 1613,
         "state": "open",
@@ -465,7 +490,7 @@
         "created_at": "2026-12-10T00:00:37Z",
         "draft": false,
         "html_url": "https://github.com/OpenRailAssociation/netzgrafik-editor-frontend/pull/1615",
-        "merge_commit_sha": "8e13ae3239729fc69fa0f94ba40423cf3616d8f3",
+        "merge_commit_sha": "de51e20e14443433f1925f9b6e752a50aef9eb35",
         "merged_at": null,
         "number": 1615,
         "state": "open",
@@ -490,7 +515,7 @@
         "created_at": "2026-12-10T02:44:03Z",
         "draft": false,
         "html_url": "https://github.com/OpenRailAssociation/netzgrafik-editor-frontend/pull/1616",
-        "merge_commit_sha": "184a34ea59a8c5edc081de85dee1d5f784b24916",
+        "merge_commit_sha": "20bd5abc72afcbf5600162f9b81b41b3ca603d0a",
         "merged_at": null,
         "number": 1616,
         "state": "open",
@@ -565,7 +590,7 @@
         "created_at": "2026-12-03T07:10:22Z",
         "draft": false,
         "html_url": "https://github.com/SchweizerischeBundesbahnen/netzgrafik-editor-converter/pull/250",
-        "merge_commit_sha": "5a8880480050d204c4cd142b582c22a2cee96492",
+        "merge_commit_sha": "6b67285cf6cf602defc0f58fed930d000a5cd922",
         "merged_at": null,
         "number": 250,
         "state": "open",
@@ -942,12 +967,12 @@
         "created_at": "2026-10-01T22:37:44Z",
         "draft": false,
         "html_url": "https://github.com/dateutil/dateutil/pull/1590",
-        "merge_commit_sha": "a5642aa4b99adf7cefa05beee4c8334243ba5370",
+        "merge_commit_sha": "27db041fff7d052b539ccf1951919a82240c3e50",
         "merged_at": null,
         "number": 1590,
         "state": "open",
         "title": "Optimize completed rrule cache queries",
-        "updated_at": "2026-10-24T15:52:47Z"
+        "updated_at": "2026-12-14T06:37:00Z"
       },
       "repo": "dateutil/dateutil"
     },
@@ -992,7 +1017,7 @@
         "created_at": "2026-11-28T12:54:47Z",
         "draft": false,
         "html_url": "https://github.com/ecmwf/eccodes/pull/737",
-        "merge_commit_sha": "c809ce591a17aca3b4646549aab8175f320b2c89",
+        "merge_commit_sha": "6dcb3e5c83d779b36c517ee45c49dbea04653594",
         "merged_at": null,
         "number": 737,
         "state": "open",
@@ -1090,7 +1115,7 @@
         "created_at": "2026-11-25T16:39:06Z",
         "draft": false,
         "html_url": "https://github.com/geodynamics/aspect/pull/7485",
-        "merge_commit_sha": "eaf6d554de44f508321fd1cadcaa3fd795faa305",
+        "merge_commit_sha": "3f0882d0d402ecf732e54f9e900fe62d31118573",
         "merged_at": null,
         "number": 7485,
         "state": "open",
@@ -1140,7 +1165,7 @@
         "created_at": "2026-12-06T09:42:39Z",
         "draft": false,
         "html_url": "https://github.com/interuss/dss/pull/2200",
-        "merge_commit_sha": "8de91547af58435fc53b02e8984489f2dd3a0aee",
+        "merge_commit_sha": "0882b3fd7e687a77ed05afca133542b5715db197",
         "merged_at": null,
         "number": 2200,
         "state": "open",
@@ -1319,7 +1344,7 @@
         "created_at": "2026-11-23T15:17:52Z",
         "draft": false,
         "html_url": "https://github.com/netbox-community/netbox-operator/pull/675",
-        "merge_commit_sha": "11bc72edbb4d82835c27d24db5a4090ae24167ee",
+        "merge_commit_sha": "cbef33bbb2750b32b6a559c3504faf9220b43f24",
         "merged_at": null,
         "number": 675,
         "state": "open",
@@ -1344,7 +1369,7 @@
         "created_at": "2026-10-22T02:34:41Z",
         "draft": false,
         "html_url": "https://github.com/nginx/nginx/pull/1889",
-        "merge_commit_sha": "dd3fbaf6fff6ffc536deb622374f31f07cef3234",
+        "merge_commit_sha": "f94b9ea0705dd321dbc979e24ba98848ac2f12b8",
         "merged_at": null,
         "number": 1889,
         "state": "open",
@@ -1369,7 +1394,7 @@
         "created_at": "2026-09-25T06:41:05Z",
         "draft": false,
         "html_url": "https://github.com/numpy/numpy/pull/32787",
-        "merge_commit_sha": "168103a1d7401507f6332dbdc701c3d793e8295a",
+        "merge_commit_sha": "31e03abad234e56cae82181e54384d0cefa502ee",
         "merged_at": null,
         "number": 32787,
         "state": "open",
@@ -1469,12 +1494,12 @@
         "created_at": "2026-10-07T16:29:38Z",
         "draft": false,
         "html_url": "https://github.com/opencv/opencv/pull/30177",
-        "merge_commit_sha": "dc55fb9c8b20c9c36aaf2f56531cf6ef3009e9ff",
+        "merge_commit_sha": "a0bfe2e33f34a02d882a4bd46b73114ebbdfe088",
         "merged_at": null,
         "number": 30177,
         "state": "open",
         "title": "videoio: add zero-copy BGRA retrieval for AVFoundation 🤖🤖🤖",
-        "updated_at": "2026-12-13T12:37:04Z"
+        "updated_at": "2026-12-14T03:38:56Z"
       },
       "repo": "opencv/opencv"
     },
@@ -1603,6 +1628,29 @@
         "updated_at": "2026-12-10T22:20:41Z"
       },
       "repo": "pmodels/mpich"
+    },
+    "postgis/postgis#1201": {
+      "enrichment": {},
+      "pr": {
+        "base": {
+          "repo": {
+            "owner": {
+              "login": "postgis"
+            }
+          }
+        },
+        "closed_at": "2026-12-14T09:09:38Z",
+        "created_at": "2026-12-14T00:10:23Z",
+        "draft": false,
+        "html_url": "https://github.com/postgis/postgis/pull/1201",
+        "merge_commit_sha": "3f92ee186d51aff16ad17bb459d3b11a9fb992b9",
+        "merged_at": "2026-12-14T09:09:38Z",
+        "number": 1201,
+        "state": "closed",
+        "title": "Prevent NaN Z from affecting independent XY coordinates in affine transformations",
+        "updated_at": "2026-12-14T12:04:51Z"
+      },
+      "repo": "postgis/postgis"
     },
     "pypa/packaging#1429": {
       "enrichment": {
@@ -1922,7 +1970,7 @@
         "created_at": "2026-11-28T06:29:44Z",
         "draft": false,
         "html_url": "https://github.com/rdkit/rdkit/pull/9932",
-        "merge_commit_sha": "42724464b14c9008a5ca90b5c2e9038d0d1d25cb",
+        "merge_commit_sha": "a474af4862e1e8283f347f61ffbc1f9dde8a5656",
         "merged_at": null,
         "number": 9932,
         "state": "open",
@@ -1947,7 +1995,7 @@
         "created_at": "2026-11-13T17:01:06Z",
         "draft": false,
         "html_url": "https://github.com/root-project/root/pull/24147",
-        "merge_commit_sha": "e418bd2b0875430f5661b793544e4b444f434118",
+        "merge_commit_sha": "e39ab59bb191b2d9ee206468799a994382ded9df",
         "merged_at": null,
         "number": 24147,
         "state": "open",
@@ -2047,7 +2095,7 @@
         "created_at": "2026-09-21T17:16:56Z",
         "draft": false,
         "html_url": "https://github.com/scipy/scipy/pull/26226",
-        "merge_commit_sha": "c6a6707d93a0742aa9a4f432a5278d90e8540537",
+        "merge_commit_sha": "0b7e8e37199067222a01d882df073730eb8bca18",
         "merged_at": null,
         "number": 26226,
         "state": "open",
