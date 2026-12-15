@@ -6,7 +6,7 @@ PR totals below track the authored-PR ledger and existing separate integrations;
 
 **Merged:** 43 · **Integrated separately:** 3 · **Open:** 52 · **Draft:** 1 · **Closed:** 14
 
-> **Last synchronized:** 2026-12-15 15:58 UTC
+> **Last synchronized:** 2026-12-15 19:41 UTC
 
 ## Record and attribution
 
@@ -68,6 +68,7 @@ CoreFoundry records **original engineering work and verified upstream outcomes**
 | **[scipy/scipy #26225](https://github.com/scipy/scipy/pull/26225)** | ✅ Merged | Initialized bracketing-solver iteration counts on early-return paths | Correct zero-iteration solver statistics |
 | **[bloomberg/bde #317](https://github.com/bloomberg/bde/pull/317)** | ✅ Integrated | Avoided repeated path-length scans in appendRaw and popLeaf. | 14–65% lower appendRaw latency; 38–73% lower popLeaf latency in microbenchmarks. |
 | **[bloomberg/bde #315](https://github.com/bloomberg/bde/pull/315)** | ✅ Integrated | Removed AIX-only semaphore policy macros while retaining other platform policies. | Linux/macOS policy and contention checks reported; separately integrated upstream. |
+| **[aws/aws-lc #3700](https://github.com/aws/aws-lc/pull/3700)** | 🟢 Open | Used lock-free atomics for common fork-generation checks, preserving fallback behavior. | 14.5% lower RAND_bytes(32) time; 94.9% lower fork-check time in 4-thread tests. |
 | **[vulnerability-lookup/vulnerability-lookup #882](https://github.com/vulnerability-lookup/vulnerability-lookup/pull/882)** | 🟢 Open | Proposes applying disclosure restrictions after Markdown rendering with the existing HTML sanitizer. | 3,439 staging regression tests passed. |
 | **[opencv/opencv #30177](https://github.com/opencv/opencv/pull/30177)** | 🟢 Open | Added a macOS BGRA fast path with frame-lifetime handling. | Regression coverage added for repeated frame retrieval. |
 | **[opencv/opencv_extra #1519](https://github.com/opencv/opencv_extra/pull/1519)** | 🟢 Open | Adds a 180-degree H.264 sample with in-place rotation metadata. | Verified on Intel and ARM64 using 640x480,30fps,90-frame H.264 sample. |
@@ -96,7 +97,6 @@ CoreFoundry records **original engineering work and verified upstream outcomes**
 | **[quickfix-j/quickfixj #1399](https://github.com/quickfix-j/quickfixj/pull/1399)** | 🟢 Open | Proposed adjusting synchronization so queued messages drain during shutdown without changing shutdown order. | Java 21 SingleThreadedEventHandlingStrategyTest: 12 passed; changed lines and branches fully covered. |
 | **[quickfix-j/quickfixj #1396](https://github.com/quickfix-j/quickfixj/pull/1396)** | 🟢 Open | Proposes copying repeating-group count fields independently when cloning messages. | Regression test verifies original and cloned messages keep independent group counts. |
 | **[SchweizerischeBundesbahnen/netzgrafik-editor-converter #250](https://github.com/SchweizerischeBundesbahnen/netzgrafik-editor-converter/pull/250)** | 🟢 Open | Proposes preserving no-halt and weekday semantics while replacing stale GTFS output on re-export. | Regression tests pass; full Maven build passes all 296 tests. |
-| **[aws/aws-lc #3700](https://github.com/aws/aws-lc/pull/3700)** | 🟢 Open | Used lock-free atomics for common fork-generation checks, preserving fallback behavior. | 14.5% lower RAND_bytes(32) time; 94.9% lower fork-check time in 4-thread tests. |
 | **[rdkit/rdkit #9932](https://github.com/rdkit/rdkit/pull/9932)** | 🟢 Open | Propose replacing five aromaticity-dependent patterns with atomic numbers. | NCI first_5K native C++: 2,274→0 scores/28,299 tautomers; 3→0 canonical/4,991 molecules. |
 | **[archesproject/arches #13161](https://github.com/archesproject/arches/pull/13161)** | 🟢 Open | Deduplicate each graph/block pair during JSON-LD ZIP imports | Two resources in one block dropped from four to two processing operations. |
 | **[geodynamics/aspect #7485](https://github.com/geodynamics/aspect/pull/7485)** | 🟢 Open | Proposes correcting bound/free water summation and updating regression test reference outputs. | Existing #6486 test: water 0.0166890→0.0166221; porosity 0.0248263→0.0247276. |

@@ -770,7 +770,7 @@
         "number": 3700,
         "state": "open",
         "title": "crypto: Avoid read locks on the Linux fork-generation fast path",
-        "updated_at": "2026-12-01T16:53:44Z"
+        "updated_at": "2026-12-15T19:23:52Z"
       },
       "repo": "aws/aws-lc"
     },
@@ -2043,7 +2043,7 @@
         "created_at": "2026-11-28T06:29:44Z",
         "draft": false,
         "html_url": "https://github.com/rdkit/rdkit/pull/9932",
-        "merge_commit_sha": "a474af4862e1e8283f347f61ffbc1f9dde8a5656",
+        "merge_commit_sha": "d5629f8170de7f7d021019e782f47457171510ad",
         "merged_at": null,
         "number": 9932,
         "state": "open",
