@@ -224,8 +224,8 @@
     },
     "numpy/numpy#32787": {
       "what_it_is": "Foundational numerical-computing and random-number infrastructure",
-      "what_changed": "Preserved BitGenerator state when reinitialization fails",
-      "evidence": "Correctness / state-integrity fix",
+      "what_changed": "Preserved valid BitGenerator state on failed reinitialization and added a defensive invalidation fallback.",
+      "evidence": "Merged 2026-12-15 UTC; regression coverage for five generators and invalid Philox counter/key; no generation hot-path checks.",
       "why_it_matters": "Failed initialization should not leave foundational random-number state partially mutated"
     },
     "opencv/opencv#30177": {
