@@ -311,16 +311,16 @@
             }
           }
         },
-        "closed_at": null,
+        "closed_at": "2026-12-14T16:41:06Z",
         "created_at": "2026-12-13T22:40:22Z",
         "draft": false,
         "html_url": "https://github.com/NeoGeographyToolkit/StereoPipeline/pull/523",
-        "merge_commit_sha": "e991a5c7044271073cdf163dfd10cc789823379f",
-        "merged_at": null,
+        "merge_commit_sha": "e9e731aedcfc5f04827b3fc64e785d2273e300ca",
+        "merged_at": "2026-12-14T16:41:06Z",
         "number": 523,
-        "state": "open",
+        "state": "closed",
         "title": "point2dem: Fix inconsistent DEM values near tile boundaries",
-        "updated_at": "2026-12-13T22:46:41Z"
+        "updated_at": "2026-12-14T17:32:08Z"
       },
       "repo": "NeoGeographyToolkit/StereoPipeline"
     },
@@ -470,7 +470,7 @@
         "number": 1613,
         "state": "open",
         "title": "feat(analytics): support independent OD search objectives",
-        "updated_at": "2026-12-09T19:43:53Z"
+        "updated_at": "2026-12-15T12:11:18Z"
       },
       "repo": "OpenRailAssociation/netzgrafik-editor-frontend"
     },
@@ -690,7 +690,7 @@
         "created_at": "2026-09-21T12:52:36Z",
         "draft": false,
         "html_url": "https://github.com/apple/container/pull/2292",
-        "merge_commit_sha": "8e9ee7d31976adc0684dd4f6c176a245ba258f88",
+        "merge_commit_sha": "be3ab01323cafd7eed6a18214ccb2324ce956196",
         "merged_at": null,
         "number": 2292,
         "state": "open",
@@ -740,7 +740,7 @@
         "created_at": "2026-11-29T18:23:13Z",
         "draft": false,
         "html_url": "https://github.com/archesproject/arches/pull/13161",
-        "merge_commit_sha": "fcdf5c825ecaa62420ccbbfb3477d22360bc3e04",
+        "merge_commit_sha": "2ab329a42e341fe9ce2556fdb23527faddea3bdf",
         "merged_at": null,
         "number": 13161,
         "state": "open",
@@ -765,7 +765,7 @@
         "created_at": "2026-10-27T01:29:36Z",
         "draft": false,
         "html_url": "https://github.com/aws/aws-lc/pull/3700",
-        "merge_commit_sha": "1b76f22c9ecad3ef454275491e8a42ec0318e73d",
+        "merge_commit_sha": "858481bd0872350edece9b8ce8cda60b8b65e939",
         "merged_at": null,
         "number": 3700,
         "state": "open",
@@ -842,7 +842,7 @@
         "created_at": "2026-10-08T19:48:23Z",
         "draft": false,
         "html_url": "https://github.com/bloomberg/bde/pull/319",
-        "merge_commit_sha": "9f1cb68ab29b517e230da49e3f212fdcfe2b4286",
+        "merge_commit_sha": "c2215cd5f67f1edfd3de58ed1ec577a5183c210b",
         "merged_at": null,
         "number": 319,
         "state": "open",
@@ -1017,7 +1017,7 @@
         "created_at": "2026-11-28T12:54:47Z",
         "draft": false,
         "html_url": "https://github.com/ecmwf/eccodes/pull/737",
-        "merge_commit_sha": "6dcb3e5c83d779b36c517ee45c49dbea04653594",
+        "merge_commit_sha": "c992fcb9b74445d1d753c8091f99424107370e35",
         "merged_at": null,
         "number": 737,
         "state": "open",
@@ -1115,7 +1115,7 @@
         "created_at": "2026-11-25T16:39:06Z",
         "draft": false,
         "html_url": "https://github.com/geodynamics/aspect/pull/7485",
-        "merge_commit_sha": "3f0882d0d402ecf732e54f9e900fe62d31118573",
+        "merge_commit_sha": "a77d7b19ed5710eefa39c0032386f2326ddc7401",
         "merged_at": null,
         "number": 7485,
         "state": "open",
@@ -1123,6 +1123,31 @@
         "updated_at": "2026-11-26T12:42:25Z"
       },
       "repo": "geodynamics/aspect"
+    },
+    "gisktzh/gb3-web_ui#939": {
+      "enrichment": {
+        "initial": "curated"
+      },
+      "pr": {
+        "base": {
+          "repo": {
+            "owner": {
+              "login": "gisktzh"
+            }
+          }
+        },
+        "closed_at": null,
+        "created_at": "2026-12-14T20:09:04Z",
+        "draft": false,
+        "html_url": "https://github.com/gisktzh/gb3-web_ui/pull/939",
+        "merge_commit_sha": "b412dad523a3e6f4cbf2f30157851ad090a7b1e1",
+        "merged_at": null,
+        "number": 939,
+        "state": "open",
+        "title": "GHUB-42: Improve map initialization and runtime performance",
+        "updated_at": "2026-12-14T20:17:17Z"
+      },
+      "repo": "gisktzh/gb3-web_ui"
     },
     "interuss/dss#1914": {
       "enrichment": {
@@ -1165,12 +1190,12 @@
         "created_at": "2026-12-06T09:42:39Z",
         "draft": false,
         "html_url": "https://github.com/interuss/dss/pull/2200",
-        "merge_commit_sha": "0882b3fd7e687a77ed05afca133542b5715db197",
+        "merge_commit_sha": "6a433a06b18cde6cda4e874a6360b70e9b27574f",
         "merged_at": null,
         "number": 2200,
         "state": "open",
         "title": "[rid] Avoid counting existing subscriptions as new capacity on update",
-        "updated_at": "2026-12-07T13:55:59Z"
+        "updated_at": "2026-12-15T09:27:52Z"
       },
       "repo": "interuss/dss"
     },
@@ -1369,7 +1394,7 @@
         "created_at": "2026-10-22T02:34:41Z",
         "draft": false,
         "html_url": "https://github.com/nginx/nginx/pull/1889",
-        "merge_commit_sha": "f94b9ea0705dd321dbc979e24ba98848ac2f12b8",
+        "merge_commit_sha": "9d545fb4ff991376dfbc8d3930fa4fc82eb5520c",
         "merged_at": null,
         "number": 1889,
         "state": "open",
@@ -1390,16 +1415,16 @@
             }
           }
         },
-        "closed_at": null,
+        "closed_at": "2026-12-15T15:02:50Z",
         "created_at": "2026-09-25T06:41:05Z",
         "draft": false,
         "html_url": "https://github.com/numpy/numpy/pull/32787",
-        "merge_commit_sha": "31e03abad234e56cae82181e54384d0cefa502ee",
-        "merged_at": null,
+        "merge_commit_sha": "dbb35494318717edc8c19b57b551d8ca95614255",
+        "merged_at": "2026-12-15T15:02:49Z",
         "number": 32787,
-        "state": "open",
+        "state": "closed",
         "title": "BUG: preserve BitGenerator state after failed reinitialization",
-        "updated_at": "2026-10-19T16:54:40Z"
+        "updated_at": "2026-12-15T15:51:53Z"
       },
       "repo": "numpy/numpy"
     },
@@ -1494,14 +1519,62 @@
         "created_at": "2026-10-07T16:29:38Z",
         "draft": false,
         "html_url": "https://github.com/opencv/opencv/pull/30177",
-        "merge_commit_sha": "a0bfe2e33f34a02d882a4bd46b73114ebbdfe088",
+        "merge_commit_sha": "a488d89b18627e540d93fb8b7b7c226f60a4aacb",
         "merged_at": null,
         "number": 30177,
         "state": "open",
         "title": "videoio: add zero-copy BGRA retrieval for AVFoundation 🤖🤖🤖",
-        "updated_at": "2026-12-14T03:38:56Z"
+        "updated_at": "2026-12-15T15:00:19Z"
       },
       "repo": "opencv/opencv"
+    },
+    "opencv/opencv_extra#1517": {
+      "enrichment": {},
+      "pr": {
+        "base": {
+          "repo": {
+            "owner": {
+              "login": "opencv"
+            }
+          }
+        },
+        "closed_at": "2026-12-15T15:00:08Z",
+        "created_at": "2026-12-15T05:52:08Z",
+        "draft": false,
+        "html_url": "https://github.com/opencv/opencv_extra/pull/1517",
+        "merge_commit_sha": "b52967b9b4a0e587b244d5eea32722c3ccae6cb1",
+        "merged_at": null,
+        "number": 1517,
+        "state": "closed",
+        "title": "videoio: add 180-degree rotation metadata sample",
+        "updated_at": "2026-12-15T15:00:08Z"
+      },
+      "repo": "opencv/opencv_extra"
+    },
+    "opencv/opencv_extra#1519": {
+      "enrichment": {
+        "initial": "curated"
+      },
+      "pr": {
+        "base": {
+          "repo": {
+            "owner": {
+              "login": "opencv"
+            }
+          }
+        },
+        "closed_at": null,
+        "created_at": "2026-12-15T14:59:51Z",
+        "draft": false,
+        "html_url": "https://github.com/opencv/opencv_extra/pull/1519",
+        "merge_commit_sha": "509718488eddee6990e908d21f9c6f9ce170951b",
+        "merged_at": null,
+        "number": 1519,
+        "state": "open",
+        "title": "videoio: add 180-degree rotation metadata sample",
+        "updated_at": "2026-12-15T14:59:51Z"
+      },
+      "repo": "opencv/opencv_extra"
     },
     "opendatazurich/ckanext-stadtzh_losdharvest#52": {
       "enrichment": {
@@ -1870,12 +1943,12 @@
         "created_at": "2026-12-03T07:42:44Z",
         "draft": false,
         "html_url": "https://github.com/quickfix-j/quickfixj/pull/1397",
-        "merge_commit_sha": "44b33abdbb63fb1818be347555b532917b7d0782",
+        "merge_commit_sha": "f64b4c87e78ca63ea1d59ff2b89b0cb44d69f258",
         "merged_at": null,
         "number": 1397,
         "state": "open",
         "title": "Fix queue watermark handling when the lower watermark is zero",
-        "updated_at": "2026-12-03T08:58:29Z"
+        "updated_at": "2026-12-14T18:32:48Z"
       },
       "repo": "quickfix-j/quickfixj"
     },
@@ -1995,7 +2068,7 @@
         "created_at": "2026-11-13T17:01:06Z",
         "draft": false,
         "html_url": "https://github.com/root-project/root/pull/24147",
-        "merge_commit_sha": "e39ab59bb191b2d9ee206468799a994382ded9df",
+        "merge_commit_sha": "7a54c06fab4cf42686e89549f768f522358b8941",
         "merged_at": null,
         "number": 24147,
         "state": "open",
@@ -2095,7 +2168,7 @@
         "created_at": "2026-09-21T17:16:56Z",
         "draft": false,
         "html_url": "https://github.com/scipy/scipy/pull/26226",
-        "merge_commit_sha": "0b7e8e37199067222a01d882df073730eb8bca18",
+        "merge_commit_sha": "c0a6a75a7664643084ac43f27be5593ed10ae4dc",
         "merged_at": null,
         "number": 26226,
         "state": "open",
@@ -2290,7 +2363,7 @@
         "created_at": "2026-12-02T14:03:30Z",
         "draft": false,
         "html_url": "https://github.com/teksi/wastewater/pull/1278",
-        "merge_commit_sha": "d463b977ed5c5aafe638098b02d49f4369b79e2a",
+        "merge_commit_sha": "55b56bb89afbc860a6034fb91d0a6af53792c560",
         "merged_at": null,
         "number": 1278,
         "state": "open",
@@ -2315,7 +2388,7 @@
         "created_at": "2026-12-02T22:30:32Z",
         "draft": false,
         "html_url": "https://github.com/teksi/wastewater/pull/1280",
-        "merge_commit_sha": "215608cb4efe342ece99baeeed8f86360ffbdbb8",
+        "merge_commit_sha": "5b08b272c52508aa4562b8a610c918f95c6fdca5",
         "merged_at": null,
         "number": 1280,
         "state": "open",
@@ -2365,7 +2438,7 @@
         "created_at": "2026-12-03T11:43:42Z",
         "draft": false,
         "html_url": "https://github.com/teksi/wastewater/pull/1283",
-        "merge_commit_sha": "4c55402d039711665b56abed8397632d7ee53758",
+        "merge_commit_sha": "c83d5106b866d7374fe0e978996551beff1023ae",
         "merged_at": null,
         "number": 1283,
         "state": "open",
@@ -2390,7 +2463,7 @@
         "created_at": "2026-12-09T16:48:17Z",
         "draft": false,
         "html_url": "https://github.com/teksi/wastewater/pull/1288",
-        "merge_commit_sha": "a9dc32e12c2abae784b6e9a813df7c1a5265081a",
+        "merge_commit_sha": "7fab31ecb9d21825f5e3924738726e843c73c88e",
         "merged_at": null,
         "number": 1288,
         "state": "open",
@@ -2415,12 +2488,12 @@
         "created_at": "2026-12-09T20:33:10Z",
         "draft": false,
         "html_url": "https://github.com/teksi/wastewater/pull/1290",
-        "merge_commit_sha": "7362f0e4b4bc5504488323d0e145c0e57365e73f",
+        "merge_commit_sha": "a01cd4d1fcb1536b92ef82f9cfeb66b9fc1efbbd",
         "merged_at": null,
         "number": 1290,
         "state": "open",
         "title": "Fix network following after refreshing topology",
-        "updated_at": "2026-12-10T08:47:14Z"
+        "updated_at": "2026-12-15T06:28:04Z"
       },
       "repo": "teksi/wastewater"
     },
@@ -2440,7 +2513,7 @@
         "created_at": "2026-12-10T08:39:36Z",
         "draft": false,
         "html_url": "https://github.com/teksi/wastewater/pull/1293",
-        "merge_commit_sha": "c5ea7e67542d27f74ec720610b3e3891307d0d51",
+        "merge_commit_sha": "180525b87a661cd1c288dd1a8cfaa252a632f84e",
         "merged_at": null,
         "number": 1293,
         "state": "open",
@@ -2465,12 +2538,35 @@
         "created_at": "2026-12-10T12:39:33Z",
         "draft": false,
         "html_url": "https://github.com/teksi/wastewater/pull/1294",
-        "merge_commit_sha": "bbbb4bbba80877c3e4dfa3885d958b9666b22b75",
+        "merge_commit_sha": "2f60f52fbb7e27dc27b474aec83f27ddebeb8f81",
         "merged_at": null,
         "number": 1294,
         "state": "open",
         "title": "Handle missing network nodes in upstream and downstream tools",
         "updated_at": "2026-12-10T12:42:03Z"
+      },
+      "repo": "teksi/wastewater"
+    },
+    "teksi/wastewater#1296": {
+      "enrichment": {},
+      "pr": {
+        "base": {
+          "repo": {
+            "owner": {
+              "login": "teksi"
+            }
+          }
+        },
+        "closed_at": "2026-12-15T06:19:09Z",
+        "created_at": "2026-12-14T15:07:54Z",
+        "draft": false,
+        "html_url": "https://github.com/teksi/wastewater/pull/1296",
+        "merge_commit_sha": "561203588a5e4796871e395b75cb181df86e6a1c",
+        "merged_at": "2026-12-15T06:19:09Z",
+        "number": 1296,
+        "state": "closed",
+        "title": "Fix selection extender activation for an already open project",
+        "updated_at": "2026-12-15T06:19:36Z"
       },
       "repo": "teksi/wastewater"
     },
@@ -2621,6 +2717,77 @@
         "state": "closed",
         "title": "fix: [api] Batch author loading for sighting listings",
         "updated_at": "2026-12-10T04:28:32Z"
+      },
+      "repo": "vulnerability-lookup/vulnerability-lookup"
+    },
+    "vulnerability-lookup/vulnerability-lookup#876": {
+      "enrichment": {},
+      "pr": {
+        "base": {
+          "repo": {
+            "owner": {
+              "login": "vulnerability-lookup"
+            }
+          }
+        },
+        "closed_at": "2026-12-15T08:59:10Z",
+        "created_at": "2026-12-14T19:19:39Z",
+        "draft": false,
+        "html_url": "https://github.com/vulnerability-lookup/vulnerability-lookup/pull/876",
+        "merge_commit_sha": "0166698884c3a02bfb1a7c80d93cd529c59ef965",
+        "merged_at": "2026-12-15T08:59:10Z",
+        "number": 876,
+        "state": "closed",
+        "title": "fix: [website] Honor SMTP transport configuration",
+        "updated_at": "2026-12-15T15:53:33Z"
+      },
+      "repo": "vulnerability-lookup/vulnerability-lookup"
+    },
+    "vulnerability-lookup/vulnerability-lookup#877": {
+      "enrichment": {},
+      "pr": {
+        "base": {
+          "repo": {
+            "owner": {
+              "login": "vulnerability-lookup"
+            }
+          }
+        },
+        "closed_at": "2026-12-15T10:09:02Z",
+        "created_at": "2026-12-14T20:27:55Z",
+        "draft": false,
+        "html_url": "https://github.com/vulnerability-lookup/vulnerability-lookup/pull/877",
+        "merge_commit_sha": "0c28b3dc9f4855346520c9fb9fc9e14a8ff344b4",
+        "merged_at": "2026-12-15T10:09:02Z",
+        "number": 877,
+        "state": "closed",
+        "title": "fix: [website] Limit sighting export results",
+        "updated_at": "2026-12-15T10:09:02Z"
+      },
+      "repo": "vulnerability-lookup/vulnerability-lookup"
+    },
+    "vulnerability-lookup/vulnerability-lookup#882": {
+      "enrichment": {
+        "initial": "curated"
+      },
+      "pr": {
+        "base": {
+          "repo": {
+            "owner": {
+              "login": "vulnerability-lookup"
+            }
+          }
+        },
+        "closed_at": null,
+        "created_at": "2026-12-15T15:39:16Z",
+        "draft": false,
+        "html_url": "https://github.com/vulnerability-lookup/vulnerability-lookup/pull/882",
+        "merge_commit_sha": "bc583cd0c82ff847c8e4447c7dc50bff685dc629",
+        "merged_at": null,
+        "number": 882,
+        "state": "open",
+        "title": "fix: [website] Enforce disclosure Markdown content restrictions",
+        "updated_at": "2026-12-15T15:39:26Z"
       },
       "repo": "vulnerability-lookup/vulnerability-lookup"
     }

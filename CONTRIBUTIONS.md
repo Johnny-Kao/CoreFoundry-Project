@@ -4,9 +4,9 @@ A live public record of upstream open-source work tracked by CoreFoundry.
 
 PR totals below track the authored-PR ledger and existing separate integrations; external governance co-authorship and review credit are listed separately.
 
-**Merged:** 38 · **Integrated separately:** 3 · **Open:** 51 · **Draft:** 1 · **Closed:** 13
+**Merged:** 43 · **Integrated separately:** 3 · **Open:** 52 · **Draft:** 1 · **Closed:** 14
 
-> **Last synchronized:** 2026-12-14 14:31 UTC
+> **Last synchronized:** 2026-12-15 15:58 UTC
 
 ## Record and attribution
 
@@ -23,6 +23,11 @@ CoreFoundry records **original engineering work and verified upstream outcomes**
 
 | Project / PR | Status | Engineering contribution | Evidence / impact |
 |---|---|---|---|
+| **[numpy/numpy #32787](https://github.com/numpy/numpy/pull/32787)** | ✅ Merged | Preserved valid BitGenerator state on failed reinitialization and added a defensive invalidation fallback. | Merged 2026-12-15 UTC; regression coverage for five generators and invalid Philox counter/key; no generation hot-path checks. |
+| **[vulnerability-lookup/vulnerability-lookup #877](https://github.com/vulnerability-lookup/vulnerability-lookup/pull/877)** | ✅ Merged | fix: [website] Limit sighting export results | — |
+| **[vulnerability-lookup/vulnerability-lookup #876](https://github.com/vulnerability-lookup/vulnerability-lookup/pull/876)** | ✅ Merged | fix: [website] Honor SMTP transport configuration | — |
+| **[teksi/wastewater #1296](https://github.com/teksi/wastewater/pull/1296)** | ✅ Merged | Fix selection extender activation for an already open project | — |
+| **[NeoGeographyToolkit/StereoPipeline #523](https://github.com/NeoGeographyToolkit/StereoPipeline/pull/523)** | ✅ Merged | Adjust the tile halo to cover point2dem's actual search radius. | Shifted output window: elevation 124.77→132.54 m before; consistent after. |
 | **[postgis/postgis #1201](https://github.com/postgis/postgis/pull/1201)** | ✅ Merged | Prevent NaN Z from affecting independent XY coordinates in affine transformations | — |
 | **[ec-jrc/lisflood-code #240](https://github.com/ec-jrc/lisflood-code/pull/240)** | ✅ Merged | Proposes capping the upper soil-layer water deficit at zero before lower-layer allocation. | Six-month ETRS89: excess allocations fell 9,448→0 daily and 38,927→0 at 6-hourly. |
 | **[ArduPilot/pymavlink #1329](https://github.com/ArduPilot/pymavlink/pull/1329)** | ✅ Merged | Proposed moving signing timestamp updates until after successful signature verification. | Regression tests passed; staging also passed 2,983 Mocha tests and existing JS/C integration tests. |
@@ -63,9 +68,15 @@ CoreFoundry records **original engineering work and verified upstream outcomes**
 | **[scipy/scipy #26225](https://github.com/scipy/scipy/pull/26225)** | ✅ Merged | Initialized bracketing-solver iteration counts on early-return paths | Correct zero-iteration solver statistics |
 | **[bloomberg/bde #317](https://github.com/bloomberg/bde/pull/317)** | ✅ Integrated | Avoided repeated path-length scans in appendRaw and popLeaf. | 14–65% lower appendRaw latency; 38–73% lower popLeaf latency in microbenchmarks. |
 | **[bloomberg/bde #315](https://github.com/bloomberg/bde/pull/315)** | ✅ Integrated | Removed AIX-only semaphore policy macros while retaining other platform policies. | Linux/macOS policy and contention checks reported; separately integrated upstream. |
-| **[dateutil/dateutil #1590](https://github.com/dateutil/dateutil/pull/1590)** | 🟢 Open | Used binary search for deep queries over already-ordered completed recurrence caches | ~4,500–5,700× faster on tested deep 200k-cache queries |
+| **[vulnerability-lookup/vulnerability-lookup #882](https://github.com/vulnerability-lookup/vulnerability-lookup/pull/882)** | 🟢 Open | Proposes applying disclosure restrictions after Markdown rendering with the existing HTML sanitizer. | 3,439 staging regression tests passed. |
 | **[opencv/opencv #30177](https://github.com/opencv/opencv/pull/30177)** | 🟢 Open | Added a macOS BGRA fast path with frame-lifetime handling. | Regression coverage added for repeated frame retrieval. |
-| **[NeoGeographyToolkit/StereoPipeline #523](https://github.com/NeoGeographyToolkit/StereoPipeline/pull/523)** | 🟢 Open | Adjust the tile halo to cover point2dem's actual search radius. | Shifted output window: elevation 124.77→132.54 m before; consistent after. |
+| **[opencv/opencv_extra #1519](https://github.com/opencv/opencv_extra/pull/1519)** | 🟢 Open | Adds a 180-degree H.264 sample with in-place rotation metadata. | Verified on Intel and ARM64 using 640x480,30fps,90-frame H.264 sample. |
+| **[OpenRailAssociation/netzgrafik-editor-frontend #1613](https://github.com/OpenRailAssociation/netzgrafik-editor-frontend/pull/1613)** | 🟢 Open | Adds independent OD search objectives while proposing unchanged existing transfer and cost behavior | Proposed: 86 of 2,352 OD pairs are faster; 404 use fewer transfers |
+| **[interuss/dss #2200](https://github.com/interuss/dss/pull/2200)** | 🟢 Open | Proposes excluding existing coverage cells from update capacity checks. | — |
+| **[teksi/wastewater #1290](https://github.com/teksi/wastewater/pull/1290)** | 🟢 Open | Proposed reload of both network layers before rebuilding the network graph. | Regression passed 8/8 after versus 2/8 before across two QGIS environments. |
+| **[gisktzh/gb3-web_ui #939](https://github.com/gisktzh/gb3-web_ui/pull/939)** | 🟢 Open | Proposes lazy basemap loading, WMS refresh avoidance, and route cleanup | Controlled Chromium: initial map load 2.23 to 1.93 s, -13.4%, three repetitions |
+| **[quickfix-j/quickfixj #1397](https://github.com/quickfix-j/quickfixj/pull/1397)** | 🟢 Open | Proposed accepting zero in both queue event handling strategies | Added queue tracker tests for zero lower watermarks in both strategies |
+| **[dateutil/dateutil #1590](https://github.com/dateutil/dateutil/pull/1590)** | 🟢 Open | Used binary search for deep queries over already-ordered completed recurrence caches | ~4,500–5,700× faster on tested deep 200k-cache queries |
 | **[OpenRailAssociation/netzgrafik-editor-frontend #1609](https://github.com/OpenRailAssociation/netzgrafik-editor-frontend/pull/1609)** | 🟢 Open | Proposed caching each port lookup outside repeated transition searches | 230-port lookup benchmark: 214.5 ms to 5.9 ms (-97.2%) |
 | **[OpenRailAssociation/netzgrafik-editor-frontend #1616](https://github.com/OpenRailAssociation/netzgrafik-editor-frontend/pull/1616)** | 🟢 Open | Proposes consolidating repair logic in NodeService while preserving existing behavior. | Full native suite: 671/671 passed; circular trainrun and loop regressions added. |
 | **[OpenRailAssociation/netzgrafik-editor-frontend #1615](https://github.com/OpenRailAssociation/netzgrafik-editor-frontend/pull/1615)** | 🟢 Open | Propose skipping symmetry scans for trainruns with shared or already filtered visibility. | 38% less default-filtering time across 2 existing network datasets; identical results; 672 native tests passed. |
@@ -74,19 +85,15 @@ CoreFoundry records **original engineering work and verified upstream outcomes**
 | **[teksi/wastewater #1293](https://github.com/teksi/wastewater/pull/1293)** | 🟢 Open | Proposes reporting missing dependencies before creating invalid XTF exports. | Native check median: 1.67 ms vs 165.24 ms diagnostic-only on same fixture. |
 | **[teksi/wastewater #1283](https://github.com/teksi/wastewater/pull/1283)** | 🟢 Open | Proposes mapping Naechstes_SBWRef in both DSS import and export directions. | — |
 | **[teksi/wastewater #1288](https://github.com/teksi/wastewater/pull/1288)** | 🟢 Open | Propose triggering reselection from the wastewater structure after node deletion | 11 extended regression scenarios passed |
-| **[teksi/wastewater #1290](https://github.com/teksi/wastewater/pull/1290)** | 🟢 Open | Proposed reload of both network layers before rebuilding the network graph. | Regression passed 8/8 after versus 2/8 before across two QGIS environments. |
 | **[MPAS-Dev/MPAS-Model #1550](https://github.com/MPAS-Dev/MPAS-Model/pull/1550)** | 🟢 Open | Proposes skipping quicksort inner-loop work when sorting equal block-ID keys. | 163,842-cell mesh, 2 ranks: decomposition 1,665.46 ms to 56.69 ms. |
-| **[OpenRailAssociation/netzgrafik-editor-frontend #1613](https://github.com/OpenRailAssociation/netzgrafik-editor-frontend/pull/1613)** | 🟢 Open | Adds independent OD search objectives while proposing unchanged existing transfer and cost behavior | Proposed: 86 of 2,352 OD pairs are faster; 404 use fewer transfers |
 | **[teksi/wastewater #1280](https://github.com/teksi/wastewater/pull/1280)** | 🟢 Open | Propose subtracting inlet bottom elevation from pump startup and shutoff elevations. | In a 2-hour isolated-pump SWMM run: peak 0 to 5 L/s; flooding 9.74 to 0 m³. |
 | **[teksi/wastewater #1278](https://github.com/teksi/wastewater/pull/1278)** | 🟢 Open | Propose aligning SUBAREAS state filtering with subcatchment export state handling. | Aletsch export: 0→6 current, 0→8 planned, 0→4 for selected elements. |
 | **[OpenRailAssociation/netzgrafik-editor-frontend #1607](https://github.com/OpenRailAssociation/netzgrafik-editor-frontend/pull/1607)** | 🟢 Open | Proposed storing section expansions in forward travel order and filtering actual departures. | 72 Lausanne/Genf journeys: 38 discontinuous paths became 0; 39,013 edges stayed unchanged. |
 | **[opendatazurich/ckanext-stadtzh_losdharvest #52](https://github.com/opendatazurich/ckanext-stadtzh_losdharvest/pull/52)** | 🟢 Open | Proposed parsing each RDF document separately before merging graphs. | CKAN 2.11 research: before fix 2 failed, 6 passed; after fix 8 passed. |
 | **[ecmwf/eccodes #737](https://github.com/ecmwf/eccodes/pull/737)** | 🟢 Open | Proposes an automatic index to narrow concept rule scans using known parameter keys. | Long-running workload, 1 thread: 165.82→81.91 s CPU for 241,152 messages. |
 | **[rack/rack #2549](https://github.com/rack/rack/pull/2549)** | 🟢 Open | Hash lookups now use the normalized request path, with a regression test added. Array mappings and index handling remain unchanged. | — |
-| **[interuss/dss #2200](https://github.com/interuss/dss/pull/2200)** | 🟢 Open | Proposes excluding existing coverage cells from update capacity checks. | — |
 | **[quickfix-j/quickfixj #1398](https://github.com/quickfix-j/quickfixj/pull/1398)** | 🟢 Open | Proposed using Matcher.quoteReplacement() to preserve literal replacement characters. | Added tests for Windows paths and dollar signs; changed line is fully covered. |
 | **[quickfix-j/quickfixj #1399](https://github.com/quickfix-j/quickfixj/pull/1399)** | 🟢 Open | Proposed adjusting synchronization so queued messages drain during shutdown without changing shutdown order. | Java 21 SingleThreadedEventHandlingStrategyTest: 12 passed; changed lines and branches fully covered. |
-| **[quickfix-j/quickfixj #1397](https://github.com/quickfix-j/quickfixj/pull/1397)** | 🟢 Open | Proposed accepting zero in both queue event handling strategies | Added queue tracker tests for zero lower watermarks in both strategies |
 | **[quickfix-j/quickfixj #1396](https://github.com/quickfix-j/quickfixj/pull/1396)** | 🟢 Open | Proposes copying repeating-group count fields independently when cloning messages. | Regression test verifies original and cloned messages keep independent group counts. |
 | **[SchweizerischeBundesbahnen/netzgrafik-editor-converter #250](https://github.com/SchweizerischeBundesbahnen/netzgrafik-editor-converter/pull/250)** | 🟢 Open | Proposes preserving no-halt and weekday semantics while replacing stale GTFS output on re-export. | Regression tests pass; full Maven build passes all 296 tests. |
 | **[aws/aws-lc #3700](https://github.com/aws/aws-lc/pull/3700)** | 🟢 Open | Used lock-free atomics for common fork-generation checks, preserving fallback behavior. | 14.5% lower RAND_bytes(32) time; 94.9% lower fork-check time in 4-thread tests. |
@@ -104,7 +111,6 @@ CoreFoundry records **original engineering work and verified upstream outcomes**
 | **[bloomberg/blazingmq #1806](https://github.com/bloomberg/blazingmq/pull/1806)** | 🟢 Open | Separated key-building storage from final canonical-string storage | Most targeted PR2-vs-PR1 comparisons improved in final staged validation |
 | **[bloomberg/blazingmq #1803](https://github.com/bloomberg/blazingmq/pull/1803)** | 🟢 Open | Removed temporary schema-key string construction | 120/120 controlled hot-path comparisons faster; median CPU ~61% lower in final validation |
 | **[apple/container #2292](https://github.com/apple/container/pull/2292)** | 🟢 Open | Prevented container stop from silently succeeding against an orphaned live runtime | End-to-end orphaned-runtime behavior validated on macOS |
-| **[numpy/numpy #32787](https://github.com/numpy/numpy/pull/32787)** | 🟢 Open | Preserved BitGenerator state when reinitialization fails | Correctness / state-integrity fix |
 | **[numpy/numpy #32895](https://github.com/numpy/numpy/pull/32895)** | 🟢 Open | Added locality-aware batched searchsorted selection with adversarial-case checks. | Large-query and dtype edge-case tests added; PR benchmarks require scoped interpretation. |
 | **[serde-rs/json #1356](https://github.com/serde-rs/json/pull/1356)** | 🟢 Open | Proposed checked-arithmetic parsing for 128-bit integers, avoiding temporary allocations. | 1.5–2× faster on tested long integers; 1–4 allocations → 0. |
 | **[python-cffi/cffi #282](https://github.com/python-cffi/cffi/pull/282)** | 🟢 Open | Specialized fixed-signature cdata calls while preserving the generic fallback | ~25–30% faster for targeted scalar signatures |
@@ -114,6 +120,7 @@ CoreFoundry records **original engineering work and verified upstream outcomes**
 | **[scipy/scipy #26226](https://github.com/scipy/scipy/pull/26226)** | 🟢 Open | Handled single-coefficient cspline1d_eval/qspline1d_eval without recursive failure | Correctness fix; targeted tests passed |
 | **[apple/container #2293](https://github.com/apple/container/pull/2293)** | 🟢 Open | Reconciled persisted container state with still-running runtimes after apiserver restart | End-to-end state recovery and stop/kill behavior validated on macOS |
 | **[ESCOMP/CTSM #4383](https://github.com/ESCOMP/CTSM/pull/4383)** | 🟡 Draft | Propose scaling snow water, overlying mass, and layer mass by fractional snow cover. | 16/16 fractional-cover dry/wet cases passed; 4/4 full-cover controls passed. |
+| **[opencv/opencv_extra #1517](https://github.com/opencv/opencv_extra/pull/1517)** | ⚪ Closed | videoio: add 180-degree rotation metadata sample | — |
 | **[CLIMADA-project/climada_python #1369](https://github.com/CLIMADA-project/climada_python/pull/1369)** | ⚪ Closed | Proposed flooring deductible-adjusted sparse impacts at zero. | Regression tests cover the clamp and deductible-only runs with save_mat=True and False. |
 | **[bloomberg/memray #1040](https://github.com/bloomberg/memray/pull/1040)** | ⚪ Closed | The production change is limited to src/memray/_memray/record_writer.cpp, tests/integration/test_record_writer.py, and news/1039.feature.rst. It… | — |
 | **[scionproto/scion #5011](https://github.com/scionproto/scion/pull/5011)** | ⚪ Closed | Replaces a temporary slice with a fixed-size stack buffer while retaining CRC64 hashing and path selection. | The author reports controlled encoder tests reduced allocations from 4 to 1 per packet and wall time by about 9–11% across tested… |

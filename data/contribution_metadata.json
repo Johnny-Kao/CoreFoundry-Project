@@ -937,6 +937,33 @@
       "source_urls": [
         "https://github.com/NeoGeographyToolkit/StereoPipeline/pull/523"
       ]
+    },
+    "vulnerability-lookup/vulnerability-lookup#882": {
+      "what_it_is": "Website disclosure Markdown rendering restrictions",
+      "what_changed": "Proposes applying disclosure restrictions after Markdown rendering with the existing HTML sanitizer.",
+      "evidence": "3,439 staging regression tests passed.",
+      "why_it_matters": "Keeps disclosure previews and stored content free of links and images consistently.",
+      "source_urls": [
+        "https://github.com/vulnerability-lookup/vulnerability-lookup/pull/882"
+      ]
+    },
+    "opencv/opencv_extra#1519": {
+      "what_it_is": "AVFoundation video retrieval with display rotation metadata",
+      "what_changed": "Adds a 180-degree H.264 sample with in-place rotation metadata.",
+      "evidence": "Verified on Intel and ARM64 using 640x480,30fps,90-frame H.264 sample.",
+      "why_it_matters": "Tests whether rotated retrieval preserves the original raw video frame.",
+      "source_urls": [
+        "https://github.com/opencv/opencv_extra/pull/1519"
+      ]
+    },
+    "gisktzh/gb3-web_ui#939": {
+      "what_it_is": "Web map initialization, layer reuse, and route navigation",
+      "what_changed": "Proposes lazy basemap loading, WMS refresh avoidance, and route cleanup",
+      "evidence": "Controlled Chromium: initial map load 2.23 to 1.93 s, -13.4%, three repetitions",
+      "why_it_matters": "Cuts measured startup time and browser/server resource use in the tested scenario.",
+      "source_urls": [
+        "https://github.com/gisktzh/gb3-web_ui/pull/939"
+      ]
     }
   },
   "credited_integrations": [
