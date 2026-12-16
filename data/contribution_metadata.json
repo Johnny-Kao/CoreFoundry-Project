@@ -964,6 +964,33 @@
       "source_urls": [
         "https://github.com/gisktzh/gb3-web_ui/pull/939"
       ]
+    },
+    "dhis2/dhis2-core#26715": {
+      "what_it_is": "DHIS2 enrollment program-indicator query generation",
+      "what_changed": "Proposed limiting value-CTE joins to those used by each indicator.",
+      "evidence": "Sierra Leone PostgreSQL HTTP tests: 5 indicators 24.9% faster; 10 indicators 23.6%; results matched.",
+      "why_it_matters": "Avoids redundant database joins when querying multiple enrollment indicators.",
+      "source_urls": [
+        "https://github.com/dhis2/dhis2-core/pull/26715"
+      ]
+    },
+    "finos/common-domain-model#5487": {
+      "what_it_is": "Java rounding for CDM nearest-multiple decimal calculations",
+      "what_changed": "Proposes applying rounding directly during division for non-terminating quotients.",
+      "evidence": "Proposed; Maven builds passed Java 21 on Linux/Windows, 1,457 tests each, zero failures/errors.",
+      "why_it_matters": "Avoids exceptions when rounding amounts with non-terminating decimal quotients.",
+      "source_urls": [
+        "https://github.com/finos/common-domain-model/pull/5487"
+      ]
+    },
+    "os-climate/physrisk#661": {
+      "what_it_is": "Portfolio aggregation for simulated acute-loss assets",
+      "what_changed": "Proposed skipping repeated aggregation of assets with no simulated losses.",
+      "evidence": "Synthetic 50,000-event portfolios: 100,000 assets improved from 61.38 s to 7.50 s.",
+      "why_it_matters": "Reduces computation for large portfolios while preserving zero-loss and contribution records.",
+      "source_urls": [
+        "https://github.com/os-climate/physrisk/pull/661"
+      ]
     }
   },
   "credited_integrations": [

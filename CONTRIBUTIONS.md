@@ -4,9 +4,9 @@ A live public record of upstream open-source work tracked by CoreFoundry.
 
 PR totals below track the authored-PR ledger and existing separate integrations; external governance co-authorship and review credit are listed separately.
 
-**Merged:** 43 · **Integrated separately:** 3 · **Open:** 52 · **Draft:** 1 · **Closed:** 14
+**Merged:** 43 · **Integrated separately:** 3 · **Open:** 55 · **Draft:** 1 · **Closed:** 14
 
-> **Last synchronized:** 2026-12-15 19:41 UTC
+> **Last synchronized:** 2026-12-16 11:52 UTC
 
 ## Record and attribution
 
@@ -68,13 +68,16 @@ CoreFoundry records **original engineering work and verified upstream outcomes**
 | **[scipy/scipy #26225](https://github.com/scipy/scipy/pull/26225)** | ✅ Merged | Initialized bracketing-solver iteration counts on early-return paths | Correct zero-iteration solver statistics |
 | **[bloomberg/bde #317](https://github.com/bloomberg/bde/pull/317)** | ✅ Integrated | Avoided repeated path-length scans in appendRaw and popLeaf. | 14–65% lower appendRaw latency; 38–73% lower popLeaf latency in microbenchmarks. |
 | **[bloomberg/bde #315](https://github.com/bloomberg/bde/pull/315)** | ✅ Integrated | Removed AIX-only semaphore policy macros while retaining other platform policies. | Linux/macOS policy and contention checks reported; separately integrated upstream. |
-| **[aws/aws-lc #3700](https://github.com/aws/aws-lc/pull/3700)** | 🟢 Open | Used lock-free atomics for common fork-generation checks, preserving fallback behavior. | 14.5% lower RAND_bytes(32) time; 94.9% lower fork-check time in 4-thread tests. |
+| **[dhis2/dhis2-core #26715](https://github.com/dhis2/dhis2-core/pull/26715)** | 🟢 Open | Proposed limiting value-CTE joins to those used by each indicator. | Sierra Leone PostgreSQL HTTP tests: 5 indicators 24.9% faster; 10 indicators 23.6%; results matched. |
+| **[finos/common-domain-model #5487](https://github.com/finos/common-domain-model/pull/5487)** | 🟢 Open | Proposes applying rounding directly during division for non-terminating quotients. | Proposed; Maven builds passed Java 21 on Linux/Windows, 1,457 tests each, zero failures/errors. |
 | **[vulnerability-lookup/vulnerability-lookup #882](https://github.com/vulnerability-lookup/vulnerability-lookup/pull/882)** | 🟢 Open | Proposes applying disclosure restrictions after Markdown rendering with the existing HTML sanitizer. | 3,439 staging regression tests passed. |
+| **[OpenRailAssociation/netzgrafik-editor-frontend #1613](https://github.com/OpenRailAssociation/netzgrafik-editor-frontend/pull/1613)** | 🟢 Open | Adds independent OD search objectives while proposing unchanged existing transfer and cost behavior | Proposed: 86 of 2,352 OD pairs are faster; 404 use fewer transfers |
+| **[os-climate/physrisk #661](https://github.com/os-climate/physrisk/pull/661)** | 🟢 Open | Proposed skipping repeated aggregation of assets with no simulated losses. | Synthetic 50,000-event portfolios: 100,000 assets improved from 61.38 s to 7.50 s. |
+| **[aws/aws-lc #3700](https://github.com/aws/aws-lc/pull/3700)** | 🟢 Open | Used lock-free atomics for common fork-generation checks, preserving fallback behavior. | 14.5% lower RAND_bytes(32) time; 94.9% lower fork-check time in 4-thread tests. |
+| **[teksi/wastewater #1290](https://github.com/teksi/wastewater/pull/1290)** | 🟢 Open | Proposed reload of both network layers before rebuilding the network graph. | Regression passed 8/8 after versus 2/8 before across two QGIS environments. |
 | **[opencv/opencv #30177](https://github.com/opencv/opencv/pull/30177)** | 🟢 Open | Added a macOS BGRA fast path with frame-lifetime handling. | Regression coverage added for repeated frame retrieval. |
 | **[opencv/opencv_extra #1519](https://github.com/opencv/opencv_extra/pull/1519)** | 🟢 Open | Adds a 180-degree H.264 sample with in-place rotation metadata. | Verified on Intel and ARM64 using 640x480,30fps,90-frame H.264 sample. |
-| **[OpenRailAssociation/netzgrafik-editor-frontend #1613](https://github.com/OpenRailAssociation/netzgrafik-editor-frontend/pull/1613)** | 🟢 Open | Adds independent OD search objectives while proposing unchanged existing transfer and cost behavior | Proposed: 86 of 2,352 OD pairs are faster; 404 use fewer transfers |
 | **[interuss/dss #2200](https://github.com/interuss/dss/pull/2200)** | 🟢 Open | Proposes excluding existing coverage cells from update capacity checks. | — |
-| **[teksi/wastewater #1290](https://github.com/teksi/wastewater/pull/1290)** | 🟢 Open | Proposed reload of both network layers before rebuilding the network graph. | Regression passed 8/8 after versus 2/8 before across two QGIS environments. |
 | **[gisktzh/gb3-web_ui #939](https://github.com/gisktzh/gb3-web_ui/pull/939)** | 🟢 Open | Proposes lazy basemap loading, WMS refresh avoidance, and route cleanup | Controlled Chromium: initial map load 2.23 to 1.93 s, -13.4%, three repetitions |
 | **[quickfix-j/quickfixj #1397](https://github.com/quickfix-j/quickfixj/pull/1397)** | 🟢 Open | Proposed accepting zero in both queue event handling strategies | Added queue tracker tests for zero lower watermarks in both strategies |
 | **[dateutil/dateutil #1590](https://github.com/dateutil/dateutil/pull/1590)** | 🟢 Open | Used binary search for deep queries over already-ordered completed recurrence caches | ~4,500–5,700× faster on tested deep 200k-cache queries |
