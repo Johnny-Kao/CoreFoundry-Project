@@ -740,7 +740,7 @@
         "created_at": "2026-11-29T18:23:13Z",
         "draft": false,
         "html_url": "https://github.com/archesproject/arches/pull/13161",
-        "merge_commit_sha": "183818610f3356fa6a03ee66b64d4e76034ef134",
+        "merge_commit_sha": "a52aa11211cbd942e428dbd1a09ed6cb1c9ef086",
         "merged_at": null,
         "number": 13161,
         "state": "open",
@@ -765,12 +765,12 @@
         "created_at": "2026-10-27T01:29:36Z",
         "draft": false,
         "html_url": "https://github.com/aws/aws-lc/pull/3700",
-        "merge_commit_sha": "c97e1d2764361b57095f494fa77376d96d3b6bcc",
+        "merge_commit_sha": "9670b2b3e682eb4082798249c0f2be2f0b2780da",
         "merged_at": null,
         "number": 3700,
         "state": "open",
         "title": "crypto: Avoid read locks on the Linux fork-generation fast path",
-        "updated_at": "2026-12-16T01:17:20Z"
+        "updated_at": "2026-12-16T22:50:27Z"
       },
       "repo": "aws/aws-lc"
     },
@@ -842,7 +842,7 @@
         "created_at": "2026-10-08T19:48:23Z",
         "draft": false,
         "html_url": "https://github.com/bloomberg/bde/pull/319",
-        "merge_commit_sha": "d5eb801b34e0c249284b48caf7650aebe704f097",
+        "merge_commit_sha": "48e4cd7ebae05e6ff0fb8f60c6f643ebc6e8b43b",
         "merged_at": null,
         "number": 319,
         "state": "open",
@@ -997,7 +997,7 @@
         "number": 26715,
         "state": "open",
         "title": "perf: Avoid redundant value CTE joins in program indicators",
-        "updated_at": "2026-12-16T11:29:33Z"
+        "updated_at": "2026-12-16T23:22:25Z"
       },
       "repo": "dhis2/dhis2-core"
     },
@@ -1042,7 +1042,7 @@
         "created_at": "2026-11-28T12:54:47Z",
         "draft": false,
         "html_url": "https://github.com/ecmwf/eccodes/pull/737",
-        "merge_commit_sha": "b84f89264256c4660c3216dbf2bda6d1567360db",
+        "merge_commit_sha": "67c7d4e644698069cf7fe41511cf35f416dda48c",
         "merged_at": null,
         "number": 737,
         "state": "open",
@@ -1117,7 +1117,7 @@
         "created_at": "2026-12-16T11:04:51Z",
         "draft": false,
         "html_url": "https://github.com/finos/common-domain-model/pull/5487",
-        "merge_commit_sha": "a19400c4a368baff1737fb6e78e82f70f6ac2db6",
+        "merge_commit_sha": "a2fed50c4cb643b932ac617f674f0314e1db1247",
         "merged_at": null,
         "number": 5487,
         "state": "open",
@@ -1165,7 +1165,7 @@
         "created_at": "2026-11-25T16:39:06Z",
         "draft": false,
         "html_url": "https://github.com/geodynamics/aspect/pull/7485",
-        "merge_commit_sha": "a77d7b19ed5710eefa39c0032386f2326ddc7401",
+        "merge_commit_sha": "e267e7ef50e14302516b8f3e46527e3d7b52e33a",
         "merged_at": null,
         "number": 7485,
         "state": "open",
@@ -1549,7 +1549,7 @@
         "number": 32895,
         "state": "open",
         "title": "PERF: reuse insertion result for equivalent searchsorted queries",
-        "updated_at": "2026-10-19T16:53:53Z"
+        "updated_at": "2026-12-16T19:08:33Z"
       },
       "repo": "numpy/numpy"
     },
@@ -1569,7 +1569,7 @@
         "created_at": "2026-10-07T16:29:38Z",
         "draft": false,
         "html_url": "https://github.com/opencv/opencv/pull/30177",
-        "merge_commit_sha": "38a750ea8c89f1c2ceeac8315fcb8dda5452584d",
+        "merge_commit_sha": "799fd37136a72dc1540f396c1e96529375a12ee4",
         "merged_at": null,
         "number": 30177,
         "state": "open",
@@ -2118,7 +2118,7 @@
         "created_at": "2026-11-28T06:29:44Z",
         "draft": false,
         "html_url": "https://github.com/rdkit/rdkit/pull/9932",
-        "merge_commit_sha": "f6d473bf9624fed9cf9f6394b0ce25b9b4f3ac5b",
+        "merge_commit_sha": "7a184c14e22718a3ae5e91c93b8ac1a8af9c773b",
         "merged_at": null,
         "number": 9932,
         "state": "open",
@@ -2143,7 +2143,7 @@
         "created_at": "2026-11-13T17:01:06Z",
         "draft": false,
         "html_url": "https://github.com/root-project/root/pull/24147",
-        "merge_commit_sha": "11dda2dadd288610294582028eaffdf2bb6dadbd",
+        "merge_commit_sha": "262ee588811b9b9276a2c706c01eb2f4d4837c0b",
         "merged_at": null,
         "number": 24147,
         "state": "open",
@@ -2243,7 +2243,7 @@
         "created_at": "2026-09-21T17:16:56Z",
         "draft": false,
         "html_url": "https://github.com/scipy/scipy/pull/26226",
-        "merge_commit_sha": "54430a6d166533f050e1ecf74b41e05453224201",
+        "merge_commit_sha": "ad2372920e35dd78be64e9e5d7a878d6778def60",
         "merged_at": null,
         "number": 26226,
         "state": "open",
@@ -2853,16 +2853,16 @@
             }
           }
         },
-        "closed_at": null,
+        "closed_at": "2026-12-16T14:07:46Z",
         "created_at": "2026-12-15T15:39:16Z",
         "draft": false,
         "html_url": "https://github.com/vulnerability-lookup/vulnerability-lookup/pull/882",
-        "merge_commit_sha": "55e2a25c7daf332172dee7d5097baf0d17962ab8",
-        "merged_at": null,
+        "merge_commit_sha": "67611302699880f262cb618952e7b2deeacc7608",
+        "merged_at": "2026-12-16T14:07:46Z",
         "number": 882,
-        "state": "open",
+        "state": "closed",
         "title": "fix: [website] Preserve disclosure links and prevent image rendering",
-        "updated_at": "2026-12-16T11:15:45Z"
+        "updated_at": "2026-12-16T14:08:08Z"
       },
       "repo": "vulnerability-lookup/vulnerability-lookup"
     }

@@ -4,9 +4,9 @@ A live public record of upstream open-source work tracked by CoreFoundry.
 
 PR totals below track the authored-PR ledger and existing separate integrations; external governance co-authorship and review credit are listed separately.
 
-**Merged:** 43 · **Integrated separately:** 3 · **Open:** 55 · **Draft:** 1 · **Closed:** 14
+**Merged:** 44 · **Integrated separately:** 3 · **Open:** 54 · **Draft:** 1 · **Closed:** 14
 
-> **Last synchronized:** 2026-12-16 11:52 UTC
+> **Last synchronized:** 2026-12-17 06:05 UTC
 
 ## Record and attribution
 
@@ -23,6 +23,7 @@ CoreFoundry records **original engineering work and verified upstream outcomes**
 
 | Project / PR | Status | Engineering contribution | Evidence / impact |
 |---|---|---|---|
+| **[vulnerability-lookup/vulnerability-lookup #882](https://github.com/vulnerability-lookup/vulnerability-lookup/pull/882)** | ✅ Merged | Proposes applying disclosure restrictions after Markdown rendering with the existing HTML sanitizer. | 3,439 staging regression tests passed. |
 | **[numpy/numpy #32787](https://github.com/numpy/numpy/pull/32787)** | ✅ Merged | Preserved valid BitGenerator state on failed reinitialization and added a defensive invalidation fallback. | Merged 2026-12-15 UTC; regression coverage for five generators and invalid Philox counter/key; no generation hot-path checks. |
 | **[vulnerability-lookup/vulnerability-lookup #877](https://github.com/vulnerability-lookup/vulnerability-lookup/pull/877)** | ✅ Merged | fix: [website] Limit sighting export results | — |
 | **[vulnerability-lookup/vulnerability-lookup #876](https://github.com/vulnerability-lookup/vulnerability-lookup/pull/876)** | ✅ Merged | fix: [website] Honor SMTP transport configuration | — |
@@ -69,11 +70,11 @@ CoreFoundry records **original engineering work and verified upstream outcomes**
 | **[bloomberg/bde #317](https://github.com/bloomberg/bde/pull/317)** | ✅ Integrated | Avoided repeated path-length scans in appendRaw and popLeaf. | 14–65% lower appendRaw latency; 38–73% lower popLeaf latency in microbenchmarks. |
 | **[bloomberg/bde #315](https://github.com/bloomberg/bde/pull/315)** | ✅ Integrated | Removed AIX-only semaphore policy macros while retaining other platform policies. | Linux/macOS policy and contention checks reported; separately integrated upstream. |
 | **[dhis2/dhis2-core #26715](https://github.com/dhis2/dhis2-core/pull/26715)** | 🟢 Open | Proposed limiting value-CTE joins to those used by each indicator. | Sierra Leone PostgreSQL HTTP tests: 5 indicators 24.9% faster; 10 indicators 23.6%; results matched. |
+| **[aws/aws-lc #3700](https://github.com/aws/aws-lc/pull/3700)** | 🟢 Open | Used lock-free atomics for common fork-generation checks, preserving fallback behavior. | 14.5% lower RAND_bytes(32) time; 94.9% lower fork-check time in 4-thread tests. |
+| **[numpy/numpy #32895](https://github.com/numpy/numpy/pull/32895)** | 🟢 Open | Added locality-aware batched searchsorted selection with adversarial-case checks. | Large-query and dtype edge-case tests added; PR benchmarks require scoped interpretation. |
 | **[finos/common-domain-model #5487](https://github.com/finos/common-domain-model/pull/5487)** | 🟢 Open | Proposes applying rounding directly during division for non-terminating quotients. | Proposed; Maven builds passed Java 21 on Linux/Windows, 1,457 tests each, zero failures/errors. |
-| **[vulnerability-lookup/vulnerability-lookup #882](https://github.com/vulnerability-lookup/vulnerability-lookup/pull/882)** | 🟢 Open | Proposes applying disclosure restrictions after Markdown rendering with the existing HTML sanitizer. | 3,439 staging regression tests passed. |
 | **[OpenRailAssociation/netzgrafik-editor-frontend #1613](https://github.com/OpenRailAssociation/netzgrafik-editor-frontend/pull/1613)** | 🟢 Open | Adds independent OD search objectives while proposing unchanged existing transfer and cost behavior | Proposed: 86 of 2,352 OD pairs are faster; 404 use fewer transfers |
 | **[os-climate/physrisk #661](https://github.com/os-climate/physrisk/pull/661)** | 🟢 Open | Proposed skipping repeated aggregation of assets with no simulated losses. | Synthetic 50,000-event portfolios: 100,000 assets improved from 61.38 s to 7.50 s. |
-| **[aws/aws-lc #3700](https://github.com/aws/aws-lc/pull/3700)** | 🟢 Open | Used lock-free atomics for common fork-generation checks, preserving fallback behavior. | 14.5% lower RAND_bytes(32) time; 94.9% lower fork-check time in 4-thread tests. |
 | **[teksi/wastewater #1290](https://github.com/teksi/wastewater/pull/1290)** | 🟢 Open | Proposed reload of both network layers before rebuilding the network graph. | Regression passed 8/8 after versus 2/8 before across two QGIS environments. |
 | **[opencv/opencv #30177](https://github.com/opencv/opencv/pull/30177)** | 🟢 Open | Added a macOS BGRA fast path with frame-lifetime handling. | Regression coverage added for repeated frame retrieval. |
 | **[opencv/opencv_extra #1519](https://github.com/opencv/opencv_extra/pull/1519)** | 🟢 Open | Adds a 180-degree H.264 sample with in-place rotation metadata. | Verified on Intel and ARM64 using 640x480,30fps,90-frame H.264 sample. |
@@ -114,7 +115,6 @@ CoreFoundry records **original engineering work and verified upstream outcomes**
 | **[bloomberg/blazingmq #1806](https://github.com/bloomberg/blazingmq/pull/1806)** | 🟢 Open | Separated key-building storage from final canonical-string storage | Most targeted PR2-vs-PR1 comparisons improved in final staged validation |
 | **[bloomberg/blazingmq #1803](https://github.com/bloomberg/blazingmq/pull/1803)** | 🟢 Open | Removed temporary schema-key string construction | 120/120 controlled hot-path comparisons faster; median CPU ~61% lower in final validation |
 | **[apple/container #2292](https://github.com/apple/container/pull/2292)** | 🟢 Open | Prevented container stop from silently succeeding against an orphaned live runtime | End-to-end orphaned-runtime behavior validated on macOS |
-| **[numpy/numpy #32895](https://github.com/numpy/numpy/pull/32895)** | 🟢 Open | Added locality-aware batched searchsorted selection with adversarial-case checks. | Large-query and dtype edge-case tests added; PR benchmarks require scoped interpretation. |
 | **[serde-rs/json #1356](https://github.com/serde-rs/json/pull/1356)** | 🟢 Open | Proposed checked-arithmetic parsing for 128-bit integers, avoiding temporary allocations. | 1.5–2× faster on tested long integers; 1–4 allocations → 0. |
 | **[python-cffi/cffi #282](https://github.com/python-cffi/cffi/pull/282)** | 🟢 Open | Specialized fixed-signature cdata calls while preserving the generic fallback | ~25–30% faster for targeted scalar signatures |
 | **[python-hyper/h11 #207](https://github.com/python-hyper/h11/pull/207)** | 🟢 Open | Removed redundant normalization and intermediate representation work in parsed wire headers | ~3.3–11.7% faster across targeted parsing workloads |
