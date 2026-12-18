@@ -805,12 +805,17 @@
       ]
     },
     "interuss/dss#2200": {
-      "what_it_is": "RID subscription update capacity accounting",
-      "what_changed": "Proposes excluding existing coverage cells from update capacity checks.",
-      "why_it_matters": "Documents a scoped upstream engineering change.",
+      "what_it_is": "RID subscription update admission at the ten-per-cell capacity limit",
+      "what_changed": "Authored PR #2200 and regression tests for updates counting their own subscription as new capacity; the maintainer merged an alternative fix in #2202.",
+      "why_it_matters": "The original update-at-capacity correctness problem was resolved upstream using a separately authored approach; original PR/test/review credit is distinct from merged-code authorship.",
       "source_urls": [
-        "https://github.com/interuss/dss/pull/2200"
-      ]
+        "https://github.com/interuss/dss/pull/2200",
+        "https://github.com/interuss/dss/pull/2202",
+        "https://github.com/interuss/dss/pull/2200#issuecomment-7846725238",
+        "https://github.com/interuss/dss/commit/1c5f0546ef9416ca5504d9332e99ccfa001cde82",
+        "https://github.com/Johnny-Kao/dss-circle-area-research/actions/runs/50331391614"
+      ],
+      "evidence": "Closed unmerged; #2202 merged 2026-12-18. Maintainer cited #2200 and thanked Johnny for the PR, tests and review."
     },
     "CLIMADA-project/climada_python#1369": {
       "what_it_is": "CLIMADA's deductible adjustment for insured impact",
@@ -1084,6 +1089,27 @@
         "https://github.com/evcc-io/evcc/issues/36184",
         "https://github.com/evcc-io/evcc/pull/36185",
         "https://github.com/evcc-io/evcc/commit/0075cdb8c7e6d3ea17cdcf032c96b8b4fa6a25cb"
+      ]
+    },
+    {
+      "repo": "interuss/dss",
+      "number": 2200,
+      "label": "InterUSS DSS #2200 → #2202",
+      "url": "https://github.com/interuss/dss/pull/2200",
+      "fix_url": "https://github.com/interuss/dss/pull/2202",
+      "type": "original_authored_pr_regression_tests_and_review_upstream_resolved_alternatively",
+      "status": "fixed_upstream",
+      "credit": "Johnny Kao authored original PR #2200, regression tests and review of the maintainer's alternative; maintainer Maximilien Cuony authored and merged #2202. The maintainer explicitly referred to #2200 and thanked Johnny for the PR/tests/review. #2200 closed without merge; Johnny is not the author or co-author of #2202's merged patch.",
+      "what_changed": "Proposed and regression-tested a fix for updates double-counting an existing RID subscription at the ten-per-cell cap; upstream maintainer merged his own alternative implementation in #2202.",
+      "evidence": "Original PR #2200 closed unmerged; #2202 merged 2026-12-18 (1c5f054), explicitly labeled alternative to #2200. Maintainer acknowledged PR/tests/review. Separate CockroachDB CI exposed a conditional 10,000-result truncation risk in #2202; upstream #1120/#1640 track that issue.",
+      "source_urls": [
+        "https://github.com/interuss/dss/pull/2200",
+        "https://github.com/interuss/dss/pull/2202",
+        "https://github.com/interuss/dss/pull/2200#issuecomment-7846725238",
+        "https://github.com/interuss/dss/commit/1c5f0546ef9416ca5504d9332e99ccfa001cde82",
+        "https://github.com/Johnny-Kao/dss-circle-area-research/actions/runs/50331391614",
+        "https://github.com/interuss/dss/issues/1120",
+        "https://github.com/interuss/dss/pull/1640"
       ]
     },
     {
