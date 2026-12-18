@@ -991,6 +991,34 @@
       "source_urls": [
         "https://github.com/os-climate/physrisk/pull/661"
       ]
+    },
+    "finos/common-domain-model#5495": {
+      "what_it_is": "Common Domain Model specification-process enrollment",
+      "what_changed": "Proposed enrollment through submitted participation, license, governance, and conduct agreements",
+      "evidence": "Netlify deploy preview was ready for commit c09e115674d7205c3f9626218a38bc12098f3b18",
+      "why_it_matters": "Formalizes eligibility and terms for participating in Common Domain Model specifications",
+      "source_urls": [
+        "https://github.com/finos/common-domain-model/pull/5495",
+        "https://github.com/finos/common-domain-model/pull/5495#issuecomment-7824512530"
+      ]
+    },
+    "teksi/wastewater#1302": {
+      "what_it_is": "QGIS wastewater plugin logging lifecycle management",
+      "what_changed": "Proposed consistently registering, removing, and configuring plugin-owned log handlers.",
+      "evidence": "100 consecutive logger lifecycle cycles produced no duplicate messages.",
+      "why_it_matters": "Settings and restarts update logging without leaving repeated handlers.",
+      "source_urls": [
+        "https://github.com/teksi/wastewater/pull/1302"
+      ]
+    },
+    "OpenRailAssociation/netzgrafik-editor-frontend#1629": {
+      "what_it_is": "Narrow-screen search input layout",
+      "what_changed": "Proposes setting min-width: 0 on Node and Trainrun search inputs",
+      "evidence": "672 unit tests pass; 2 narrow-screen regression tests fail without fix",
+      "why_it_matters": "Keeps search fields within focus borders on constrained viewports",
+      "source_urls": [
+        "https://github.com/OpenRailAssociation/netzgrafik-editor-frontend/pull/1629"
+      ]
     }
   },
   "credited_integrations": [

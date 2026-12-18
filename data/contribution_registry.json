@@ -340,7 +340,7 @@
         "created_at": "2026-11-07T11:56:58Z",
         "draft": false,
         "html_url": "https://github.com/OpenCPN/OpenCPN/pull/5522",
-        "merge_commit_sha": "93c2cbf67549b93edaab7efd36c6a40afead9162",
+        "merge_commit_sha": "1a8f1324c514065f4dd6ddd05c96f11aa0cf5f6c",
         "merged_at": null,
         "number": 5522,
         "state": "open",
@@ -415,7 +415,7 @@
         "created_at": "2026-12-09T04:45:26Z",
         "draft": false,
         "html_url": "https://github.com/OpenRailAssociation/netzgrafik-editor-frontend/pull/1607",
-        "merge_commit_sha": "1bf923966bb52b21e7992c10ef6895c62117e718",
+        "merge_commit_sha": "3e81b21604ebcfffb419742f54fe53a99a5eb119",
         "merged_at": null,
         "number": 1607,
         "state": "open",
@@ -436,16 +436,16 @@
             }
           }
         },
-        "closed_at": null,
+        "closed_at": "2026-12-17T08:28:05Z",
         "created_at": "2026-12-09T11:27:34Z",
         "draft": false,
         "html_url": "https://github.com/OpenRailAssociation/netzgrafik-editor-frontend/pull/1609",
-        "merge_commit_sha": "a9485bab74ac23a015ae59fff0e29afd39d6f29e",
-        "merged_at": null,
+        "merge_commit_sha": "5c8b51e0c37debad45781f9d85e5e51a446887f8",
+        "merged_at": "2026-12-17T08:28:05Z",
         "number": 1609,
-        "state": "open",
+        "state": "closed",
         "title": "perf(models): resolve trainrun section port once per lookup",
-        "updated_at": "2026-12-11T10:31:41Z"
+        "updated_at": "2026-12-17T08:28:05Z"
       },
       "repo": "OpenRailAssociation/netzgrafik-editor-frontend"
     },
@@ -465,12 +465,12 @@
         "created_at": "2026-12-09T19:41:18Z",
         "draft": false,
         "html_url": "https://github.com/OpenRailAssociation/netzgrafik-editor-frontend/pull/1613",
-        "merge_commit_sha": "1749f17644314b4216bf505226b0381b5c9560f5",
+        "merge_commit_sha": "50a33a593244249ae6b18a65320ee5bd54b09e7d",
         "merged_at": null,
         "number": 1613,
         "state": "open",
         "title": "feat(analytics): support independent OD search objectives",
-        "updated_at": "2026-12-16T10:37:08Z"
+        "updated_at": "2026-12-17T09:06:28Z"
       },
       "repo": "OpenRailAssociation/netzgrafik-editor-frontend"
     },
@@ -490,7 +490,7 @@
         "created_at": "2026-12-10T00:00:37Z",
         "draft": false,
         "html_url": "https://github.com/OpenRailAssociation/netzgrafik-editor-frontend/pull/1615",
-        "merge_commit_sha": "de51e20e14443433f1925f9b6e752a50aef9eb35",
+        "merge_commit_sha": "f3b99bfca02cda6015adc8c167ff088d75cd6017",
         "merged_at": null,
         "number": 1615,
         "state": "open",
@@ -515,12 +515,37 @@
         "created_at": "2026-12-10T02:44:03Z",
         "draft": false,
         "html_url": "https://github.com/OpenRailAssociation/netzgrafik-editor-frontend/pull/1616",
-        "merge_commit_sha": "20bd5abc72afcbf5600162f9b81b41b3ca603d0a",
+        "merge_commit_sha": "6c91245626bad6454edd9f22a44c8d14a29f44d8",
         "merged_at": null,
         "number": 1616,
         "state": "open",
         "title": "refactor(services): consolidate missing transition repair",
         "updated_at": "2026-12-11T10:05:57Z"
+      },
+      "repo": "OpenRailAssociation/netzgrafik-editor-frontend"
+    },
+    "OpenRailAssociation/netzgrafik-editor-frontend#1629": {
+      "enrichment": {
+        "initial": "curated"
+      },
+      "pr": {
+        "base": {
+          "repo": {
+            "owner": {
+              "login": "OpenRailAssociation"
+            }
+          }
+        },
+        "closed_at": null,
+        "created_at": "2026-12-17T15:29:28Z",
+        "draft": false,
+        "html_url": "https://github.com/OpenRailAssociation/netzgrafik-editor-frontend/pull/1629",
+        "merge_commit_sha": "20e15d5929d53a977522d68fafeef6fa0aa9ba26",
+        "merged_at": null,
+        "number": 1629,
+        "state": "open",
+        "title": "fix(search): fix search input layout on narrow screens",
+        "updated_at": "2026-12-17T15:34:50Z"
       },
       "repo": "OpenRailAssociation/netzgrafik-editor-frontend"
     },
@@ -690,7 +715,7 @@
         "created_at": "2026-09-21T12:52:36Z",
         "draft": false,
         "html_url": "https://github.com/apple/container/pull/2292",
-        "merge_commit_sha": "85ff1a86356cd26f64a5c4366513fc6daa9213ba",
+        "merge_commit_sha": "e2fa2a3beca11f0a768eb8cccdc83e15ef92a716",
         "merged_at": null,
         "number": 2292,
         "state": "open",
@@ -740,7 +765,7 @@
         "created_at": "2026-11-29T18:23:13Z",
         "draft": false,
         "html_url": "https://github.com/archesproject/arches/pull/13161",
-        "merge_commit_sha": "a52aa11211cbd942e428dbd1a09ed6cb1c9ef086",
+        "merge_commit_sha": "2743229c2bde2bc2abd80c59290a461f6699f790",
         "merged_at": null,
         "number": 13161,
         "state": "open",
@@ -765,7 +790,7 @@
         "created_at": "2026-10-27T01:29:36Z",
         "draft": false,
         "html_url": "https://github.com/aws/aws-lc/pull/3700",
-        "merge_commit_sha": "9670b2b3e682eb4082798249c0f2be2f0b2780da",
+        "merge_commit_sha": "33d2f8bc34da26c9839c95ccb58fffc31261cd07",
         "merged_at": null,
         "number": 3700,
         "state": "open",
@@ -842,7 +867,7 @@
         "created_at": "2026-10-08T19:48:23Z",
         "draft": false,
         "html_url": "https://github.com/bloomberg/bde/pull/319",
-        "merge_commit_sha": "48e4cd7ebae05e6ff0fb8f60c6f643ebc6e8b43b",
+        "merge_commit_sha": "6777045bb424d74ec9dba8a7f07b3c21f3b60a7d",
         "merged_at": null,
         "number": 319,
         "state": "open",
@@ -992,7 +1017,7 @@
         "created_at": "2026-12-16T11:17:18Z",
         "draft": false,
         "html_url": "https://github.com/dhis2/dhis2-core/pull/26715",
-        "merge_commit_sha": "be44d33fde9381b7a42655bf92cc252053576f1c",
+        "merge_commit_sha": "d3470285d5b3151caff384aa4e91a20e0abed6c8",
         "merged_at": null,
         "number": 26715,
         "state": "open",
@@ -1042,7 +1067,7 @@
         "created_at": "2026-11-28T12:54:47Z",
         "draft": false,
         "html_url": "https://github.com/ecmwf/eccodes/pull/737",
-        "merge_commit_sha": "67c7d4e644698069cf7fe41511cf35f416dda48c",
+        "merge_commit_sha": "509e24fa6b9370b414025dd68ad73bebee217ced",
         "merged_at": null,
         "number": 737,
         "state": "open",
@@ -1117,12 +1142,37 @@
         "created_at": "2026-12-16T11:04:51Z",
         "draft": false,
         "html_url": "https://github.com/finos/common-domain-model/pull/5487",
-        "merge_commit_sha": "a2fed50c4cb643b932ac617f674f0314e1db1247",
+        "merge_commit_sha": "5eb8af092cd60838eb6af9ee86928039b5656b5e",
         "merged_at": null,
         "number": 5487,
         "state": "open",
         "title": "Fix RoundToNearest for non-terminating decimal quotients",
-        "updated_at": "2026-12-16T11:16:27Z"
+        "updated_at": "2026-12-18T02:14:27Z"
+      },
+      "repo": "finos/common-domain-model"
+    },
+    "finos/common-domain-model#5495": {
+      "enrichment": {
+        "initial": "curated"
+      },
+      "pr": {
+        "base": {
+          "repo": {
+            "owner": {
+              "login": "finos"
+            }
+          }
+        },
+        "closed_at": null,
+        "created_at": "2026-12-17T23:26:29Z",
+        "draft": false,
+        "html_url": "https://github.com/finos/common-domain-model/pull/5495",
+        "merge_commit_sha": "b4f5dd8c5bce8aeaa6b06751046ac3520a854ebc",
+        "merged_at": null,
+        "number": 5495,
+        "state": "open",
+        "title": "Enrollment in the specification process",
+        "updated_at": "2026-12-17T23:27:08Z"
       },
       "repo": "finos/common-domain-model"
     },
@@ -1190,7 +1240,7 @@
         "created_at": "2026-12-14T20:09:04Z",
         "draft": false,
         "html_url": "https://github.com/gisktzh/gb3-web_ui/pull/939",
-        "merge_commit_sha": "01d214df8c7bd169c1947588f328e32119e520ea",
+        "merge_commit_sha": null,
         "merged_at": null,
         "number": 939,
         "state": "open",
@@ -1240,7 +1290,7 @@
         "created_at": "2026-12-06T09:42:39Z",
         "draft": false,
         "html_url": "https://github.com/interuss/dss/pull/2200",
-        "merge_commit_sha": "56e9427e3c85cfc9c1799c854093d77cebad622e",
+        "merge_commit_sha": "30ff04f37d1d097cd5f4ca503b337b1dad1f637a",
         "merged_at": null,
         "number": 2200,
         "state": "open",
@@ -1419,12 +1469,12 @@
         "created_at": "2026-11-23T15:17:52Z",
         "draft": false,
         "html_url": "https://github.com/netbox-community/netbox-operator/pull/675",
-        "merge_commit_sha": "cbef33bbb2750b32b6a559c3504faf9220b43f24",
+        "merge_commit_sha": "3c3b0c35371ab0cb8d033e9681492416f032c46c",
         "merged_at": null,
         "number": 675,
         "state": "open",
         "title": "fix: prevent Claim cleanup from deleting unrelated resources",
-        "updated_at": "2026-11-25T09:58:16Z"
+        "updated_at": "2026-12-17T16:28:19Z"
       },
       "repo": "netbox-community/netbox-operator"
     },
@@ -1444,7 +1494,7 @@
         "created_at": "2026-10-22T02:34:41Z",
         "draft": false,
         "html_url": "https://github.com/nginx/nginx/pull/1889",
-        "merge_commit_sha": "9d545fb4ff991376dfbc8d3930fa4fc82eb5520c",
+        "merge_commit_sha": "b6fd6d11190a9c65f47b9dfef513c3b4279e8948",
         "merged_at": null,
         "number": 1889,
         "state": "open",
@@ -1569,7 +1619,7 @@
         "created_at": "2026-10-07T16:29:38Z",
         "draft": false,
         "html_url": "https://github.com/opencv/opencv/pull/30177",
-        "merge_commit_sha": "799fd37136a72dc1540f396c1e96529375a12ee4",
+        "merge_commit_sha": "0dbbbf338b7b3022f627cab9a4bdbe257abd619e",
         "merged_at": null,
         "number": 30177,
         "state": "open",
@@ -1617,7 +1667,7 @@
         "created_at": "2026-12-15T14:59:51Z",
         "draft": false,
         "html_url": "https://github.com/opencv/opencv_extra/pull/1519",
-        "merge_commit_sha": "509718488eddee6990e908d21f9c6f9ce170951b",
+        "merge_commit_sha": "726bb39ef8b64a2fd2d310eb33af7099e11113e1",
         "merged_at": null,
         "number": 1519,
         "state": "open",
@@ -1993,12 +2043,12 @@
         "created_at": "2026-12-03T07:42:30Z",
         "draft": false,
         "html_url": "https://github.com/quickfix-j/quickfixj/pull/1396",
-        "merge_commit_sha": "58ea432f9a42f1e610ff7fbb5a4af9f8a76292b1",
+        "merge_commit_sha": "3eef8ef36c8fda86b4b8b1ac7ded2b1778df14e2",
         "merged_at": null,
         "number": 1396,
         "state": "open",
         "title": "Fix repeating group count changes affecting cloned messages",
-        "updated_at": "2026-12-03T08:57:37Z"
+        "updated_at": "2026-12-17T15:12:21Z"
       },
       "repo": "quickfix-j/quickfixj"
     },
@@ -2018,7 +2068,7 @@
         "created_at": "2026-12-03T07:42:44Z",
         "draft": false,
         "html_url": "https://github.com/quickfix-j/quickfixj/pull/1397",
-        "merge_commit_sha": "f64b4c87e78ca63ea1d59ff2b89b0cb44d69f258",
+        "merge_commit_sha": "98385dfb75a318c78c815d1040720e877dc09ee9",
         "merged_at": null,
         "number": 1397,
         "state": "open",
@@ -2043,7 +2093,7 @@
         "created_at": "2026-12-03T23:11:27Z",
         "draft": false,
         "html_url": "https://github.com/quickfix-j/quickfixj/pull/1398",
-        "merge_commit_sha": "507c1afc00612d642536bc4843b418e7d9fab83f",
+        "merge_commit_sha": "2597242256a786bbae5d24157d76f9d724d9bb71",
         "merged_at": null,
         "number": 1398,
         "state": "open",
@@ -2068,7 +2118,7 @@
         "created_at": "2026-12-03T23:11:30Z",
         "draft": false,
         "html_url": "https://github.com/quickfix-j/quickfixj/pull/1399",
-        "merge_commit_sha": "3ef88245bf68fc1a5c8e7053f6c21fb9001e95c7",
+        "merge_commit_sha": "e0d6f6de147cf4703bdb1e6a0ef2fe8332df1e25",
         "merged_at": null,
         "number": 1399,
         "state": "open",
@@ -2093,7 +2143,7 @@
         "created_at": "2026-11-02T00:21:00Z",
         "draft": false,
         "html_url": "https://github.com/rack/rack/pull/2549",
-        "merge_commit_sha": "f1cb6faff10ce0394108062682bf50bb6a191424",
+        "merge_commit_sha": "b2d21702fc95eb120356d6343448484710d3211a",
         "merged_at": null,
         "number": 2549,
         "state": "open",
@@ -2118,7 +2168,7 @@
         "created_at": "2026-11-28T06:29:44Z",
         "draft": false,
         "html_url": "https://github.com/rdkit/rdkit/pull/9932",
-        "merge_commit_sha": "7a184c14e22718a3ae5e91c93b8ac1a8af9c773b",
+        "merge_commit_sha": "b13a65a8deabea7e7d8fa47c9771f2e1f50894d5",
         "merged_at": null,
         "number": 9932,
         "state": "open",
@@ -2143,7 +2193,7 @@
         "created_at": "2026-11-13T17:01:06Z",
         "draft": false,
         "html_url": "https://github.com/root-project/root/pull/24147",
-        "merge_commit_sha": "262ee588811b9b9276a2c706c01eb2f4d4837c0b",
+        "merge_commit_sha": "5be078fb3c078cb56e51790668d300210ca023f0",
         "merged_at": null,
         "number": 24147,
         "state": "open",
@@ -2243,7 +2293,7 @@
         "created_at": "2026-09-21T17:16:56Z",
         "draft": false,
         "html_url": "https://github.com/scipy/scipy/pull/26226",
-        "merge_commit_sha": "ad2372920e35dd78be64e9e5d7a878d6778def60",
+        "merge_commit_sha": "3b99452af3310b44c7a80058135b830b61f55d52",
         "merged_at": null,
         "number": 26226,
         "state": "open",
@@ -2642,6 +2692,31 @@
         "state": "closed",
         "title": "Fix selection extender activation for an already open project",
         "updated_at": "2026-12-15T06:19:36Z"
+      },
+      "repo": "teksi/wastewater"
+    },
+    "teksi/wastewater#1302": {
+      "enrichment": {
+        "initial": "curated"
+      },
+      "pr": {
+        "base": {
+          "repo": {
+            "owner": {
+              "login": "teksi"
+            }
+          }
+        },
+        "closed_at": null,
+        "created_at": "2026-12-17T16:43:22Z",
+        "draft": false,
+        "html_url": "https://github.com/teksi/wastewater/pull/1302",
+        "merge_commit_sha": "719cb3206e9f05ccb93e91ecbc8853b6aa1c68cf",
+        "merged_at": null,
+        "number": 1302,
+        "state": "open",
+        "title": "Fix duplicate logging after plugin reload",
+        "updated_at": "2026-12-17T16:43:57Z"
       },
       "repo": "teksi/wastewater"
     },
