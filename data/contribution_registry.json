@@ -445,7 +445,7 @@
         "number": 1609,
         "state": "closed",
         "title": "perf(models): resolve trainrun section port once per lookup",
-        "updated_at": "2026-12-17T08:28:05Z"
+        "updated_at": "2026-12-18T08:29:10Z"
       },
       "repo": "OpenRailAssociation/netzgrafik-editor-frontend"
     },
@@ -465,7 +465,7 @@
         "created_at": "2026-12-09T19:41:18Z",
         "draft": false,
         "html_url": "https://github.com/OpenRailAssociation/netzgrafik-editor-frontend/pull/1613",
-        "merge_commit_sha": "50a33a593244249ae6b18a65320ee5bd54b09e7d",
+        "merge_commit_sha": "e0c5b20198256c114f5e6d25aacb6733bd1a4a4b",
         "merged_at": null,
         "number": 1613,
         "state": "open",
@@ -490,7 +490,7 @@
         "created_at": "2026-12-10T00:00:37Z",
         "draft": false,
         "html_url": "https://github.com/OpenRailAssociation/netzgrafik-editor-frontend/pull/1615",
-        "merge_commit_sha": "f3b99bfca02cda6015adc8c167ff088d75cd6017",
+        "merge_commit_sha": "b52e787dbd7dad6094b2d12163c055ad8856c7d2",
         "merged_at": null,
         "number": 1615,
         "state": "open",
@@ -536,16 +536,16 @@
             }
           }
         },
-        "closed_at": null,
+        "closed_at": "2026-12-18T09:23:40Z",
         "created_at": "2026-12-17T15:29:28Z",
         "draft": false,
         "html_url": "https://github.com/OpenRailAssociation/netzgrafik-editor-frontend/pull/1629",
-        "merge_commit_sha": "20e15d5929d53a977522d68fafeef6fa0aa9ba26",
-        "merged_at": null,
+        "merge_commit_sha": "90f227e3ee16502360eb1fb67270a1a8e7626e6a",
+        "merged_at": "2026-12-18T09:23:40Z",
         "number": 1629,
-        "state": "open",
+        "state": "closed",
         "title": "fix(search): fix search input layout on narrow screens",
-        "updated_at": "2026-12-17T15:34:50Z"
+        "updated_at": "2026-12-18T09:41:58Z"
       },
       "repo": "OpenRailAssociation/netzgrafik-editor-frontend"
     },
@@ -770,7 +770,7 @@
         "number": 13161,
         "state": "open",
         "title": "Fix repeated JSON-LD block imports",
-        "updated_at": "2026-11-29T18:36:19Z"
+        "updated_at": "2026-12-18T17:17:41Z"
       },
       "repo": "archesproject/arches"
     },
@@ -1017,7 +1017,7 @@
         "created_at": "2026-12-16T11:17:18Z",
         "draft": false,
         "html_url": "https://github.com/dhis2/dhis2-core/pull/26715",
-        "merge_commit_sha": "d3470285d5b3151caff384aa4e91a20e0abed6c8",
+        "merge_commit_sha": "2ffd3605bdd68fcf2690e2c1b497a68b95f7f269",
         "merged_at": null,
         "number": 26715,
         "state": "open",
@@ -1067,12 +1067,12 @@
         "created_at": "2026-11-28T12:54:47Z",
         "draft": false,
         "html_url": "https://github.com/ecmwf/eccodes/pull/737",
-        "merge_commit_sha": "509e24fa6b9370b414025dd68ad73bebee217ced",
+        "merge_commit_sha": "e3a3e59f95a6e666aba6a3f9a84a3f47eeecf9b1",
         "merged_at": null,
         "number": 737,
         "state": "open",
         "title": "Improve GRIB parameter concept lookup performance",
-        "updated_at": "2026-12-08T23:38:45Z"
+        "updated_at": "2026-12-18T06:49:35Z"
       },
       "repo": "ecmwf/eccodes"
     },
@@ -1286,16 +1286,16 @@
             }
           }
         },
-        "closed_at": null,
+        "closed_at": "2026-12-18T16:34:00Z",
         "created_at": "2026-12-06T09:42:39Z",
         "draft": false,
         "html_url": "https://github.com/interuss/dss/pull/2200",
-        "merge_commit_sha": "30ff04f37d1d097cd5f4ca503b337b1dad1f637a",
+        "merge_commit_sha": "df9d803c17f25a1df2e150ef36ffae3407b28251",
         "merged_at": null,
         "number": 2200,
-        "state": "open",
+        "state": "closed",
         "title": "[rid] Avoid counting existing subscriptions as new capacity on update",
-        "updated_at": "2026-12-15T09:27:52Z"
+        "updated_at": "2026-12-18T16:34:00Z"
       },
       "repo": "interuss/dss"
     },
