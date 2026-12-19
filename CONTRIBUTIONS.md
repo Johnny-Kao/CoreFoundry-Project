@@ -4,9 +4,9 @@ A live public record of upstream open-source work tracked by CoreFoundry.
 
 PR totals below track the authored-PR ledger and existing separate integrations; external governance co-authorship and review credit are listed separately.
 
-**Merged:** 46 · **Integrated separately:** 3 · **Open:** 54 · **Draft:** 1 · **Closed:** 15
+**Merged:** 47 · **Integrated separately:** 3 · **Open:** 53 · **Draft:** 1 · **Closed:** 15
 
-> **Last synchronized:** 2026-12-18 17:21 UTC
+> **Last synchronized:** 2026-12-19 05:26 UTC
 
 ## Record and attribution
 
@@ -23,6 +23,7 @@ CoreFoundry records **original engineering work and verified upstream outcomes**
 
 | Project / PR | Status | Engineering contribution | Evidence / impact |
 |---|---|---|---|
+| **[archesproject/arches #13161](https://github.com/archesproject/arches/pull/13161)** | ✅ Merged | Deduplicate each graph/block pair during JSON-LD ZIP imports | Two resources in one block dropped from four to two processing operations. |
 | **[OpenRailAssociation/netzgrafik-editor-frontend #1629](https://github.com/OpenRailAssociation/netzgrafik-editor-frontend/pull/1629)** | ✅ Merged | Proposes setting min-width: 0 on Node and Trainrun search inputs | 672 unit tests pass; 2 narrow-screen regression tests fail without fix |
 | **[OpenRailAssociation/netzgrafik-editor-frontend #1609](https://github.com/OpenRailAssociation/netzgrafik-editor-frontend/pull/1609)** | ✅ Merged | Proposed caching each port lookup outside repeated transition searches | 230-port lookup benchmark: 214.5 ms to 5.9 ms (-97.2%) |
 | **[vulnerability-lookup/vulnerability-lookup #882](https://github.com/vulnerability-lookup/vulnerability-lookup/pull/882)** | ✅ Merged | Proposes applying disclosure restrictions after Markdown rendering with the existing HTML sanitizer. | 3,439 staging regression tests passed. |
@@ -71,7 +72,6 @@ CoreFoundry records **original engineering work and verified upstream outcomes**
 | **[scipy/scipy #26225](https://github.com/scipy/scipy/pull/26225)** | ✅ Merged | Initialized bracketing-solver iteration counts on early-return paths | Correct zero-iteration solver statistics |
 | **[bloomberg/bde #317](https://github.com/bloomberg/bde/pull/317)** | ✅ Integrated | Avoided repeated path-length scans in appendRaw and popLeaf. | 14–65% lower appendRaw latency; 38–73% lower popLeaf latency in microbenchmarks. |
 | **[bloomberg/bde #315](https://github.com/bloomberg/bde/pull/315)** | ✅ Integrated | Removed AIX-only semaphore policy macros while retaining other platform policies. | Linux/macOS policy and contention checks reported; separately integrated upstream. |
-| **[archesproject/arches #13161](https://github.com/archesproject/arches/pull/13161)** | 🟢 Open | Deduplicate each graph/block pair during JSON-LD ZIP imports | Two resources in one block dropped from four to two processing operations. |
 | **[ecmwf/eccodes #737](https://github.com/ecmwf/eccodes/pull/737)** | 🟢 Open | Proposes an automatic index to narrow concept rule scans using known parameter keys. | Long-running workload, 1 thread: 165.82→81.91 s CPU for 241,152 messages. |
 | **[finos/common-domain-model #5487](https://github.com/finos/common-domain-model/pull/5487)** | 🟢 Open | Proposes applying rounding directly during division for non-terminating quotients. | Proposed; Maven builds passed Java 21 on Linux/Windows, 1,457 tests each, zero failures/errors. |
 | **[finos/common-domain-model #5495](https://github.com/finos/common-domain-model/pull/5495)** | 🟢 Open | Proposed enrollment through submitted participation, license, governance, and conduct agreements | Netlify deploy preview was ready for commit c09e115674d7205c3f9626218a38bc12098f3b18 |
