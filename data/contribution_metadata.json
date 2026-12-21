@@ -1024,6 +1024,15 @@
       "source_urls": [
         "https://github.com/OpenRailAssociation/netzgrafik-editor-frontend/pull/1629"
       ]
+    },
+    "geodynamics/aspect#7512": {
+      "what_it_is": "Tian 2019 reaction-model water mass conservation",
+      "what_changed": "Propose correcting water release to transfer fluid while conserving an 11% total.",
+      "evidence": "Updated test: 11% bound becomes 10% solid and 11% total after reaction.",
+      "why_it_matters": "Prevents mixed reference percentages from miscalculating released fluid.",
+      "source_urls": [
+        "https://github.com/geodynamics/aspect/pull/7512"
+      ]
     }
   },
   "credited_integrations": [
