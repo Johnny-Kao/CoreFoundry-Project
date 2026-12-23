@@ -1033,6 +1033,15 @@
       "source_urls": [
         "https://github.com/geodynamics/aspect/pull/7512"
       ]
+    },
+    "archesproject/arches#13287": {
+      "what_it_is": "EDTF interval matching in selected date-field searches",
+      "what_changed": "Proposes matching overlapping EDTF intervals only within the selected date field.",
+      "evidence": "Regression coverage includes overlaps, exact dates, non-overlaps, and date-field filtering.",
+      "why_it_matters": "Prevents qualifying resources from being omitted by an overlapping EDTF search range.",
+      "source_urls": [
+        "https://github.com/archesproject/arches/pull/13287"
+      ]
     }
   },
   "credited_integrations": [

@@ -290,7 +290,7 @@
         "created_at": "2026-11-29T10:46:37Z",
         "draft": false,
         "html_url": "https://github.com/MPAS-Dev/MPAS-Model/pull/1550",
-        "merge_commit_sha": "3548811ae7019a2d0446043c71765b5a3c709cca",
+        "merge_commit_sha": "2b2d29c03199b92507cf8743031b8bb4c90857c8",
         "merged_at": null,
         "number": 1550,
         "state": "open",
@@ -340,7 +340,7 @@
         "created_at": "2026-11-07T11:56:58Z",
         "draft": false,
         "html_url": "https://github.com/OpenCPN/OpenCPN/pull/5522",
-        "merge_commit_sha": "cd7775b38a0dcfb23ef899d0c36fd7584d0388b0",
+        "merge_commit_sha": "bf2ca1c3a1165218fdf15093b7eefc12df0f9589",
         "merged_at": null,
         "number": 5522,
         "state": "open",
@@ -774,6 +774,31 @@
       },
       "repo": "archesproject/arches"
     },
+    "archesproject/arches#13287": {
+      "enrichment": {
+        "initial": "curated"
+      },
+      "pr": {
+        "base": {
+          "repo": {
+            "owner": {
+              "login": "archesproject"
+            }
+          }
+        },
+        "closed_at": null,
+        "created_at": "2026-12-22T21:57:12Z",
+        "draft": false,
+        "html_url": "https://github.com/archesproject/arches/pull/13287",
+        "merge_commit_sha": "069be0877b9fbbd977f152bb04097f82396f50d2",
+        "merged_at": null,
+        "number": 13287,
+        "state": "open",
+        "title": "Fix missing EDTF intervals in selected date field searches",
+        "updated_at": "2026-12-22T22:05:52Z"
+      },
+      "repo": "archesproject/arches"
+    },
     "aws/aws-lc#3700": {
       "enrichment": {
         "initial": "completed"
@@ -790,12 +815,12 @@
         "created_at": "2026-10-27T01:29:36Z",
         "draft": false,
         "html_url": "https://github.com/aws/aws-lc/pull/3700",
-        "merge_commit_sha": "bc621e1332eb1bb252214a94e536c24896a508c6",
+        "merge_commit_sha": "99e6f2c71bc485511247a6abb1880ea91028ef8a",
         "merged_at": null,
         "number": 3700,
         "state": "open",
         "title": "crypto: Avoid read locks on the Linux fork-generation fast path",
-        "updated_at": "2026-12-16T22:50:27Z"
+        "updated_at": "2026-12-22T23:19:46Z"
       },
       "repo": "aws/aws-lc"
     },
@@ -867,7 +892,7 @@
         "created_at": "2026-10-08T19:48:23Z",
         "draft": false,
         "html_url": "https://github.com/bloomberg/bde/pull/319",
-        "merge_commit_sha": "9dae9a8ba074b2dbf193d2942430f0f8f2f808d4",
+        "merge_commit_sha": "f24e00402d490bd58e0b7a442f76cc42ee9f644a",
         "merged_at": null,
         "number": 319,
         "state": "open",
@@ -892,7 +917,7 @@
         "created_at": "2026-10-03T19:54:28Z",
         "draft": false,
         "html_url": "https://github.com/bloomberg/blazingmq/pull/1803",
-        "merge_commit_sha": "30ebd4789cdfda7c14c2c134827516a0187725f9",
+        "merge_commit_sha": "ab1737fe9a89e80f94c443c5dc51470d4d2e11bd",
         "merged_at": null,
         "number": 1803,
         "state": "open",
@@ -917,7 +942,7 @@
         "created_at": "2026-10-03T20:11:57Z",
         "draft": false,
         "html_url": "https://github.com/bloomberg/blazingmq/pull/1806",
-        "merge_commit_sha": "4e944bb5886fded4bf8782e14a82f99d5cb55e72",
+        "merge_commit_sha": "ea72a303da2c21b73a9665c499b911c4f03c24a8",
         "merged_at": null,
         "number": 1806,
         "state": "open",
@@ -1013,16 +1038,16 @@
             }
           }
         },
-        "closed_at": null,
+        "closed_at": "2026-12-22T16:34:36Z",
         "created_at": "2026-12-16T11:17:18Z",
         "draft": false,
         "html_url": "https://github.com/dhis2/dhis2-core/pull/26715",
-        "merge_commit_sha": "aab91d8a37abca2bf7f117836af3cacb3cf01781",
-        "merged_at": null,
+        "merge_commit_sha": "2283fd05c13d5178d056ae7846f790bd35710425",
+        "merged_at": "2026-12-22T16:34:36Z",
         "number": 26715,
-        "state": "open",
+        "state": "closed",
         "title": "perf: Avoid redundant value CTE joins in program indicators",
-        "updated_at": "2026-12-22T06:46:37Z"
+        "updated_at": "2026-12-22T21:42:08Z"
       },
       "repo": "dhis2/dhis2-core"
     },
@@ -1142,7 +1167,7 @@
         "created_at": "2026-12-16T11:04:51Z",
         "draft": false,
         "html_url": "https://github.com/finos/common-domain-model/pull/5487",
-        "merge_commit_sha": "5eb8af092cd60838eb6af9ee86928039b5656b5e",
+        "merge_commit_sha": "fa7daf5e2c470c465aefe35630a5c5468c9b4ffe",
         "merged_at": null,
         "number": 5487,
         "state": "open",
@@ -1167,7 +1192,7 @@
         "created_at": "2026-12-17T23:26:29Z",
         "draft": false,
         "html_url": "https://github.com/finos/common-domain-model/pull/5495",
-        "merge_commit_sha": "b4f5dd8c5bce8aeaa6b06751046ac3520a854ebc",
+        "merge_commit_sha": "e04934c9cc3afe17ccab6680b863eab4767c0f0a",
         "merged_at": null,
         "number": 5495,
         "state": "open",
@@ -1211,16 +1236,16 @@
             }
           }
         },
-        "closed_at": null,
+        "closed_at": "2026-12-22T21:12:09Z",
         "created_at": "2026-11-25T16:39:06Z",
         "draft": false,
         "html_url": "https://github.com/geodynamics/aspect/pull/7485",
-        "merge_commit_sha": "7691db696092757c5eae7af65f71afb75043930a",
-        "merged_at": null,
+        "merge_commit_sha": "e06719a2808c149593cfbe05b0d5e9fc60381faf",
+        "merged_at": "2026-12-22T21:12:09Z",
         "number": 7485,
-        "state": "open",
+        "state": "closed",
         "title": "Fix water mass conservation in the zero solubility model",
-        "updated_at": "2026-12-21T15:43:52Z"
+        "updated_at": "2026-12-22T21:40:04Z"
       },
       "repo": "geodynamics/aspect"
     },
@@ -1240,7 +1265,7 @@
         "created_at": "2026-12-20T23:31:02Z",
         "draft": false,
         "html_url": "https://github.com/geodynamics/aspect/pull/7512",
-        "merge_commit_sha": "a6efa6f37044108b7b04e8e71342606aa0d8ff57",
+        "merge_commit_sha": "96f4f268d549d50b64434d4c4750f6ad92565207",
         "merged_at": null,
         "number": 7512,
         "state": "open",
@@ -1519,7 +1544,7 @@
         "created_at": "2026-10-22T02:34:41Z",
         "draft": false,
         "html_url": "https://github.com/nginx/nginx/pull/1889",
-        "merge_commit_sha": "fb2b002fd7ecd9bffafb280a547bca0496747df2",
+        "merge_commit_sha": "24338a005d3e382036503d9eedcc30e9080531b6",
         "merged_at": null,
         "number": 1889,
         "state": "open",
@@ -1644,12 +1669,12 @@
         "created_at": "2026-10-07T16:29:38Z",
         "draft": false,
         "html_url": "https://github.com/opencv/opencv/pull/30177",
-        "merge_commit_sha": "87b7985d240652775db1704c6e7e7b3b3d0b5762",
+        "merge_commit_sha": "09e3cf8008432b4f007a1f63fe4ef61453aaf8b0",
         "merged_at": null,
         "number": 30177,
         "state": "open",
         "title": "videoio: add zero-copy BGRA retrieval for AVFoundation 🤖🤖🤖",
-        "updated_at": "2026-12-15T15:00:19Z"
+        "updated_at": "2026-12-23T03:43:35Z"
       },
       "repo": "opencv/opencv"
     },
@@ -2193,7 +2218,7 @@
         "created_at": "2026-11-28T06:29:44Z",
         "draft": false,
         "html_url": "https://github.com/rdkit/rdkit/pull/9932",
-        "merge_commit_sha": "b6375488f6a5b59d287c3d09e0688a002e3ff6d2",
+        "merge_commit_sha": "0381df6c031df7a900a7b204e6214db563f29fb7",
         "merged_at": null,
         "number": 9932,
         "state": "open",
@@ -2218,7 +2243,7 @@
         "created_at": "2026-11-13T17:01:06Z",
         "draft": false,
         "html_url": "https://github.com/root-project/root/pull/24147",
-        "merge_commit_sha": "e256cc10d7353118077e9b1e528fb81222128d5d",
+        "merge_commit_sha": "e9769399833c2f6e544eaa8b820e50b5dccecb57",
         "merged_at": null,
         "number": 24147,
         "state": "open",
@@ -2318,7 +2343,7 @@
         "created_at": "2026-09-21T17:16:56Z",
         "draft": false,
         "html_url": "https://github.com/scipy/scipy/pull/26226",
-        "merge_commit_sha": "b4ae12c45df2ecbb6519da12dd7da8dcf78fdb5d",
+        "merge_commit_sha": "cfe07d3bf3faa88274e54d22a69aca1eb0994ac5",
         "merged_at": null,
         "number": 26226,
         "state": "open",
@@ -2513,7 +2538,7 @@
         "created_at": "2026-12-02T14:03:30Z",
         "draft": false,
         "html_url": "https://github.com/teksi/wastewater/pull/1278",
-        "merge_commit_sha": "55b56bb89afbc860a6034fb91d0a6af53792c560",
+        "merge_commit_sha": "64ae96162e022c154f4590ce732f6d4c2736d0a6",
         "merged_at": null,
         "number": 1278,
         "state": "open",
@@ -2538,7 +2563,7 @@
         "created_at": "2026-12-02T22:30:32Z",
         "draft": false,
         "html_url": "https://github.com/teksi/wastewater/pull/1280",
-        "merge_commit_sha": "5b08b272c52508aa4562b8a610c918f95c6fdca5",
+        "merge_commit_sha": "50fc33e2b5bb3149f5aa18f9f24c96a989fd1694",
         "merged_at": null,
         "number": 1280,
         "state": "open",
@@ -2588,7 +2613,7 @@
         "created_at": "2026-12-03T11:43:42Z",
         "draft": false,
         "html_url": "https://github.com/teksi/wastewater/pull/1283",
-        "merge_commit_sha": "c83d5106b866d7374fe0e978996551beff1023ae",
+        "merge_commit_sha": "ebab5f975b5c9a1d564b0b5929133ff616641c27",
         "merged_at": null,
         "number": 1283,
         "state": "open",
@@ -2613,7 +2638,7 @@
         "created_at": "2026-12-09T16:48:17Z",
         "draft": false,
         "html_url": "https://github.com/teksi/wastewater/pull/1288",
-        "merge_commit_sha": "7fab31ecb9d21825f5e3924738726e843c73c88e",
+        "merge_commit_sha": "3e54ef4a4eb78e5fba2b2efaca5e5bbb87e45579",
         "merged_at": null,
         "number": 1288,
         "state": "open",
@@ -2638,7 +2663,7 @@
         "created_at": "2026-12-09T20:33:10Z",
         "draft": false,
         "html_url": "https://github.com/teksi/wastewater/pull/1290",
-        "merge_commit_sha": "6899aaae564c560b066604502428e13d36a3bb22",
+        "merge_commit_sha": "77f7373c68805f0494f66f88b806effe5e9d9389",
         "merged_at": null,
         "number": 1290,
         "state": "open",
@@ -2663,7 +2688,7 @@
         "created_at": "2026-12-10T08:39:36Z",
         "draft": false,
         "html_url": "https://github.com/teksi/wastewater/pull/1293",
-        "merge_commit_sha": "180525b87a661cd1c288dd1a8cfaa252a632f84e",
+        "merge_commit_sha": "5809f3f1554857967dfd3738635ca77ec292e0c3",
         "merged_at": null,
         "number": 1293,
         "state": "open",
@@ -2688,7 +2713,7 @@
         "created_at": "2026-12-10T12:39:33Z",
         "draft": false,
         "html_url": "https://github.com/teksi/wastewater/pull/1294",
-        "merge_commit_sha": "2f60f52fbb7e27dc27b474aec83f27ddebeb8f81",
+        "merge_commit_sha": "0a6444770a542b2b39dc6390c2ddc5e5d1435225",
         "merged_at": null,
         "number": 1294,
         "state": "open",
@@ -2736,7 +2761,7 @@
         "created_at": "2026-12-17T16:43:22Z",
         "draft": false,
         "html_url": "https://github.com/teksi/wastewater/pull/1302",
-        "merge_commit_sha": "719cb3206e9f05ccb93e91ecbc8853b6aa1c68cf",
+        "merge_commit_sha": "a071afd86674a1dfc545068e51871e395b837b57",
         "merged_at": null,
         "number": 1302,
         "state": "open",
