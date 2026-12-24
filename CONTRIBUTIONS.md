@@ -6,7 +6,7 @@ PR totals below track the authored-PR ledger and existing separate integrations;
 
 **Merged:** 49 · **Integrated separately:** 3 · **Open:** 53 · **Draft:** 1 · **Closed:** 15
 
-> **Last synchronized:** 2026-12-23 06:16 UTC
+> **Last synchronized:** 2026-12-24 00:29 UTC
 
 ## Record and attribution
 
@@ -74,8 +74,8 @@ CoreFoundry records **original engineering work and verified upstream outcomes**
 | **[scipy/scipy #26225](https://github.com/scipy/scipy/pull/26225)** | ✅ Merged | Initialized bracketing-solver iteration counts on early-return paths | Correct zero-iteration solver statistics |
 | **[bloomberg/bde #317](https://github.com/bloomberg/bde/pull/317)** | ✅ Integrated | Avoided repeated path-length scans in appendRaw and popLeaf. | 14–65% lower appendRaw latency; 38–73% lower popLeaf latency in microbenchmarks. |
 | **[bloomberg/bde #315](https://github.com/bloomberg/bde/pull/315)** | ✅ Integrated | Removed AIX-only semaphore policy macros while retaining other platform policies. | Linux/macOS policy and contention checks reported; separately integrated upstream. |
-| **[opencv/opencv #30177](https://github.com/opencv/opencv/pull/30177)** | 🟢 Open | Added a macOS BGRA fast path with frame-lifetime handling. | Regression coverage added for repeated frame retrieval. |
 | **[aws/aws-lc #3700](https://github.com/aws/aws-lc/pull/3700)** | 🟢 Open | Used lock-free atomics for common fork-generation checks, preserving fallback behavior. | 14.5% lower RAND_bytes(32) time; 94.9% lower fork-check time in 4-thread tests. |
+| **[opencv/opencv #30177](https://github.com/opencv/opencv/pull/30177)** | 🟢 Open | Added a macOS BGRA fast path with frame-lifetime handling. | Regression coverage added for repeated frame retrieval. |
 | **[archesproject/arches #13287](https://github.com/archesproject/arches/pull/13287)** | 🟢 Open | Proposes matching overlapping EDTF intervals only within the selected date field. | Regression coverage includes overlaps, exact dates, non-overlaps, and date-field filtering. |
 | **[geodynamics/aspect #7512](https://github.com/geodynamics/aspect/pull/7512)** | 🟢 Open | Propose correcting water release to transfer fluid while conserving an 11% total. | Updated test: 11% bound becomes 10% solid and 11% total after reaction. |
 | **[ecmwf/eccodes #737](https://github.com/ecmwf/eccodes/pull/737)** | 🟢 Open | Proposes an automatic index to narrow concept rule scans using known parameter keys. | Long-running workload, 1 thread: 165.82→81.91 s CPU for 241,152 messages. |
