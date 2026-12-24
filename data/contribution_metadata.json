@@ -1172,9 +1172,9 @@
       "fix_url": "https://github.com/Lookyloo/lookyloo/commit/db20f3526b84e435761fa6b92b255101a95b27d9",
       "type": "security_vulnerability",
       "status": "fixed_upstream",
-      "credit": "Johnny Kao is formally credited as a Finder by CIRCL. This is discovery credit, not a claim of exclusive discovery or remediation authorship.",
-      "what_changed": "Johnny Kao discovered a resource consumption vulnerability affecting Lookyloo availability and received formal Finder credit from CIRCL.",
-      "evidence": "CVE-2026-159268 / GCVE-1-2026-20265; CVSS 4.0 6.9 (Medium), CWE-400. Fix in develop; v1.43.3 stable release pending as of 2026-12-24.",
+      "credit": "Johnny Kao is formally credited as a Finder by CIRCL. He discovered and reported the vulnerability, supplied remediation recommendations and independently validated the maintainer-authored fix locally. Exclusive discovery and patch authorship are not claimed.",
+      "what_changed": "Johnny Kao discovered and responsibly reported the vulnerability, proposed remediation and independently validated the upstream fix locally.",
+      "evidence": "CVE-2026-159268 / GCVE-1-2026-20265; CVSS 4.0 6.9 (Medium), CWE-400. Finder credit; fix verified locally, in develop; stable release pending (2026-12-24).",
       "source_urls": [
         "https://www.cve.org/CVERecord?id=CVE-2026-159268",
         "https://vulnerability.circl.lu/vuln/GCVE-1-2026-20265",
