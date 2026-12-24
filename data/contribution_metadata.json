@@ -1163,6 +1163,28 @@
         "https://github.com/Johnny-Kao/mpich-correctness-research/blob/c1ec2d32924cc824304e58a3e1dbff82b4be9a84/patches/p4-ucx-rma-need-sync.patch",
         "https://github.com/Johnny-Kao/mpich-correctness-research/blob/c1ec2d32924cc824304e58a3e1dbff82b4be9a84/tests/rma_flush_local.c"
       ]
+    },
+    {
+      "repo": "Lookyloo/lookyloo",
+      "number": 0,
+      "label": "CVE-2026-159268 — Lookyloo",
+      "url": "https://vulnerability.circl.lu/vuln/GCVE-1-2026-20265",
+      "fix_url": "https://github.com/Lookyloo/lookyloo/commit/db20f3526b84e435761fa6b92b255101a95b27d9",
+      "type": "security_vulnerability",
+      "status": "fixed_upstream",
+      "credit": "Johnny Kao is formally credited as a Finder by CIRCL. This is discovery credit, not a claim of exclusive discovery or remediation authorship.",
+      "what_changed": "Johnny Kao discovered a resource consumption vulnerability affecting Lookyloo availability and received formal Finder credit from CIRCL.",
+      "evidence": "CVE-2026-159268 / GCVE-1-2026-20265; CVSS 4.0 6.9 (Medium), CWE-400. Fix in develop; v1.43.3 stable release pending as of 2026-12-24.",
+      "source_urls": [
+        "https://www.cve.org/CVERecord?id=CVE-2026-159268",
+        "https://vulnerability.circl.lu/vuln/GCVE-1-2026-20265",
+        "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/159xxx/CVE-2026-159268.json",
+        "https://github.com/Lookyloo/lookyloo/commit/db20f3526b84e435761fa6b92b255101a95b27d9",
+        "https://github.com/Lookyloo/lookyloo/compare/db20f3526b84e435761fa6b92b255101a95b27d9...develop",
+        "https://github.com/Lookyloo/lookyloo/compare/db20f3526b84e435761fa6b92b255101a95b27d9...main",
+        "https://github.com/Lookyloo/lookyloo/releases",
+        "https://github.com/Lookyloo/lookyloo/releases/tag/v1.43.2"
+      ]
     }
   ],
   "governance_contributions": [

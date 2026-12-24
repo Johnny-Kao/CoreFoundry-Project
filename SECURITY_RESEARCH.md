@@ -114,3 +114,20 @@ The patch also updates the Swagger schema and adds regression tests covering bot
 **Report-to-fix:** 2 hours 5 minutes. **Report-to-advisory:** 2 hours 11 minutes. These durations follow the published GCVE timeline; they are not independent measurements by CoreFoundry.
 
 **Attribution and scope limits:** The public CVE/GCVE records credit Johnny Kao and Moe Jia (CoreFoundry Project), alongside Cédric Bonhomme and Claude Fable 5.2. This entry records the published credit and upstream disposition. It does not claim that CoreFoundry authored or merged the upstream fix, nor does it infer a broader affected-version range than the published record.
+
+## CVE-2026-159268 — Lookyloo denial-of-service vulnerability
+
+**Vulnerability finder: Johnny Kao (`Johnny-Kao`).**  
+**Official recognition:** CIRCL CNA — credited Finder.  
+**Official identifiers:** [CVE-2026-159268](https://www.cve.org/CVERecord?id=CVE-2026-159268) · [GCVE-1-2026-20265](https://vulnerability.circl.lu/vuln/GCVE-1-2026-20265).  
+**Severity:** Medium — CVSS 4.0 6.9 (published CNA assessment).  
+**Weakness:** CWE-400 (Uncontrolled Resource Consumption).  
+**Affected versions:** Prior to 1.43.3, according to the published advisory.  
+**Public disclosure:** 2026-12-24 (UTC).  
+**Upstream status (2026-12-24):** Fixed in the upstream development branch; pending stable release. The latest published stable release was [v1.43.2](https://github.com/Lookyloo/lookyloo/releases/tag/v1.43.2); v1.43.3 had not yet been published.  
+**Public evidence:** [Official CVE JSON — Finder credit](https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/159xxx/CVE-2026-159268.json) · [GCVE record](https://vulnerability.circl.lu/vuln/GCVE-1-2026-20265) · [upstream remediation commit](https://github.com/Lookyloo/lookyloo/commit/db20f3526b84e435761fa6b92b255101a95b27d9) · [development-branch ancestry](https://github.com/Lookyloo/lookyloo/compare/db20f3526b84e435761fa6b92b255101a95b27d9...develop).  
+**Attribution type:** Vulnerability discovery and formal security research credit.
+
+Johnny identified a resource consumption vulnerability affecting the availability of Lookyloo. CIRCL formally credited him as a Finder in the published CVE record. The official advisory identifies the upstream corrective commit; that commit is present in `develop` but not an ancestor of `main` at verification.
+
+**Limits:** This entry records Johnny's discovery credit, not exclusive discovery or authorship of the upstream remediation. CVE and GCVE identify the same finding. No independent post-fix testing or stable-release inclusion is claimed.
