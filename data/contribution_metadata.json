@@ -1145,6 +1145,24 @@
         "https://nvd.nist.gov/vuln/detail/CVE-2026-145249",
         "https://github.com/vulnerability-lookup/vulnerability-lookup/releases/tag/v7.2.1"
       ]
+    },
+    {
+      "repo": "pmodels/mpich",
+      "number": 8232,
+      "label": "MPICH #8232 → #8255",
+      "url": "https://github.com/pmodels/mpich/issues/8232",
+      "fix_url": "https://github.com/pmodels/mpich/pull/8255",
+      "type": "original_issue_report_and_analysis",
+      "status": "fixed_upstream",
+      "credit": "Johnny Kao reported the issue, analyzed the synchronization state, and supplied a candidate patch and test. hzhou-muse authored and merged upstream PR #8255, explicitly crediting Johnny's report and analysis.",
+      "what_changed": "Reported a UCX RMA synchronization-state bug that could let MPI_Win_flush_local return before an earlier asynchronous operation completed.",
+      "evidence": "Maintainer-authored PR #8255 merged on 2026-12-10 and credited the report and analysis. The original test did not exercise the asynchronous RDMA path.",
+      "source_urls": [
+        "https://github.com/pmodels/mpich/issues/8232",
+        "https://github.com/pmodels/mpich/pull/8255",
+        "https://github.com/Johnny-Kao/mpich-correctness-research/blob/c1ec2d32924cc824304e58a3e1dbff82b4be9a84/patches/p4-ucx-rma-need-sync.patch",
+        "https://github.com/Johnny-Kao/mpich-correctness-research/blob/c1ec2d32924cc824304e58a3e1dbff82b4be9a84/tests/rma_flush_local.c"
+      ]
     }
   ],
   "governance_contributions": [
