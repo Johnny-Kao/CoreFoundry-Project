@@ -6,7 +6,7 @@ PR totals below track the authored-PR ledger and existing separate integrations;
 
 **Merged:** 49 · **Integrated separately:** 3 · **Open:** 53 · **Draft:** 1 · **Closed:** 15
 
-> **Last synchronized:** 2026-12-24 00:29 UTC
+> **Last synchronized:** 2026-12-26 06:10 UTC
 
 ## Record and attribution
 
@@ -74,6 +74,7 @@ CoreFoundry records **original engineering work and verified upstream outcomes**
 | **[scipy/scipy #26225](https://github.com/scipy/scipy/pull/26225)** | ✅ Merged | Initialized bracketing-solver iteration counts on early-return paths | Correct zero-iteration solver statistics |
 | **[bloomberg/bde #317](https://github.com/bloomberg/bde/pull/317)** | ✅ Integrated | Avoided repeated path-length scans in appendRaw and popLeaf. | 14–65% lower appendRaw latency; 38–73% lower popLeaf latency in microbenchmarks. |
 | **[bloomberg/bde #315](https://github.com/bloomberg/bde/pull/315)** | ✅ Integrated | Removed AIX-only semaphore policy macros while retaining other platform policies. | Linux/macOS policy and contention checks reported; separately integrated upstream. |
+| **[Geant4/geant4 #144](https://github.com/Geant4/geant4/pull/144)** | 🟢 Open | Propose preserving momentum coordinates through interpolation and sampling. | test27 electron spectrum exposed a mismatch in the sampled distribution. |
 | **[aws/aws-lc #3700](https://github.com/aws/aws-lc/pull/3700)** | 🟢 Open | Used lock-free atomics for common fork-generation checks, preserving fallback behavior. | 14.5% lower RAND_bytes(32) time; 94.9% lower fork-check time in 4-thread tests. |
 | **[opencv/opencv #30177](https://github.com/opencv/opencv/pull/30177)** | 🟢 Open | Added a macOS BGRA fast path with frame-lifetime handling. | Regression coverage added for repeated frame retrieval. |
 | **[archesproject/arches #13287](https://github.com/archesproject/arches/pull/13287)** | 🟢 Open | Proposes matching overlapping EDTF intervals only within the selected date field. | Regression coverage includes overlaps, exact dates, non-overlaps, and date-field filtering. |
@@ -109,7 +110,6 @@ CoreFoundry records **original engineering work and verified upstream outcomes**
 | **[quickfix-j/quickfixj #1399](https://github.com/quickfix-j/quickfixj/pull/1399)** | 🟢 Open | Proposed adjusting synchronization so queued messages drain during shutdown without changing shutdown order. | Java 21 SingleThreadedEventHandlingStrategyTest: 12 passed; changed lines and branches fully covered. |
 | **[SchweizerischeBundesbahnen/netzgrafik-editor-converter #250](https://github.com/SchweizerischeBundesbahnen/netzgrafik-editor-converter/pull/250)** | 🟢 Open | Proposes preserving no-halt and weekday semantics while replacing stale GTFS output on re-export. | Regression tests pass; full Maven build passes all 296 tests. |
 | **[rdkit/rdkit #9932](https://github.com/rdkit/rdkit/pull/9932)** | 🟢 Open | Propose replacing five aromaticity-dependent patterns with atomic numbers. | NCI first_5K native C++: 2,274→0 scores/28,299 tautomers; 3→0 canonical/4,991 molecules. |
-| **[Geant4/geant4 #144](https://github.com/Geant4/geant4/pull/144)** | 🟢 Open | Propose preserving momentum coordinates through interpolation and sampling. | test27 electron spectrum exposed a mismatch in the sampled distribution. |
 | **[Geant4/geant4 #143](https://github.com/Geant4/geant4/pull/143)** | 🟢 Open | Proposes corrected not-a-knot and fixed-edge spline curvature calculations | Adds polynomial regressions; x=1.25 y=x² changed from 1.867305 toward 1.5625 |
 | **[TNO-Quantum/communication.qkd_key_rate #8](https://github.com/TNO-Quantum/communication.qkd_key_rate/pull/8)** | 🟢 Open | Proposed four correctness fixes for detector, BBM92, Winnow, and finite-BB84 calculations. | 45 focused tests passed on each Python 3.11, 3.12, 3.13; zero new failures. |
 | **[MISP/MISP #11278](https://github.com/MISP/MISP/pull/11278)** | 🟢 Open | Propose handling numeric IDs directly and resetting UUID lookup state for each organization. | Adds 4 regression tests with 15 assertions for numeric, UUID, mixed, and negated filters. |
