@@ -1224,6 +1224,56 @@
       },
       "repo": "gem/oq-engine"
     },
+    "gem/oq-engine#12382": {
+      "enrichment": {
+        "initial": "curated"
+      },
+      "pr": {
+        "base": {
+          "repo": {
+            "owner": {
+              "login": "gem"
+            }
+          }
+        },
+        "closed_at": null,
+        "created_at": "2026-12-27T01:55:47Z",
+        "draft": false,
+        "html_url": "https://github.com/gem/oq-engine/pull/12382",
+        "merge_commit_sha": "e163bb40a3732388266554a649a2e24752f9a737",
+        "merged_at": null,
+        "number": 12382,
+        "state": "open",
+        "title": "Fix loss curve alignment when combining classical risk models",
+        "updated_at": "2026-12-27T02:53:27Z"
+      },
+      "repo": "gem/oq-engine"
+    },
+    "gem/oq-engine#12383": {
+      "enrichment": {
+        "initial": "curated"
+      },
+      "pr": {
+        "base": {
+          "repo": {
+            "owner": {
+              "login": "gem"
+            }
+          }
+        },
+        "closed_at": null,
+        "created_at": "2026-12-27T02:41:24Z",
+        "draft": false,
+        "html_url": "https://github.com/gem/oq-engine/pull/12383",
+        "merge_commit_sha": "3712287e30d899ee519b5df9fc1641895a9ee860",
+        "merged_at": null,
+        "number": 12383,
+        "state": "open",
+        "title": "Fix annual loss calculation in classical BCR",
+        "updated_at": "2026-12-27T03:54:59Z"
+      },
+      "repo": "gem/oq-engine"
+    },
     "geodynamics/aspect#7485": {
       "enrichment": {
         "initial": "curated"
@@ -1767,7 +1817,7 @@
         "created_at": "2026-12-16T03:05:59Z",
         "draft": false,
         "html_url": "https://github.com/os-climate/physrisk/pull/661",
-        "merge_commit_sha": "21f473e970631034e0ce6d83b864f44a6506f5d1",
+        "merge_commit_sha": "b576635930ea17fcac9aa68f18d788fe16908e9a",
         "merged_at": null,
         "number": 661,
         "state": "open",
@@ -2343,7 +2393,7 @@
         "created_at": "2026-09-21T17:16:56Z",
         "draft": false,
         "html_url": "https://github.com/scipy/scipy/pull/26226",
-        "merge_commit_sha": "ba19b9e76cd94f05d603e3ebcbacd47ec9baca93",
+        "merge_commit_sha": "148671b557ec456922e52e4317d67f8f58534fbd",
         "merged_at": null,
         "number": 26226,
         "state": "open",

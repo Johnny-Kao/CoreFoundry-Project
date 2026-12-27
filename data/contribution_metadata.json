@@ -1042,6 +1042,24 @@
       "source_urls": [
         "https://github.com/archesproject/arches/pull/13287"
       ]
+    },
+    "gem/oq-engine#12383": {
+      "what_it_is": "Classical benefit-cost ratio annual loss calculation",
+      "what_changed": "Proposed using one-year loss curves while preserving hazard investigation time.",
+      "evidence": "BCR for case a4102 changed from 2.94 to 0.068 in the 50-year case.",
+      "why_it_matters": "Avoids investigation-period losses being incorrectly treated as annual losses.",
+      "source_urls": [
+        "https://github.com/gem/oq-engine/pull/12383"
+      ]
+    },
+    "gem/oq-engine#12382": {
+      "what_it_is": "Loss curve combination in classical risk calculations",
+      "what_changed": "Proposes aligning loss-ratio grids using a deterministic grid from nonzero-weight models.",
+      "evidence": "89 Risklib tests incl. doctests and 9 classical-risk tests passed.",
+      "why_it_matters": "Prevents misplaced exceedance probabilities and mapping-order distortions.",
+      "source_urls": [
+        "https://github.com/gem/oq-engine/pull/12382"
+      ]
     }
   },
   "credited_integrations": [

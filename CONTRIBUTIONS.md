@@ -4,9 +4,9 @@ A live public record of upstream open-source work tracked by CoreFoundry.
 
 PR totals below track the authored-PR ledger and existing separate integrations; external governance co-authorship and review credit are listed separately.
 
-**Merged:** 49 · **Integrated separately:** 3 · **Open:** 53 · **Draft:** 1 · **Closed:** 15
+**Merged:** 49 · **Integrated separately:** 3 · **Open:** 55 · **Draft:** 1 · **Closed:** 15
 
-> **Last synchronized:** 2026-12-26 06:10 UTC
+> **Last synchronized:** 2026-12-27 06:01 UTC
 
 ## Record and attribution
 
@@ -74,6 +74,8 @@ CoreFoundry records **original engineering work and verified upstream outcomes**
 | **[scipy/scipy #26225](https://github.com/scipy/scipy/pull/26225)** | ✅ Merged | Initialized bracketing-solver iteration counts on early-return paths | Correct zero-iteration solver statistics |
 | **[bloomberg/bde #317](https://github.com/bloomberg/bde/pull/317)** | ✅ Integrated | Avoided repeated path-length scans in appendRaw and popLeaf. | 14–65% lower appendRaw latency; 38–73% lower popLeaf latency in microbenchmarks. |
 | **[bloomberg/bde #315](https://github.com/bloomberg/bde/pull/315)** | ✅ Integrated | Removed AIX-only semaphore policy macros while retaining other platform policies. | Linux/macOS policy and contention checks reported; separately integrated upstream. |
+| **[gem/oq-engine #12383](https://github.com/gem/oq-engine/pull/12383)** | 🟢 Open | Proposed using one-year loss curves while preserving hazard investigation time. | BCR for case a4102 changed from 2.94 to 0.068 in the 50-year case. |
+| **[gem/oq-engine #12382](https://github.com/gem/oq-engine/pull/12382)** | 🟢 Open | Proposes aligning loss-ratio grids using a deterministic grid from nonzero-weight models. | 89 Risklib tests incl. doctests and 9 classical-risk tests passed. |
 | **[Geant4/geant4 #144](https://github.com/Geant4/geant4/pull/144)** | 🟢 Open | Propose preserving momentum coordinates through interpolation and sampling. | test27 electron spectrum exposed a mismatch in the sampled distribution. |
 | **[aws/aws-lc #3700](https://github.com/aws/aws-lc/pull/3700)** | 🟢 Open | Used lock-free atomics for common fork-generation checks, preserving fallback behavior. | 14.5% lower RAND_bytes(32) time; 94.9% lower fork-check time in 4-thread tests. |
 | **[opencv/opencv #30177](https://github.com/opencv/opencv/pull/30177)** | 🟢 Open | Added a macOS BGRA fast path with frame-lifetime handling. | Regression coverage added for repeated frame retrieval. |
