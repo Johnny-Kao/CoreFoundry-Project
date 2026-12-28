@@ -1060,6 +1060,33 @@
       "source_urls": [
         "https://github.com/gem/oq-engine/pull/12382"
       ]
+    },
+    "gem/oq-engine#12401": {
+      "what_it_is": "Hazard and risk NumPy calculation array handling",
+      "what_changed": "Propose replacing temporary array materialization with NumPy broadcasting and direct final writes.",
+      "evidence": "In 1,000-site Aristeidou tests, CPU time fell 42.6% and peak allocation 65.2%.",
+      "why_it_matters": "Reduces temporary memory and CPU costs in tested hazard and risk calculation components.",
+      "source_urls": [
+        "https://github.com/gem/oq-engine/pull/12401"
+      ]
+    },
+    "gem/oq-engine#12387": {
+      "what_it_is": "Adler-32 checksum calculation for OpenQuake input files",
+      "what_changed": "Propose reading input files in 64 KiB chunks for bounded checksum memory.",
+      "evidence": "256 MiB Linux/Python 3.13 benchmark: 194.73→95.07 ms; 256 MiB→134 KiB.",
+      "why_it_matters": "Large input files use less temporary memory during checksum calculation.",
+      "source_urls": [
+        "https://github.com/gem/oq-engine/pull/12387"
+      ]
+    },
+    "gem/oq-engine#12385": {
+      "what_it_is": "Sparse loss curve construction in the OpenQuake risk engine",
+      "what_changed": "Proposes retaining only boundary zeros instead of padding sparse loss curves",
+      "evidence": "At 1M events/100 losses: 9.924→0.116 ms (85.8×); 1,728 bitwise-identical comparisons.",
+      "why_it_matters": "Reduces computation and memory for the tested sparse loss curve workloads.",
+      "source_urls": [
+        "https://github.com/gem/oq-engine/pull/12385"
+      ]
     }
   },
   "credited_integrations": [
