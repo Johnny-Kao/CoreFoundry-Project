@@ -1087,6 +1087,26 @@
       "source_urls": [
         "https://github.com/gem/oq-engine/pull/12385"
       ]
+    },
+    "ruven/iipsrv#299": {
+      "what_it_is": "Low-resolution JPEG tile and region decoding",
+      "what_changed": "Proposes retaining only needed pixels while decoding JPEG scanlines",
+      "evidence": "Benchmark: 8.1 to 4.8 MiB peak at 1/32 resolution (41%).",
+      "why_it_matters": "Lowers temporary memory use for JPEG downsampling output.",
+      "source_urls": [
+        "https://github.com/ruven/iipsrv/pull/299",
+        "https://github.com/ruven/iipsrv/pull/299#issuecomment-8177784679"
+      ]
+    },
+    "ruven/iipsrv#298": {
+      "what_it_is": "TIFF SubIFD pyramid tile directory selection",
+      "what_changed": "Proposes selecting directories by offset instead of directory number for SubIFD pyramids.",
+      "evidence": "6,024 regression checks passed across uncompressed, LZW, and Deflate TIFFs.",
+      "why_it_matters": "Prevents resolution changes and repeated tile reads from selecting the wrong TIFF directory.",
+      "source_urls": [
+        "https://github.com/ruven/iipsrv/pull/298",
+        "https://github.com/ruven/iipsrv/pull/298#issuecomment-8175481508"
+      ]
     }
   },
   "credited_integrations": [

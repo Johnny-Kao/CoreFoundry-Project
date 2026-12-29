@@ -4,9 +4,9 @@ A live public record of upstream open-source work tracked by CoreFoundry.
 
 PR totals below track the authored-PR ledger and existing separate integrations; external governance co-authorship and review credit are listed separately.
 
-**Merged:** 49 · **Integrated separately:** 3 · **Open:** 58 · **Draft:** 1 · **Closed:** 15
+**Merged:** 50 · **Integrated separately:** 3 · **Open:** 59 · **Draft:** 1 · **Closed:** 15
 
-> **Last synchronized:** 2026-12-28 06:56 UTC
+> **Last synchronized:** 2026-12-29 07:26 UTC
 
 ## Record and attribution
 
@@ -23,6 +23,7 @@ CoreFoundry records **original engineering work and verified upstream outcomes**
 
 | Project / PR | Status | Engineering contribution | Evidence / impact |
 |---|---|---|---|
+| **[gem/oq-engine #12383](https://github.com/gem/oq-engine/pull/12383)** | ✅ Merged | Proposed using one-year loss curves while preserving hazard investigation time. | BCR for case a4102 changed from 2.94 to 0.068 in the 50-year case. |
 | **[geodynamics/aspect #7485](https://github.com/geodynamics/aspect/pull/7485)** | ✅ Merged | Proposes correcting bound/free water summation and updating regression test reference outputs. | Existing #6486 test: water 0.0166890→0.0166221; porosity 0.0248263→0.0247276. |
 | **[dhis2/dhis2-core #26715](https://github.com/dhis2/dhis2-core/pull/26715)** | ✅ Merged | Proposed limiting value-CTE joins to those used by each indicator. | Sierra Leone PostgreSQL HTTP tests: 5 indicators 24.9% faster; 10 indicators 23.6%; results matched. |
 | **[archesproject/arches #13161](https://github.com/archesproject/arches/pull/13161)** | ✅ Merged | Deduplicate each graph/block pair during JSON-LD ZIP imports | Two resources in one block dropped from four to two processing operations. |
@@ -74,11 +75,12 @@ CoreFoundry records **original engineering work and verified upstream outcomes**
 | **[scipy/scipy #26225](https://github.com/scipy/scipy/pull/26225)** | ✅ Merged | Initialized bracketing-solver iteration counts on early-return paths | Correct zero-iteration solver statistics |
 | **[bloomberg/bde #317](https://github.com/bloomberg/bde/pull/317)** | ✅ Integrated | Avoided repeated path-length scans in appendRaw and popLeaf. | 14–65% lower appendRaw latency; 38–73% lower popLeaf latency in microbenchmarks. |
 | **[bloomberg/bde #315](https://github.com/bloomberg/bde/pull/315)** | ✅ Integrated | Removed AIX-only semaphore policy macros while retaining other platform policies. | Linux/macOS policy and contention checks reported; separately integrated upstream. |
+| **[ruven/iipsrv #299](https://github.com/ruven/iipsrv/pull/299)** | 🟢 Open | Proposes retaining only needed pixels while decoding JPEG scanlines | Benchmark: 8.1 to 4.8 MiB peak at 1/32 resolution (41%). |
+| **[gem/oq-engine #12382](https://github.com/gem/oq-engine/pull/12382)** | 🟢 Open | Proposes aligning loss-ratio grids using a deterministic grid from nonzero-weight models. | 89 Risklib tests incl. doctests and 9 classical-risk tests passed. |
+| **[ruven/iipsrv #298](https://github.com/ruven/iipsrv/pull/298)** | 🟢 Open | Proposes selecting directories by offset instead of directory number for SubIFD pyramids. | 6,024 regression checks passed across uncompressed, LZW, and Deflate TIFFs. |
 | **[gem/oq-engine #12401](https://github.com/gem/oq-engine/pull/12401)** | 🟢 Open | Propose replacing temporary array materialization with NumPy broadcasting and direct final writes. | In 1,000-site Aristeidou tests, CPU time fell 42.6% and peak allocation 65.2%. |
 | **[gem/oq-engine #12387](https://github.com/gem/oq-engine/pull/12387)** | 🟢 Open | Propose reading input files in 64 KiB chunks for bounded checksum memory. | 256 MiB Linux/Python 3.13 benchmark: 194.73→95.07 ms; 256 MiB→134 KiB. |
 | **[gem/oq-engine #12385](https://github.com/gem/oq-engine/pull/12385)** | 🟢 Open | Proposes retaining only boundary zeros instead of padding sparse loss curves | At 1M events/100 losses: 9.924→0.116 ms (85.8×); 1,728 bitwise-identical comparisons. |
-| **[gem/oq-engine #12383](https://github.com/gem/oq-engine/pull/12383)** | 🟢 Open | Proposed using one-year loss curves while preserving hazard investigation time. | BCR for case a4102 changed from 2.94 to 0.068 in the 50-year case. |
-| **[gem/oq-engine #12382](https://github.com/gem/oq-engine/pull/12382)** | 🟢 Open | Proposes aligning loss-ratio grids using a deterministic grid from nonzero-weight models. | 89 Risklib tests incl. doctests and 9 classical-risk tests passed. |
 | **[Geant4/geant4 #144](https://github.com/Geant4/geant4/pull/144)** | 🟢 Open | Propose preserving momentum coordinates through interpolation and sampling. | test27 electron spectrum exposed a mismatch in the sampled distribution. |
 | **[aws/aws-lc #3700](https://github.com/aws/aws-lc/pull/3700)** | 🟢 Open | Used lock-free atomics for common fork-generation checks, preserving fallback behavior. | 14.5% lower RAND_bytes(32) time; 94.9% lower fork-check time in 4-thread tests. |
 | **[opencv/opencv #30177](https://github.com/opencv/opencv/pull/30177)** | 🟢 Open | Added a macOS BGRA fast path with frame-lifetime handling. | Regression coverage added for repeated frame retrieval. |

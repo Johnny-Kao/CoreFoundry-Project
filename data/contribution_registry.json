@@ -340,7 +340,7 @@
         "created_at": "2026-11-07T11:56:58Z",
         "draft": false,
         "html_url": "https://github.com/OpenCPN/OpenCPN/pull/5522",
-        "merge_commit_sha": "96f40fe3a4427b09d733f57ad9d9b5c4aa672975",
+        "merge_commit_sha": "437f6a3f04b2d4615c60ada4f6478873ea15ada2",
         "merged_at": null,
         "number": 5522,
         "state": "open",
@@ -415,7 +415,7 @@
         "created_at": "2026-12-09T04:45:26Z",
         "draft": false,
         "html_url": "https://github.com/OpenRailAssociation/netzgrafik-editor-frontend/pull/1607",
-        "merge_commit_sha": "48210863fb2c8803d8e98f31d5968b37c77d2176",
+        "merge_commit_sha": "1aecba1f52f8651a45ba93108b025189139db536",
         "merged_at": null,
         "number": 1607,
         "state": "open",
@@ -465,7 +465,7 @@
         "created_at": "2026-12-09T19:41:18Z",
         "draft": false,
         "html_url": "https://github.com/OpenRailAssociation/netzgrafik-editor-frontend/pull/1613",
-        "merge_commit_sha": "deffca52f13bcf6c0d3d58784db84def6215b019",
+        "merge_commit_sha": "da4f505743d6a11fb6aced12eaa0e04dcfbe24dd",
         "merged_at": null,
         "number": 1613,
         "state": "open",
@@ -490,7 +490,7 @@
         "created_at": "2026-12-10T00:00:37Z",
         "draft": false,
         "html_url": "https://github.com/OpenRailAssociation/netzgrafik-editor-frontend/pull/1615",
-        "merge_commit_sha": "8bfb4cba7e3c857715a7c7b285f64e4beca2ba20",
+        "merge_commit_sha": "79967f56a5c628f3726fbdf22f765f51b50b4a05",
         "merged_at": null,
         "number": 1615,
         "state": "open",
@@ -515,7 +515,7 @@
         "created_at": "2026-12-10T02:44:03Z",
         "draft": false,
         "html_url": "https://github.com/OpenRailAssociation/netzgrafik-editor-frontend/pull/1616",
-        "merge_commit_sha": "b77ba7a1453f2165e815877247f784796cc18433",
+        "merge_commit_sha": "5ff6d7777b46730f851c18a21515741daf47b448",
         "merged_at": null,
         "number": 1616,
         "state": "open",
@@ -815,7 +815,7 @@
         "created_at": "2026-10-27T01:29:36Z",
         "draft": false,
         "html_url": "https://github.com/aws/aws-lc/pull/3700",
-        "merge_commit_sha": "7a37038629dd682e7917abb22b08874edd259955",
+        "merge_commit_sha": "85498dc2f928cdaa108a2a5862256f4b1c91635c",
         "merged_at": null,
         "number": 3700,
         "state": "open",
@@ -917,7 +917,7 @@
         "created_at": "2026-10-03T19:54:28Z",
         "draft": false,
         "html_url": "https://github.com/bloomberg/blazingmq/pull/1803",
-        "merge_commit_sha": "ed2fcccc8c09058ad755ccc83588e64c474d2fc4",
+        "merge_commit_sha": "2a95898d3dc4730f12519a3498f056c847c5978f",
         "merged_at": null,
         "number": 1803,
         "state": "open",
@@ -942,7 +942,7 @@
         "created_at": "2026-10-03T20:11:57Z",
         "draft": false,
         "html_url": "https://github.com/bloomberg/blazingmq/pull/1806",
-        "merge_commit_sha": "ee24dd8c0474dcd8efce31f9c66e33ee458a4853",
+        "merge_commit_sha": "c0cf351f8ea86ead34fdaa58ed2b125e40dcbe8d",
         "merged_at": null,
         "number": 1806,
         "state": "open",
@@ -1240,12 +1240,12 @@
         "created_at": "2026-12-27T01:55:47Z",
         "draft": false,
         "html_url": "https://github.com/gem/oq-engine/pull/12382",
-        "merge_commit_sha": "f5b2e8c94fde23088fa1546bf9ac290ff0d659bf",
+        "merge_commit_sha": "2c9fc859cb33e39cb9f84d2c77024bcfaa074d3a",
         "merged_at": null,
         "number": 12382,
         "state": "open",
         "title": "Fix loss curve alignment when combining classical risk models",
-        "updated_at": "2026-12-27T02:53:27Z"
+        "updated_at": "2026-12-29T05:36:10Z"
       },
       "repo": "gem/oq-engine"
     },
@@ -1261,16 +1261,16 @@
             }
           }
         },
-        "closed_at": null,
+        "closed_at": "2026-12-29T04:00:25Z",
         "created_at": "2026-12-27T02:41:24Z",
         "draft": false,
         "html_url": "https://github.com/gem/oq-engine/pull/12383",
-        "merge_commit_sha": "46bebdaf7435d9d1722f400661491022008c5215",
-        "merged_at": null,
+        "merge_commit_sha": "d0feaa031abf2e3f58958a9ab550f3f959b6d8aa",
+        "merged_at": "2026-12-29T04:00:25Z",
         "number": 12383,
-        "state": "open",
+        "state": "closed",
         "title": "Fix annual loss calculation in classical BCR",
-        "updated_at": "2026-12-27T03:54:59Z"
+        "updated_at": "2026-12-29T04:13:07Z"
       },
       "repo": "gem/oq-engine"
     },
@@ -1290,12 +1290,12 @@
         "created_at": "2026-12-27T06:45:50Z",
         "draft": false,
         "html_url": "https://github.com/gem/oq-engine/pull/12385",
-        "merge_commit_sha": "f3d892115e0eb74f198750765934ca7225f6cceb",
+        "merge_commit_sha": null,
         "merged_at": null,
         "number": 12385,
         "state": "open",
         "title": "Avoid redundant zero padding in sparse loss curves",
-        "updated_at": "2026-12-27T07:20:01Z"
+        "updated_at": "2026-12-29T04:13:09Z"
       },
       "repo": "gem/oq-engine"
     },
@@ -1315,12 +1315,12 @@
         "created_at": "2026-12-27T08:10:27Z",
         "draft": false,
         "html_url": "https://github.com/gem/oq-engine/pull/12387",
-        "merge_commit_sha": "3d11c48f0acb66a5c7e7dbab3304a7dba99c9c1f",
+        "merge_commit_sha": null,
         "merged_at": null,
         "number": 12387,
         "state": "open",
         "title": "Bound memory usage during input file checksum calculation",
-        "updated_at": "2026-12-27T08:10:27Z"
+        "updated_at": "2026-12-29T04:16:35Z"
       },
       "repo": "gem/oq-engine"
     },
@@ -1340,12 +1340,12 @@
         "created_at": "2026-12-27T15:35:34Z",
         "draft": false,
         "html_url": "https://github.com/gem/oq-engine/pull/12401",
-        "merge_commit_sha": "591efc7135109a0a7b9eeaacf1c9e22e9e69a3ab",
+        "merge_commit_sha": null,
         "merged_at": null,
         "number": 12401,
         "state": "open",
         "title": "Avoid unnecessary array materialization in hazard and risk calculations",
-        "updated_at": "2026-12-27T20:41:54Z"
+        "updated_at": "2026-12-29T04:49:28Z"
       },
       "repo": "gem/oq-engine"
     },
@@ -1794,7 +1794,7 @@
         "created_at": "2026-10-07T16:29:38Z",
         "draft": false,
         "html_url": "https://github.com/opencv/opencv/pull/30177",
-        "merge_commit_sha": "7f6fcc76a735ffd135c9811ceaa6add0aa6dbe22",
+        "merge_commit_sha": "a4c7fe154c60664044b3f3b353dfcd885ff081a9",
         "merged_at": null,
         "number": 30177,
         "state": "open",
@@ -2218,7 +2218,7 @@
         "created_at": "2026-12-03T07:42:30Z",
         "draft": false,
         "html_url": "https://github.com/quickfix-j/quickfixj/pull/1396",
-        "merge_commit_sha": "1056e4b469d959b3a9036f27a0a23006b80c3044",
+        "merge_commit_sha": "8972137753615b39ced8095366328eeedc63d317",
         "merged_at": null,
         "number": 1396,
         "state": "open",
@@ -2243,7 +2243,7 @@
         "created_at": "2026-12-03T07:42:44Z",
         "draft": false,
         "html_url": "https://github.com/quickfix-j/quickfixj/pull/1397",
-        "merge_commit_sha": "49c44df714b2d55fa4504498c53457450e6f13e1",
+        "merge_commit_sha": "68fcbd9d20cceb4c2e35f09de2a29e1d19e0017e",
         "merged_at": null,
         "number": 1397,
         "state": "open",
@@ -2268,7 +2268,7 @@
         "created_at": "2026-12-03T23:11:27Z",
         "draft": false,
         "html_url": "https://github.com/quickfix-j/quickfixj/pull/1398",
-        "merge_commit_sha": "6bcec11d1d9e3439718e0126a9c1b334034b2b6c",
+        "merge_commit_sha": "04827bdacfe37beb3d4c436549c91aff22772d8f",
         "merged_at": null,
         "number": 1398,
         "state": "open",
@@ -2293,7 +2293,7 @@
         "created_at": "2026-12-03T23:11:30Z",
         "draft": false,
         "html_url": "https://github.com/quickfix-j/quickfixj/pull/1399",
-        "merge_commit_sha": "ba3f6c2c0d038368d09f7ecdc9efddce5de0c0ca",
+        "merge_commit_sha": "cc0e9ac68899ac3037d1180dd903b62261101401",
         "merged_at": null,
         "number": 1399,
         "state": "open",
@@ -2368,7 +2368,7 @@
         "created_at": "2026-11-13T17:01:06Z",
         "draft": false,
         "html_url": "https://github.com/root-project/root/pull/24147",
-        "merge_commit_sha": "17f871031c7fdd82691e6e32d4da5b002ecef975",
+        "merge_commit_sha": "38b43fad4e28720677a99b36cc238207392f0dc2",
         "merged_at": null,
         "number": 24147,
         "state": "open",
@@ -2376,6 +2376,56 @@
         "updated_at": "2026-12-10T12:37:52Z"
       },
       "repo": "root-project/root"
+    },
+    "ruven/iipsrv#298": {
+      "enrichment": {
+        "initial": "curated"
+      },
+      "pr": {
+        "base": {
+          "repo": {
+            "owner": {
+              "login": "ruven"
+            }
+          }
+        },
+        "closed_at": null,
+        "created_at": "2026-12-29T04:41:05Z",
+        "draft": false,
+        "html_url": "https://github.com/ruven/iipsrv/pull/298",
+        "merge_commit_sha": "348a1bd3a2fce7abf2f5347cb2ef306c0136db01",
+        "merged_at": null,
+        "number": 298,
+        "state": "open",
+        "title": "Fix directory selection in TIFF SubIFD pyramids",
+        "updated_at": "2026-12-29T05:28:38Z"
+      },
+      "repo": "ruven/iipsrv"
+    },
+    "ruven/iipsrv#299": {
+      "enrichment": {
+        "initial": "curated"
+      },
+      "pr": {
+        "base": {
+          "repo": {
+            "owner": {
+              "login": "ruven"
+            }
+          }
+        },
+        "closed_at": null,
+        "created_at": "2026-12-29T07:14:47Z",
+        "draft": false,
+        "html_url": "https://github.com/ruven/iipsrv/pull/299",
+        "merge_commit_sha": "3fc17f3c42fce27b49611617b3c41e977e736b18",
+        "merged_at": null,
+        "number": 299,
+        "state": "open",
+        "title": "Reduce memory usage when downsampling JPEG images",
+        "updated_at": "2026-12-29T07:15:41Z"
+      },
+      "repo": "ruven/iipsrv"
     },
     "scientific-python/blog.scientific-python.org#277": {
       "enrichment": {
@@ -2468,7 +2518,7 @@
         "created_at": "2026-09-21T17:16:56Z",
         "draft": false,
         "html_url": "https://github.com/scipy/scipy/pull/26226",
-        "merge_commit_sha": "ec1de8c62ba1549587e531eb7647baad7a185ac4",
+        "merge_commit_sha": "bf83398f5c7b07e8ea8859db4753d7989d9e9842",
         "merged_at": null,
         "number": 26226,
         "state": "open",
@@ -2522,7 +2572,7 @@
         "number": 3116,
         "state": "closed",
         "title": "perf: avoid unnecessary HeaderMap clones when dispatching requests",
-        "updated_at": "2026-10-19T21:47:54Z"
+        "updated_at": "2026-12-28T23:34:41Z"
       },
       "repo": "seanmonstar/reqwest"
     },
