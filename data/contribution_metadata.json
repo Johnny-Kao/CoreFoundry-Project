@@ -990,11 +990,14 @@
     },
     "os-climate/physrisk#661": {
       "what_it_is": "Portfolio aggregation for simulated acute-loss assets",
-      "what_changed": "Proposed skipping repeated aggregation of assets with no simulated losses.",
-      "evidence": "Synthetic 50,000-event portfolios: 100,000 assets improved from 61.38 s to 7.50 s.",
+      "what_changed": "Proposed sparse portfolio aggregation; maintainer adopted the approach in alternative PR #663 with Johnny Kao as co-author (open).",
+      "evidence": "Original #661: 100k assets, 50k events, 61.38 to 7.50 s; #663 co-authorship acknowledged, not merged.",
       "why_it_matters": "Reduces computation for large portfolios while preserving zero-loss and contribution records.",
       "source_urls": [
-        "https://github.com/os-climate/physrisk/pull/661"
+        "https://github.com/os-climate/physrisk/pull/661",
+        "https://github.com/os-climate/physrisk/pull/663",
+        "https://github.com/os-climate/physrisk/commit/beef39ffb55831161998b7562558375278fa32d9",
+        "https://github.com/os-climate/physrisk/pull/661#issuecomment-8198229330"
       ]
     },
     "finos/common-domain-model#5495": {
