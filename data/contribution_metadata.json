@@ -1110,6 +1110,26 @@
         "https://github.com/ruven/iipsrv/pull/298",
         "https://github.com/ruven/iipsrv/pull/298#issuecomment-8175481508"
       ]
+    },
+    "microsoft/vcpkg#56046": {
+      "what_it_is": "vcpkg libavif port dependency resolution",
+      "what_changed": "Enable the libyuv[jpeg] feature for libavif and update port version metadata.",
+      "evidence": "Patched x64-windows and x64-windows-static installs and CMake consumers passed.",
+      "why_it_matters": "Resolves missing libjpeg metadata for libavif installations using libyuv.",
+      "source_urls": [
+        "https://github.com/microsoft/vcpkg/pull/56046",
+        "https://github.com/microsoft/vcpkg/pull/56046#issuecomment-8194324817",
+        "https://github.com/microsoft/vcpkg/pull/56046#pullrequestreview-6548874904"
+      ]
+    },
+    "ruven/iipsrv#300": {
+      "what_it_is": "Windows dependency installation for iipsrv builds",
+      "what_changed": "Proposed explicitly enabling libyuv[jpeg] to restore libjpeg dependency behavior.",
+      "evidence": "Windows dependency installation and Release x64 build passed.",
+      "why_it_matters": "Lets the Windows build meet libavif's libjpeg dependency expectation.",
+      "source_urls": [
+        "https://github.com/ruven/iipsrv/pull/300"
+      ]
     }
   },
   "credited_integrations": [
