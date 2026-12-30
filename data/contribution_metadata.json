@@ -990,15 +990,24 @@
     },
     "os-climate/physrisk#661": {
       "what_it_is": "Portfolio aggregation for simulated acute-loss assets",
-      "what_changed": "Proposed sparse portfolio aggregation; maintainer adopted the approach in alternative PR #663 with Johnny Kao as co-author (open).",
-      "evidence": "Original #661: 100k assets, 50k events, 61.38 to 7.50 s; #663 co-authorship acknowledged, not merged.",
-      "why_it_matters": "Reduces computation for large portfolios while preserving zero-loss and contribution records.",
+      "what_changed": "Proposed and tested sparse portfolio aggregation; maintainer merged a scalar-based alternative in #663 with formal Johnny Kao co-authorship.",
+      "evidence": "Original #661: 100k assets, 50k events, 61.38→7.50 s (8.18x); #663 merged with adapted regression test. Speedup not measured on #663.",
+      "why_it_matters": "Avoids repeatedly aggregating event-invariant portfolio losses; final implementation uses scalar results.",
       "source_urls": [
         "https://github.com/os-climate/physrisk/pull/661",
         "https://github.com/os-climate/physrisk/pull/663",
         "https://github.com/os-climate/physrisk/commit/beef39ffb55831161998b7562558375278fa32d9",
-        "https://github.com/os-climate/physrisk/pull/661#issuecomment-8198229330"
-      ]
+        "https://github.com/os-climate/physrisk/pull/661#issuecomment-8198229330",
+        "https://github.com/os-climate/physrisk/pull/661#issuecomment-8224012443",
+        "https://github.com/os-climate/physrisk/commit/a3942eed6b20147cf00b39d0b44f5f75006894b2"
+      ],
+      "upstream_integration": {
+        "commit": "a3942eed6b20147cf00b39d0b44f5f75006894b2",
+        "original_patch": "alternative implementation; same optimization direction; adapted regression test",
+        "credit": "Original PR, benchmark and test by Johnny Kao; maintainer Joe Moorhouse authored the alternative; verified Co-authored-by: Johnny Kao in merged commit.",
+        "via": "PR #663",
+        "repo": "os-climate/physrisk"
+      }
     },
     "finos/common-domain-model#5495": {
       "what_it_is": "Common Domain Model specification-process enrollment",
