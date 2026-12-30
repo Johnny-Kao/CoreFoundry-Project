@@ -2489,16 +2489,16 @@
             }
           }
         },
-        "closed_at": null,
+        "closed_at": "2026-12-30T15:46:28Z",
         "created_at": "2026-12-29T10:15:25Z",
         "draft": false,
         "html_url": "https://github.com/ruven/iipsrv/pull/300",
         "merge_commit_sha": "cd7d633e4f19c961c465f360bd1bde6295143364",
         "merged_at": null,
         "number": 300,
-        "state": "open",
+        "state": "closed",
         "title": "Fix Windows CI dependency installation",
-        "updated_at": "2026-12-30T01:47:28Z"
+        "updated_at": "2026-12-30T15:46:40Z"
       },
       "repo": "ruven/iipsrv"
     },
