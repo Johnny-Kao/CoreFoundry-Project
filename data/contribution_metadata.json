@@ -1130,6 +1130,15 @@
       "source_urls": [
         "https://github.com/ruven/iipsrv/pull/300"
       ]
+    },
+    "os-climate/physrisk#664": {
+      "what_it_is": "Hazard data batching across mixed spatial buffer sizes",
+      "what_changed": "Proposed grouping requests with equal buffer sizes before hazard data batching",
+      "evidence": "Synthetic 2 m/9 m flood case; 268 offline tests passed on Python 3.11–3.14",
+      "why_it_matters": "Prevents batch request order from changing point or radius hazard results",
+      "source_urls": [
+        "https://github.com/os-climate/physrisk/pull/664"
+      ]
     }
   },
   "credited_integrations": [

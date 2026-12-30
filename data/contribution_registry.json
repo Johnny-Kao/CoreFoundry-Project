@@ -167,7 +167,7 @@
         "created_at": "2026-12-03T00:15:13Z",
         "draft": true,
         "html_url": "https://github.com/ESCOMP/CTSM/pull/4383",
-        "merge_commit_sha": "9c4edabe9b4f286bbb1da8fcfbe82e8f53863260",
+        "merge_commit_sha": "bdd431bf24dc36c46b435d904647ef4825c0962f",
         "merged_at": null,
         "number": 4383,
         "state": "open",
@@ -820,7 +820,7 @@
         "number": 3700,
         "state": "open",
         "title": "crypto: Avoid read locks on the Linux fork-generation fast path",
-        "updated_at": "2026-12-29T17:55:18Z"
+        "updated_at": "2026-12-29T20:39:31Z"
       },
       "repo": "aws/aws-lc"
     },
@@ -917,7 +917,7 @@
         "created_at": "2026-10-03T19:54:28Z",
         "draft": false,
         "html_url": "https://github.com/bloomberg/blazingmq/pull/1803",
-        "merge_commit_sha": "2a95898d3dc4730f12519a3498f056c847c5978f",
+        "merge_commit_sha": "856a8482ca4f2c18d2151152ac024d5b797ae56d",
         "merged_at": null,
         "number": 1803,
         "state": "open",
@@ -942,7 +942,7 @@
         "created_at": "2026-10-03T20:11:57Z",
         "draft": false,
         "html_url": "https://github.com/bloomberg/blazingmq/pull/1806",
-        "merge_commit_sha": "c0cf351f8ea86ead34fdaa58ed2b125e40dcbe8d",
+        "merge_commit_sha": "250b270b179379f288e4cf721dfa99199da3cc28",
         "merged_at": null,
         "number": 1806,
         "state": "open",
@@ -1245,7 +1245,7 @@
         "number": 12382,
         "state": "closed",
         "title": "Fix loss curve alignment when combining classical risk models",
-        "updated_at": "2026-12-29T14:08:24Z"
+        "updated_at": "2026-12-30T01:48:00Z"
       },
       "repo": "gem/oq-engine"
     },
@@ -1295,7 +1295,7 @@
         "number": 12385,
         "state": "closed",
         "title": "Avoid redundant zero padding in sparse loss curves",
-        "updated_at": "2026-12-29T10:47:04Z"
+        "updated_at": "2026-12-30T01:48:40Z"
       },
       "repo": "gem/oq-engine"
     },
@@ -1345,7 +1345,7 @@
         "number": 12401,
         "state": "closed",
         "title": "Avoid unnecessary array materialization in hazard and risk calculations",
-        "updated_at": "2026-12-29T11:59:46Z"
+        "updated_at": "2026-12-30T01:48:16Z"
       },
       "repo": "gem/oq-engine"
     },
@@ -1926,6 +1926,31 @@
       },
       "repo": "os-climate/physrisk"
     },
+    "os-climate/physrisk#664": {
+      "enrichment": {
+        "initial": "curated"
+      },
+      "pr": {
+        "base": {
+          "repo": {
+            "owner": {
+              "login": "os-climate"
+            }
+          }
+        },
+        "closed_at": null,
+        "created_at": "2026-12-30T03:01:28Z",
+        "draft": false,
+        "html_url": "https://github.com/os-climate/physrisk/pull/664",
+        "merge_commit_sha": "57f98edb6e16017cd0e1faa7f833d09e9ebd6262",
+        "merged_at": null,
+        "number": 664,
+        "state": "open",
+        "title": "Fix hazard data batching for mixed buffer sizes",
+        "updated_at": "2026-12-30T03:19:48Z"
+      },
+      "repo": "os-climate/physrisk"
+    },
     "pandas-dev/pandas#69776": {
       "enrichment": {
         "initial": "curated"
@@ -2243,7 +2268,7 @@
         "created_at": "2026-12-03T07:42:30Z",
         "draft": false,
         "html_url": "https://github.com/quickfix-j/quickfixj/pull/1396",
-        "merge_commit_sha": "8972137753615b39ced8095366328eeedc63d317",
+        "merge_commit_sha": "d8cfb79343a0e2b4ad0c3ed44a396c7ab97edf1a",
         "merged_at": null,
         "number": 1396,
         "state": "open",
@@ -2268,7 +2293,7 @@
         "created_at": "2026-12-03T07:42:44Z",
         "draft": false,
         "html_url": "https://github.com/quickfix-j/quickfixj/pull/1397",
-        "merge_commit_sha": "68fcbd9d20cceb4c2e35f09de2a29e1d19e0017e",
+        "merge_commit_sha": "4d6c5c166ea0a19dfd4643ad527ad78da34a4cdd",
         "merged_at": null,
         "number": 1397,
         "state": "open",
@@ -2293,7 +2318,7 @@
         "created_at": "2026-12-03T23:11:27Z",
         "draft": false,
         "html_url": "https://github.com/quickfix-j/quickfixj/pull/1398",
-        "merge_commit_sha": "04827bdacfe37beb3d4c436549c91aff22772d8f",
+        "merge_commit_sha": "34724025d5023f67f4cbca547f0f56e0d24e1be9",
         "merged_at": null,
         "number": 1398,
         "state": "open",
@@ -2318,7 +2343,7 @@
         "created_at": "2026-12-03T23:11:30Z",
         "draft": false,
         "html_url": "https://github.com/quickfix-j/quickfixj/pull/1399",
-        "merge_commit_sha": "cc0e9ac68899ac3037d1180dd903b62261101401",
+        "merge_commit_sha": "6926c793f4fca61477ae324b0b80597cdd9d711f",
         "merged_at": null,
         "number": 1399,
         "state": "open",
@@ -2368,7 +2393,7 @@
         "created_at": "2026-11-28T06:29:44Z",
         "draft": false,
         "html_url": "https://github.com/rdkit/rdkit/pull/9932",
-        "merge_commit_sha": "50fcc34e363c271c089da7f2b776edfd49b87850",
+        "merge_commit_sha": "5eeeefdacfebd0e5903c5c34279c9f31f18d1cb9",
         "merged_at": null,
         "number": 9932,
         "state": "open",
@@ -2448,7 +2473,7 @@
         "number": 299,
         "state": "closed",
         "title": "Reduce memory usage when downsampling JPEG images",
-        "updated_at": "2026-12-29T14:07:27Z"
+        "updated_at": "2026-12-30T01:46:08Z"
       },
       "repo": "ruven/iipsrv"
     },
@@ -2468,12 +2493,12 @@
         "created_at": "2026-12-29T10:15:25Z",
         "draft": false,
         "html_url": "https://github.com/ruven/iipsrv/pull/300",
-        "merge_commit_sha": "e150b866e932c4bc928a5f846d4a4d35e2776008",
+        "merge_commit_sha": "aeb717dca897c34e309a6e1d0d16c9946f4b1892",
         "merged_at": null,
         "number": 300,
         "state": "open",
         "title": "Fix Windows CI dependency installation",
-        "updated_at": "2026-12-29T14:11:25Z"
+        "updated_at": "2026-12-30T01:47:28Z"
       },
       "repo": "ruven/iipsrv"
     },
@@ -2496,7 +2521,7 @@
         "number": 301,
         "state": "closed",
         "title": "Fix stale image statistics after source image updates",
-        "updated_at": "2026-12-29T14:03:15Z"
+        "updated_at": "2026-12-30T01:46:27Z"
       },
       "repo": "ruven/iipsrv"
     },

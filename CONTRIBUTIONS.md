@@ -4,9 +4,9 @@ A live public record of upstream open-source work tracked by CoreFoundry.
 
 PR totals below track the authored-PR ledger and existing separate integrations; external governance co-authorship and review credit are listed separately.
 
-**Merged:** 56 · **Integrated separately:** 3 · **Open:** 56 · **Draft:** 1 · **Closed:** 15
+**Merged:** 56 · **Integrated separately:** 3 · **Open:** 57 · **Draft:** 1 · **Closed:** 15
 
-> **Last synchronized:** 2026-12-29 20:11 UTC
+> **Last synchronized:** 2026-12-30 06:49 UTC
 
 ## Record and attribution
 
@@ -81,10 +81,11 @@ CoreFoundry records **original engineering work and verified upstream outcomes**
 | **[scipy/scipy #26225](https://github.com/scipy/scipy/pull/26225)** | ✅ Merged | Initialized bracketing-solver iteration counts on early-return paths | Correct zero-iteration solver statistics |
 | **[bloomberg/bde #317](https://github.com/bloomberg/bde/pull/317)** | ✅ Integrated | Avoided repeated path-length scans in appendRaw and popLeaf. | 14–65% lower appendRaw latency; 38–73% lower popLeaf latency in microbenchmarks. |
 | **[bloomberg/bde #315](https://github.com/bloomberg/bde/pull/315)** | ✅ Integrated | Removed AIX-only semaphore policy macros while retaining other platform policies. | Linux/macOS policy and contention checks reported; separately integrated upstream. |
-| **[os-climate/physrisk #661](https://github.com/os-climate/physrisk/pull/661)** | 🟢 Open | Proposed sparse portfolio aggregation; maintainer adopted the approach in alternative PR #663 with Johnny Kao as co-author (open). | Original #661: 100k assets, 50k events, 61.38 to 7.50 s; #663 co-authorship acknowledged, not merged. |
-| **[aws/aws-lc #3700](https://github.com/aws/aws-lc/pull/3700)** | 🟢 Open | Used lock-free atomics for common fork-generation checks, preserving fallback behavior. | 14.5% lower RAND_bytes(32) time; 94.9% lower fork-check time in 4-thread tests. |
-| **[microsoft/vcpkg #56046](https://github.com/microsoft/vcpkg/pull/56046)** | 🟢 Open | Enable the libyuv[jpeg] feature for libavif and update port version metadata. | Patched x64-windows and x64-windows-static installs and CMake consumers passed. |
+| **[os-climate/physrisk #664](https://github.com/os-climate/physrisk/pull/664)** | 🟢 Open | Proposed grouping requests with equal buffer sizes before hazard data batching | Synthetic 2 m/9 m flood case; 268 offline tests passed on Python 3.11–3.14 |
 | **[ruven/iipsrv #300](https://github.com/ruven/iipsrv/pull/300)** | 🟢 Open | Proposed explicitly enabling libyuv[jpeg] to restore libjpeg dependency behavior. | Windows dependency installation and Release x64 build passed. |
+| **[aws/aws-lc #3700](https://github.com/aws/aws-lc/pull/3700)** | 🟢 Open | Used lock-free atomics for common fork-generation checks, preserving fallback behavior. | 14.5% lower RAND_bytes(32) time; 94.9% lower fork-check time in 4-thread tests. |
+| **[os-climate/physrisk #661](https://github.com/os-climate/physrisk/pull/661)** | 🟢 Open | Proposed sparse portfolio aggregation; maintainer adopted the approach in alternative PR #663 with Johnny Kao as co-author (open). | Original #661: 100k assets, 50k events, 61.38 to 7.50 s; #663 co-authorship acknowledged, not merged. |
+| **[microsoft/vcpkg #56046](https://github.com/microsoft/vcpkg/pull/56046)** | 🟢 Open | Enable the libyuv[jpeg] feature for libavif and update port version metadata. | Patched x64-windows and x64-windows-static installs and CMake consumers passed. |
 | **[ruven/iipsrv #298](https://github.com/ruven/iipsrv/pull/298)** | 🟢 Open | Proposes selecting directories by offset instead of directory number for SubIFD pyramids. | 6,024 regression checks passed across uncompressed, LZW, and Deflate TIFFs. |
 | **[Geant4/geant4 #144](https://github.com/Geant4/geant4/pull/144)** | 🟢 Open | Propose preserving momentum coordinates through interpolation and sampling. | test27 electron spectrum exposed a mismatch in the sampled distribution. |
 | **[opencv/opencv #30177](https://github.com/opencv/opencv/pull/30177)** | 🟢 Open | Added a macOS BGRA fast path with frame-lifetime handling. | Regression coverage added for repeated frame retrieval. |
