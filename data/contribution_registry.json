@@ -340,7 +340,7 @@
         "created_at": "2026-11-07T11:56:58Z",
         "draft": false,
         "html_url": "https://github.com/OpenCPN/OpenCPN/pull/5522",
-        "merge_commit_sha": "437f6a3f04b2d4615c60ada4f6478873ea15ada2",
+        "merge_commit_sha": "5bed9d3065e07b70c83840e5dab23a3d210ac4a1",
         "merged_at": null,
         "number": 5522,
         "state": "open",
@@ -1588,16 +1588,16 @@
             }
           }
         },
-        "closed_at": null,
+        "closed_at": "2026-12-30T13:03:12Z",
         "created_at": "2026-12-29T17:37:58Z",
         "draft": false,
         "html_url": "https://github.com/microsoft/vcpkg/pull/56046",
-        "merge_commit_sha": "2c30591a7fa6fdaa56741f2e4f3feb06cb9def10",
-        "merged_at": null,
+        "merge_commit_sha": "0fc5bda8bde6a7abf211b36cfa6b2b865b2c6210",
+        "merged_at": "2026-12-30T13:03:12Z",
         "number": 56046,
-        "state": "open",
+        "state": "closed",
         "title": "[libavif] Fix missing libyuv JPEG dependency",
-        "updated_at": "2026-12-29T17:42:07Z"
+        "updated_at": "2026-12-30T15:42:04Z"
       },
       "repo": "microsoft/vcpkg"
     },
@@ -1913,16 +1913,16 @@
             }
           }
         },
-        "closed_at": null,
+        "closed_at": "2026-12-30T14:28:02Z",
         "created_at": "2026-12-16T03:05:59Z",
         "draft": false,
         "html_url": "https://github.com/os-climate/physrisk/pull/661",
-        "merge_commit_sha": "2feb862084ba915b0ef6366d1ecdf30008a3d412",
+        "merge_commit_sha": null,
         "merged_at": null,
         "number": 661,
-        "state": "open",
+        "state": "closed",
         "title": "Speed up portfolio aggregation for large portfolios",
-        "updated_at": "2026-12-29T20:03:26Z"
+        "updated_at": "2026-12-30T15:39:56Z"
       },
       "repo": "os-climate/physrisk"
     },
@@ -1942,7 +1942,7 @@
         "created_at": "2026-12-30T03:01:28Z",
         "draft": false,
         "html_url": "https://github.com/os-climate/physrisk/pull/664",
-        "merge_commit_sha": "57f98edb6e16017cd0e1faa7f833d09e9ebd6262",
+        "merge_commit_sha": "ed45050ce9cc801d14f752582af3ca2d41464b7d",
         "merged_at": null,
         "number": 664,
         "state": "open",
@@ -2439,16 +2439,16 @@
             }
           }
         },
-        "closed_at": null,
+        "closed_at": "2026-12-30T14:20:31Z",
         "created_at": "2026-12-29T04:41:05Z",
         "draft": false,
         "html_url": "https://github.com/ruven/iipsrv/pull/298",
-        "merge_commit_sha": "6b602b0cd941b39d05892d107948eea234743732",
-        "merged_at": null,
+        "merge_commit_sha": "001ac7b910501cc862e171b543ee9680b9e68bc6",
+        "merged_at": "2026-12-30T14:20:31Z",
         "number": 298,
-        "state": "open",
+        "state": "closed",
         "title": "Fix directory selection in TIFF SubIFD pyramids",
-        "updated_at": "2026-12-29T05:28:38Z"
+        "updated_at": "2026-12-30T15:39:13Z"
       },
       "repo": "ruven/iipsrv"
     },
@@ -2493,7 +2493,7 @@
         "created_at": "2026-12-29T10:15:25Z",
         "draft": false,
         "html_url": "https://github.com/ruven/iipsrv/pull/300",
-        "merge_commit_sha": "aeb717dca897c34e309a6e1d0d16c9946f4b1892",
+        "merge_commit_sha": "cd7d633e4f19c961c465f360bd1bde6295143364",
         "merged_at": null,
         "number": 300,
         "state": "open",
@@ -2616,7 +2616,7 @@
         "created_at": "2026-09-21T17:16:56Z",
         "draft": false,
         "html_url": "https://github.com/scipy/scipy/pull/26226",
-        "merge_commit_sha": "9c4cdb703eba6baedba691c1db9e17699960dc10",
+        "merge_commit_sha": "f59a47b85b1319618d7ed51c27bcd21e6b76fc33",
         "merged_at": null,
         "number": 26226,
         "state": "open",
