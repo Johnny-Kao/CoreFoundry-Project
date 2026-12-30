@@ -1122,22 +1122,30 @@
     },
     "microsoft/vcpkg#56046": {
       "what_it_is": "vcpkg libavif port dependency resolution",
-      "what_changed": "Enable the libyuv[jpeg] feature for libavif and update port version metadata.",
-      "evidence": "Patched x64-windows and x64-windows-static installs and CMake consumers passed.",
-      "why_it_matters": "Resolves missing libjpeg metadata for libavif installations using libyuv.",
+      "what_changed": "Authored and merged the root-cause fix for iipsrv #300: enable libyuv[jpeg] in the libavif port and update version metadata.",
+      "evidence": "Baseline x64-windows install failed; patched x64-windows and x64-windows-static installs, pkg-config checks and CMake consumer builds/run passed.",
+      "why_it_matters": "Restores libavif dependency resolution for vcpkg consumers without downstream workarounds.",
       "source_urls": [
         "https://github.com/microsoft/vcpkg/pull/56046",
         "https://github.com/microsoft/vcpkg/pull/56046#issuecomment-8194324817",
-        "https://github.com/microsoft/vcpkg/pull/56046#pullrequestreview-6548874904"
+        "https://github.com/microsoft/vcpkg/pull/56046#pullrequestreview-6548874904",
+        "https://github.com/ruven/iipsrv/pull/300",
+        "https://github.com/ruven/iipsrv/pull/300#issuecomment-8226210811",
+        "https://github.com/microsoft/vcpkg/commit/0fc5bda8bde6a7abf211b36cfa6b2b865b2c6210",
+        "https://github.com/Johnny-Kao/iipsrv-research/actions/runs/52575125380"
       ]
     },
     "ruven/iipsrv#300": {
       "what_it_is": "Windows dependency installation for iipsrv builds",
-      "what_changed": "Proposed explicitly enabling libyuv[jpeg] to restore libjpeg dependency behavior.",
-      "evidence": "Windows dependency installation and Release x64 build passed.",
-      "why_it_matters": "Lets the Windows build meet libavif's libjpeg dependency expectation.",
+      "what_changed": "Validated a downstream libyuv[jpeg] workaround; closed unmerged after the authored root-cause fix in microsoft/vcpkg#56046 merged.",
+      "evidence": "Windows dependency installation and Release x64 build passed with workaround; post-merge iipsrv CI not independently rerun.",
+      "why_it_matters": "Traced the downstream Windows CI failure to the vcpkg libavif port and resolved the dependency at its source.",
       "source_urls": [
-        "https://github.com/ruven/iipsrv/pull/300"
+        "https://github.com/ruven/iipsrv/pull/300",
+        "https://github.com/ruven/iipsrv/pull/300#issuecomment-8188273448",
+        "https://github.com/ruven/iipsrv/pull/300#issuecomment-8226210811",
+        "https://github.com/microsoft/vcpkg/pull/56046",
+        "https://github.com/Johnny-Kao/iipsrv-research/actions/runs/52491399926"
       ]
     },
     "os-climate/physrisk#664": {
