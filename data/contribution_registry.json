@@ -290,7 +290,7 @@
         "created_at": "2026-11-29T10:46:37Z",
         "draft": false,
         "html_url": "https://github.com/MPAS-Dev/MPAS-Model/pull/1550",
-        "merge_commit_sha": "2f3d9ef85654b7b994f8ecc43099a77aea4b7451",
+        "merge_commit_sha": "4dcbd64d80f0119ffa755268c97c88f23605d4fb",
         "merged_at": null,
         "number": 1550,
         "state": "open",
@@ -815,7 +815,7 @@
         "created_at": "2026-10-27T01:29:36Z",
         "draft": false,
         "html_url": "https://github.com/aws/aws-lc/pull/3700",
-        "merge_commit_sha": "ef53aa8baaa7f2440f43cb428c03f71a219f7912",
+        "merge_commit_sha": "d61051b89f53bbce6276fa6e9c3cbbaf8826788f",
         "merged_at": null,
         "number": 3700,
         "state": "open",
@@ -917,7 +917,7 @@
         "created_at": "2026-10-03T19:54:28Z",
         "draft": false,
         "html_url": "https://github.com/bloomberg/blazingmq/pull/1803",
-        "merge_commit_sha": "856a8482ca4f2c18d2151152ac024d5b797ae56d",
+        "merge_commit_sha": "4add0f63b66ac6183ae6e8bcb8eefaa7ebddb0d2",
         "merged_at": null,
         "number": 1803,
         "state": "open",
@@ -942,7 +942,7 @@
         "created_at": "2026-10-03T20:11:57Z",
         "draft": false,
         "html_url": "https://github.com/bloomberg/blazingmq/pull/1806",
-        "merge_commit_sha": "250b270b179379f288e4cf721dfa99199da3cc28",
+        "merge_commit_sha": "c1d3580fdb1ceef296741e8645bd8d8cdac56e02",
         "merged_at": null,
         "number": 1806,
         "state": "open",
@@ -1947,7 +1947,7 @@
         "number": 664,
         "state": "open",
         "title": "Fix hazard data batching for mixed buffer sizes",
-        "updated_at": "2026-12-30T03:19:48Z"
+        "updated_at": "2026-12-30T21:21:28Z"
       },
       "repo": "os-climate/physrisk"
     },
@@ -2393,7 +2393,7 @@
         "created_at": "2026-11-28T06:29:44Z",
         "draft": false,
         "html_url": "https://github.com/rdkit/rdkit/pull/9932",
-        "merge_commit_sha": "5eeeefdacfebd0e5903c5c34279c9f31f18d1cb9",
+        "merge_commit_sha": "9f6c09c9fa6d7fa006fa5c1a3176c592c07d6da6",
         "merged_at": null,
         "number": 9932,
         "state": "open",
@@ -2498,7 +2498,7 @@
         "number": 300,
         "state": "closed",
         "title": "Fix Windows CI dependency installation",
-        "updated_at": "2026-12-30T15:46:40Z"
+        "updated_at": "2026-12-30T16:34:10Z"
       },
       "repo": "ruven/iipsrv"
     },
@@ -2690,7 +2690,7 @@
         "created_at": "2026-10-16T09:37:44Z",
         "draft": false,
         "html_url": "https://github.com/serde-rs/json/pull/1356",
-        "merge_commit_sha": "1e7576db8ef4107fc2d694dec74b5793b9687ae6",
+        "merge_commit_sha": "38a3a98d3549e8581ad2caf48cbc7a5b300ce963",
         "merged_at": null,
         "number": 1356,
         "state": "open",
